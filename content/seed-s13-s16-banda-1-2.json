@@ -1492,19 +1492,24 @@
       "zi": 1,
       "zi_nume": "Luni",
       "pilon": "fizic",
-      "titlu": "Pe scaun la masă",
+      "titlu": "Vine la masă și urcă pe scaun",
       "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "scaun"
+        "scaunul lui de masă"
       ],
       "pasi": [
-        "Mergeți la masă. Așezați-vă pe scaun.",
-        "„Masă. Scaun.” pe scurt."
+        "Chemați-l: „La masă!” și bateți ușor cu palma pe scaunul lui.",
+        "Vine el până la masă; dacă se oprește, întindeți mâna și așteptați.",
+        "Urcă pe scaun cu un genunchi întâi, iar voi îl sprijiniți de mijloc.",
+        "Așezat: „Ai ajuns la masă!” Bateți palma."
       ],
-      "gata_cand": "S-a așezat la masă sau a încercat.",
+      "gata_cand": "A venit la masă când l-ați chemat și a încercat să urce pe scaun.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Instrucțiune în doi pași: „Adu ursulețul și vino la masă.”",
+      "provocare": "Pe masă stau trei farfurii: a lui, a mamei, a tatei. Merge el la scaunul unde e farfuria lui.",
+      "siguranta": "Scaunul lui de masă e stabil; dacă are centură, o prindeți. Urcă doar cu adultul lângă el."
     },
     {
       "id": "s15-2-3-z1-mental",
@@ -1513,19 +1518,25 @@
       "zi": 1,
       "zi_nume": "Luni",
       "pilon": "mental",
-      "titlu": "Farfuria pe masă",
-      "durata_min": 3,
+      "titlu": "Farfuria pe conturul ei",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "farfurie"
+        "suportul „Masa pusă”",
+        "farfuria lui"
       ],
       "pasi": [
-        "Arătați farfuria: „Farfurie.”",
-        "Puneți-o pe masă: „Pe masă.”"
+        "Puneți suportul „Masa pusă” pe masă: „Aici stă farfuria.” Atingeți conturul.",
+        "Îi dați farfuria lui: „Pune farfuria la locul ei.”",
+        "O așază el pe contur; dacă iese strâmb, e bine.",
+        "Ridicați-o împreună și o mai pune o dată."
       ],
-      "gata_cand": "A privit farfuria pe masă.",
+      "gata_cand": "A pus farfuria pe conturul ei de pe suport.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Și paharul: îl pune pe cercul mic, lângă farfurie.",
+      "provocare": "Îi dați, amestecate, paharul, farfuria și lingura: le pune pe fiecare pe conturul potrivit.",
+      "siguranta": "Farfurie de plastic sau de bambus pentru copii; suportul are colțurile rotunjite."
     },
     {
       "id": "s15-2-3-z1-resurse",
@@ -1534,19 +1545,24 @@
       "zi": 1,
       "zi_nume": "Luni",
       "pilon": "resurse",
-      "titlu": "Farfuria la chiuvetă",
-      "durata_min": 4,
+      "titlu": "Farfuria lui la chiuvetă",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "farfurie"
+        "farfuria lui"
       ],
       "pasi": [
-        "Duceți farfuria la chiuvetă împreună.",
-        "„La loc. La chiuvetă.”"
+        "După masă: „Gata. Duci farfuria?”",
+        "Coboară de pe scaun cu ajutorul vostru și ia farfuria goală în mâini.",
+        "O duce până la chiuvetă și v-o dă.",
+        "„Mulțumesc! Farfuria merge la spălat.”"
       ],
-      "gata_cand": "A ajutat cu farfuria.",
+      "gata_cand": "A dus farfuria goală până la chiuvetă și v-a dat-o.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Duce și lingura, pusă în farfurie.",
+      "provocare": "Duce farfuria lui, apoi se întoarce după farfuria de plastic a mamei.",
+      "siguranta": "Doar vase care nu se sparg; cuțitele și vasele de sticlă rămân la adult."
     },
     {
       "id": "s15-2-3-z1-social",
@@ -1555,17 +1571,23 @@
       "zi": 1,
       "zi_nume": "Luni",
       "pilon": "social",
-      "titlu": "Stăm la masă",
-      "durata_min": 3,
+      "titlu": "Câte un șervețel pentru fiecare",
+      "durata_min": 5,
       "mod_default": "A",
-      "materiale": [],
-      "pasi": [
-        "Stați amândoi la masă 1 minut.",
-        "„Împreună. Masă.”"
+      "materiale": [
+        "trei șervețele"
       ],
-      "gata_cand": "A stat pe scurt la masă cu adultul.",
+      "pasi": [
+        "Țineți în mână trei șervețele: „Unul pentru mama, unul pentru tata, unul pentru Cezar.”",
+        "Îi dați unul: „Dă-i-l mamei.” Îl duce el.",
+        "Apoi următorul, la tata, iar ultimul e al lui.",
+        "Stați toți trei la masă un minut: „Toți avem.”"
+      ],
+      "gata_cand": "A dus câte un șervețel la cel puțin doi oameni de la masă.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Pune el șervețelul lângă fiecare farfurie, nu în mână.",
+      "provocare": "Așezați și ursulețul la masă. Așteptați: ia încă un șervețel pentru el sau vă arată că lipsește?"
     },
     {
       "id": "s15-2-3-z2-fizic",
@@ -1574,19 +1596,25 @@
       "zi": 2,
       "zi_nume": "Marți",
       "pilon": "fizic",
-      "titlu": "Gustare cu mâna",
-      "durata_min": 5,
+      "titlu": "Bucățele luate cu două degete",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "gustare mică"
+        "bucățele moi de banană sau de măr copt",
+        "un castron mic"
       ],
       "pasi": [
-        "Oferiți o bucată mică de gustare.",
-        "„Gustare. Mână.” Fără forțare."
+        "Puneți în castron 5–6 bucățele moi, cât unghia degetului mare.",
+        "Arătați cum prindeți una cu degetul mare și cu arătătorul: „Ciupim.”",
+        "Ia el câte una și o mănâncă.",
+        "Când castronul e gol: „Gata!” Îl întoarce el, să vadă."
       ],
-      "gata_cand": "A luat sau a gustat pe scurt.",
+      "gata_cand": "A prins cel puțin trei bucățele cu degetele și le-a dus la gură.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Mută bucățelele din castron pe farfurie, una câte una, apoi le mănâncă.",
+      "provocare": "Două castroane, cu banană și cu măr copt: „Dă-mi o bucată de banană.” Alege el castronul potrivit.",
+      "siguranta": "Bucăți moi, cât unghia degetului mare, mâncate stând jos. Fără boabe întregi de struguri, nuci, floricele sau morcov crud."
     },
     {
       "id": "s15-2-3-z2-mental",
@@ -1595,20 +1623,25 @@
       "zi": 2,
       "zi_nume": "Marți",
       "pilon": "mental",
-      "titlu": "Mâncare pe farfurie",
-      "durata_min": 3,
+      "titlu": "Poza și mâncarea",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "farfurie",
-        "gustare"
+        "cartonașele „Ce mâncăm?”",
+        "o banană și un măr"
       ],
       "pasi": [
-        "Arătați: „Mâncare. Pe farfurie.”",
-        "Atingeți farfuria pe scurt."
+        "Puneți pe masă banana și mărul.",
+        "Arătați cartonașul cu banana: „Unde e banana?”",
+        "Pune el cartonașul lângă banana adevărată.",
+        "La fel cu mărul; apoi gustați împreună din fructul ales."
       ],
-      "gata_cand": "A văzut mâncarea pe farfurie.",
+      "gata_cand": "A pus cel puțin un cartonaș lângă fructul adevărat.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Trei mâncăruri și trei cartonașe: adăugați pâinea sau iaurtul.",
+      "provocare": "Ascundeți fructul sub un prosop și arătați doar cartonașul: îl caută și îl scoate pe cel potrivit.",
+      "siguranta": "Cartonașele au colțurile rotunjite și folia bine lipită. Fructele le tăiați voi, în bucăți moi."
     },
     {
       "id": "s15-2-3-z2-resurse",
@@ -1617,19 +1650,25 @@
       "zi": 2,
       "zi_nume": "Marți",
       "pilon": "resurse",
-      "titlu": "Șervețelul la loc",
-      "durata_min": 4,
+      "titlu": "Șervețelul la coșul de gunoi",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "șervețel"
+        "un șervețel",
+        "coșul de gunoi din bucătărie"
       ],
       "pasi": [
-        "Ștergeți gura pe scurt dacă e nevoie.",
-        "Puneți șervețelul la loc: „La loc.”"
+        "După gustare, îi dați șervețelul: „Ștergem gura.” Se șterge el, voi ajutați.",
+        "„Șervețelul merge la gunoi.” Arătați coșul.",
+        "Îl duce el și îl aruncă.",
+        "Bateți palma: „La loc!”"
       ],
-      "gata_cand": "A ajutat cu șervețelul.",
+      "gata_cand": "A dus șervețelul folosit și l-a aruncat în coș.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Șterge el și masa cu buretele umed, înainte să arunce șervețelul.",
+      "provocare": "Doi pași, fără să-i arătați: „Aruncă șervețelul, apoi adu-mi farfuria.”",
+      "siguranta": "Coșul de gunoi are capac, iar sacul stă bine prins; după aceea îi spălați mâinile."
     },
     {
       "id": "s15-2-3-z2-social",
@@ -1638,19 +1677,24 @@
       "zi": 2,
       "zi_nume": "Marți",
       "pilon": "social",
-      "titlu": "Ține gustarea",
-      "durata_min": 3,
+      "titlu": "O bucată pentru mama",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "gustare"
+        "bucățele moi de fruct"
       ],
       "pasi": [
-        "Oferiți: „Ține.”",
-        "Primiți înapoi blând dacă dă, fără forțare."
+        "Puneți în fața lui câteva bucățele.",
+        "Deschideți palma: „Îmi dai și mie una?”",
+        "Vă pune una în palmă; „Mulțumesc!” și o mâncați.",
+        "Apoi îi oferiți voi una: „Pentru tine.”"
       ],
-      "gata_cand": "A primit sau a oferit gustarea.",
+      "gata_cand": "V-a dat o bucată când ați întins palma.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Duce o bucată pe o farfurioară și celuilalt părinte.",
+      "provocare": "Dă câte una fiecăruia de la masă, inclusiv ursulețului, fără ajutorul vostru.",
+      "siguranta": "Bucăți moi, cât unghia degetului mare, mâncate stând jos. Fără boabe întregi de struguri, nuci, floricele sau morcov crud."
     },
     {
       "id": "s15-2-3-z3-fizic",
@@ -1659,20 +1703,25 @@
       "zi": 3,
       "zi_nume": "Miercuri",
       "pilon": "fizic",
-      "titlu": "Lingura la gură",
-      "durata_min": 5,
+      "titlu": "Lingura duce iaurtul la gură",
+      "durata_min": 7,
       "mod_default": "A",
       "materiale": [
-        "lingură",
-        "mâncare moale"
+        "iaurt gros sau piure",
+        "lingura lui și un castron"
       ],
       "pasi": [
-        "Țineți lingura împreună.",
-        "Duți-o spre gură dacă vrea: „Lingură.”"
+        "Puneți puțin iaurt gros într-un castron greu sau cu ventuză.",
+        "Încărcați lingura și i-o dați în mână.",
+        "O duce el la gură; voi țineți castronul.",
+        "Încearcă singur să ia din castron; ce cade e în regulă."
       ],
-      "gata_cand": "A ținut lingura sau a gustat.",
+      "gata_cand": "A dus singur la gură cel puțin trei linguri.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Ia el iaurtul din castron cu lingura, fără să i-o încărcați voi.",
+      "provocare": "Un piure mai moale, care alunecă mai ușor din lingură: îl ține drept până la gură.",
+      "siguranta": "Mâncarea e călduță, verificată pe încheietura voastră; stă jos, la masă, cât mănâncă."
     },
     {
       "id": "s15-2-3-z3-mental",
@@ -1681,20 +1730,25 @@
       "zi": 3,
       "zi_nume": "Miercuri",
       "pilon": "mental",
-      "titlu": "Lingură și farfurie",
-      "durata_min": 3,
+      "titlu": "Lingurile într-un castron, paharele în altul",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "lingură",
-        "farfurie"
+        "trei linguri de plastic sau de lemn și două castroane",
+        "trei pahare de plastic"
       ],
       "pasi": [
-        "Arătați: „Lingură.”",
-        "Arătați: „Farfurie.”"
+        "Puneți amestecate pe masă trei linguri și trei pahare.",
+        "Puneți o lingură într-un castron: „Aici stau lingurile.” Un pahar merge în celălalt.",
+        "Îi dați pe rând câte unul: „Unde merge?”",
+        "Le sortează el; la final: „Lingurile cu lingurile!”"
       ],
-      "gata_cand": "A privit ambele obiecte.",
+      "gata_cand": "A pus cel puțin patru obiecte în castronul potrivit.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Adăugați și farfurioare: trei feluri de obiecte, trei locuri.",
+      "provocare": "Fără model: castroanele sunt goale, iar el le grupează cum crede. Apoi întrebați „Unde sunt lingurile?” și arată castronul.",
+      "siguranta": "Doar linguri de plastic sau de lemn și pahare care nu se sparg; fără furculițe și cuțite."
     },
     {
       "id": "s15-2-3-z3-resurse",
@@ -1703,19 +1757,24 @@
       "zi": 3,
       "zi_nume": "Miercuri",
       "pilon": "resurse",
-      "titlu": "Lingura la chiuvetă",
-      "durata_min": 4,
+      "titlu": "Lingurile la spălat",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "lingură"
+        "lingurile de la masă și un castron"
       ],
       "pasi": [
-        "Duceți lingura la chiuvetă.",
-        "„La loc.”"
+        "După masă, puneți un castron gol lângă el: „Strângem lingurile.”",
+        "Pune el lingurile în castron.",
+        "Duce castronul la chiuvetă și vi-l dă.",
+        "„Mulțumesc. Le spălăm.” Se uită cum curge apa."
       ],
-      "gata_cand": "A ajutat cu lingura.",
+      "gata_cand": "A strâns lingurile și a dus castronul până la chiuvetă.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Strânge și lingurile părinților, de plastic.",
+      "provocare": "Pe masă sunt amestecate linguri și pahare: strânge doar lingurile.",
+      "siguranta": "Doar linguri; cuțitele și furculițele rămân la adult."
     },
     {
       "id": "s15-2-3-z3-social",
@@ -1724,19 +1783,24 @@
       "zi": 3,
       "zi_nume": "Miercuri",
       "pilon": "social",
-      "titlu": "Acum tu lingura",
-      "durata_min": 3,
+      "titlu": "Hrănim ursulețul",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "lingură"
+        "ursulețul",
+        "o lingură și un castron gol"
       ],
       "pasi": [
-        "Voi gustați pe scurt. „Acum tu.”",
-        "Așteptați fără grabă."
+        "Așezați ursulețul la masă, lângă el.",
+        "Voi „hrăniți” ursulețul cu lingura goală: „Ham! Bun!”",
+        "Îi dați lingura: „Acum tu îi dai.”",
+        "Pe rând: o lingură pentru ursuleț, una pentru Cezar, din mâncarea lui."
       ],
-      "gata_cand": "A participat pe rând sau a privit.",
+      "gata_cand": "A dus lingura la gura ursulețului cel puțin o dată, prefăcându-se că îl hrănește.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Îi șterge ursulețului gura cu un șervețel, după ce a „mâncat”.",
+      "provocare": "Doi musafiri, ursulețul și păpușa: „Acum păpușa.” Le dă pe rând, cum îi cereți."
     },
     {
       "id": "s15-2-3-z4-fizic",
@@ -1745,19 +1809,25 @@
       "zi": 4,
       "zi_nume": "Joi",
       "pilon": "fizic",
-      "titlu": "Paharul la masă",
-      "durata_min": 4,
+      "titlu": "Cărăm paharul la masă",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "pahar"
+        "paharul lui deschis",
+        "cana de turnat"
       ],
       "pasi": [
-        "El ține paharul (sau pe jumătate cu voi).",
-        "Mergeți 3–5 pași până la masă: „Pahar. Masă.”"
+        "Turnați din cana de turnat, în paharul lui deschis, apă cât două degete.",
+        "„Duci paharul la masă?” Îl ține el cu ambele mâini.",
+        "Merge 3–5 pași până la masă și îl pune jos.",
+        "Bea o gură stând la masă: „Ai adus apa!”"
       ],
-      "gata_cand": "A cărat paharul câțiva pași.",
+      "gata_cand": "A cărat paharul câțiva pași și l-a pus pe masă fără să-l scape.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Pune paharul pe cercul lui de pe suportul „Masa pusă”.",
+      "provocare": "Puțin mai multă apă și un drum mai lung, de la bucătărie până la masă.",
+      "siguranta": "Paharul nu se sparge; ștergeți imediat apa vărsată, ca să nu alunece."
     },
     {
       "id": "s15-2-3-z4-mental",
@@ -1766,20 +1836,26 @@
       "zi": 4,
       "zi_nume": "Joi",
       "pilon": "mental",
-      "titlu": "Pahar lângă farfurie",
-      "durata_min": 3,
+      "titlu": "Masa pusă: farfuria, paharul, lingura",
+      "durata_min": 7,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "farfurie"
+        "suportul „Masa pusă”",
+        "paharul lui deschis",
+        "farfuria și lingura lui"
       ],
       "pasi": [
-        "Puneți paharul lângă farfurie.",
-        "„Pahar. Farfurie. Lângă.”"
+        "Puneți suportul pe masă; farfuria, paharul și lingura stau alături.",
+        "„Pune farfuria.” O pune el pe contur.",
+        "„Acum paharul, lângă farfurie.” Apoi lingura.",
+        "Masa e pusă: „Gata, putem mânca!”"
       ],
-      "gata_cand": "A văzut paharul lângă farfurie.",
+      "gata_cand": "A pus cel puțin două obiecte pe conturul lor de pe suport.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Toate trei, la o singură cerere: „Pune masa.”",
+      "provocare": "Fără suport: pune paharul lângă farfurie, cum a văzut pe contur.",
+      "siguranta": "Doar vase care nu se sparg."
     },
     {
       "id": "s15-2-3-z4-resurse",
@@ -1788,19 +1864,25 @@
       "zi": 4,
       "zi_nume": "Joi",
       "pilon": "resurse",
-      "titlu": "Paharul la chiuvetă după masă",
-      "durata_min": 4,
+      "titlu": "Paharul lui stă pe tavă",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar"
+        "paharul lui deschis",
+        "o tavă"
       ],
       "pasi": [
-        "După masă, duceți paharul la chiuvetă împreună.",
-        "„La loc.”"
+        "Alegeți un loc al paharului: o tavă la înălțimea lui.",
+        "După ce bea: „Unde stă paharul?” Arătați tava.",
+        "Îl duce el și îl pune pe tavă.",
+        "„La locul lui.”"
       ],
-      "gata_cand": "A ajutat cu paharul.",
+      "gata_cand": "A pus paharul pe tava lui după ce a băut.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Când îi e sete, aduce el paharul de pe tavă.",
+      "provocare": "Lăsați paharul în altă cameră: „Unde e paharul tău?” Îl caută și îl pune la loc pe tavă.",
+      "siguranta": "Tava stă pe o măsuță joasă sau pe raftul de jos, ca să nu se urce după ea."
     },
     {
       "id": "s15-2-3-z4-social",
@@ -1809,17 +1891,25 @@
       "zi": 4,
       "zi_nume": "Joi",
       "pilon": "social",
-      "titlu": "Mulțumesc la masă",
-      "durata_min": 3,
+      "titlu": "Dăm și primim la masă",
+      "durata_min": 5,
       "mod_default": "A",
-      "materiale": [],
-      "pasi": [
-        "La masă, după o înghițitură: „Mulțumesc.”",
-        "Modelați voi; el imită dacă vrea."
+      "materiale": [
+        "paharul lui deschis",
+        "cana de turnat"
       ],
-      "gata_cand": "A auzit și/sau a încercat cuvântul.",
+      "pasi": [
+        "La masă, întindeți mâna: „Îmi dai paharul?”",
+        "Vi-l dă; „Mulțumesc!”, cu un zâmbet și cu mâna pe piept.",
+        "Turnați din cana de turnat puțină apă și i-l dați înapoi: „Poftim.”",
+        "Repetați de 2–3 ori; dacă face și el gestul de mulțumire, bucurați-vă."
+      ],
+      "gata_cand": "V-a dat paharul când i l-ați cerut și l-a primit înapoi.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Face el gestul de mulțumire, cu mâna pe piept, când primește paharul.",
+      "provocare": "Dă paharul cui îi cereți: „Dă-i-l lui tata.”",
+      "siguranta": "Paharul nu se sparge, iar apa e puțină."
     },
     {
       "id": "s15-2-3-z5-fizic",
@@ -1828,20 +1918,26 @@
       "zi": 5,
       "zi_nume": "Vineri",
       "pilon": "fizic",
-      "titlu": "Mâinile înainte de masă",
-      "durata_min": 5,
+      "titlu": "Mâinile în lighean",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "apă",
-        "săpun"
+        "un lighean cu apă călduță",
+        "săpun",
+        "prosopul lui"
       ],
       "pasi": [
-        "Spălați mâinile împreună pe scurt.",
-        "„Mâini. Curate. Masă.”"
+        "Puneți pe jos, pe un prosop, ligheanul cu 2–3 cm de apă călduță.",
+        "„Spălăm mâinile, apoi mâncăm.” Puneți-i un strop de săpun în palme.",
+        "Freacă el palmele, apoi le bagă în apă: „Pleacă spuma!”",
+        "Le șterge pe prosop."
       ],
-      "gata_cand": "A spălat mâinile sau a încercat.",
+      "gata_cand": "A frecat palmele cu săpun și le-a clătit în apă.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Freacă și dosul palmelor și între degete, imitându-vă.",
+      "provocare": "Ia el singur săpunul, apoi spală și mâinile unei păpuși de plastic.",
+      "siguranta": "Adultul stă lângă el tot timpul, chiar și la 2–3 cm de apă. Ștergeți imediat apa de pe jos, ca să nu alunece. Apa e călduță, verificată cu cotul."
     },
     {
       "id": "s15-2-3-z5-mental",
@@ -1850,17 +1946,23 @@
       "zi": 5,
       "zi_nume": "Vineri",
       "pilon": "mental",
-      "titlu": "Înainte — sau după?",
-      "durata_min": 3,
+      "titlu": "Întâi mâinile, apoi masa",
+      "durata_min": 5,
       "mod_default": "A",
-      "materiale": [],
-      "pasi": [
-        "La chiuvetă: „Înainte. Masă.”",
-        "După mâncare: „După. Gata.”"
+      "materiale": [
+        "cartea lui Cezar"
       ],
-      "gata_cand": "A auzit înainte și după.",
+      "pasi": [
+        "Înainte de masă: „Întâi spălăm mâinile, apoi mergem la masă.”",
+        "Așteptați: merge el spre lighean?",
+        "După spălat: „Acum masa.” Merge la scaunul lui.",
+        "După masă: „Gata masa. Acum ștergem gura.”"
+      ],
+      "gata_cand": "A mers întâi la spălat și apoi la masă, cu cel mult un semn din partea voastră.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "„Întâi adu baveta, apoi vino la masă.”",
+      "provocare": "Arătați-i în cartea lui pozele cu ligheanul și cu masa: arată el ce urmează acum."
     },
     {
       "id": "s15-2-3-z5-resurse",
@@ -1869,19 +1971,25 @@
       "zi": 5,
       "zi_nume": "Vineri",
       "pilon": "resurse",
-      "titlu": "Prosopul la loc",
-      "durata_min": 4,
+      "titlu": "Prosopul în coșul de rufe",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "prosop"
+        "prosopul lui",
+        "coșul de rufe"
       ],
       "pasi": [
-        "Ștergeți mâinile pe scurt.",
-        "Agățați prosopul: „La loc.”"
+        "După spălat, se șterge pe prosop.",
+        "„Prosopul e ud. Îl ducem la coșul de rufe.”",
+        "Îl duce el și îl pune în coș.",
+        "Ia un prosop curat din sertarul de jos și vi-l dă."
       ],
-      "gata_cand": "A ajutat cu prosopul.",
+      "gata_cand": "A dus prosopul ud în coșul de rufe.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Duce după masă și baveta murdară, tot la coș.",
+      "provocare": "Două prosoape, unul ud și unul uscat: pe cel ud îl duce la coș, pe cel uscat îl lasă.",
+      "siguranta": "Coșul de rufe e jos și ușor; detergenții stau închiși, sus."
     },
     {
       "id": "s15-2-3-z5-social",
@@ -1890,17 +1998,22 @@
       "zi": 5,
       "zi_nume": "Vineri",
       "pilon": "social",
-      "titlu": "Venim la masă",
-      "durata_min": 3,
+      "titlu": "Îl aduce pe tata la masă",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [],
       "pasi": [
-        "Spuneți împreună: „La masă!”",
-        "Duceți-l spre masă fără grabă."
+        "Masa e pusă; tata e în altă cameră.",
+        "„Hai să-l chemăm pe tata la masă!” Îl conduceți până la ușă.",
+        "Merge el la tata și îl trage de mână.",
+        "Tata vine: „M-ai chemat la masă!”"
       ],
-      "gata_cand": "A mers spre masă sau a auzit chemarea.",
+      "gata_cand": "A mers la tata și l-a adus de mână spre masă.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Îi aduce pe amândoi, pe rând.",
+      "provocare": "Fără să meargă cineva cu el: „Du-te și adu-l pe tata.”",
+      "siguranta": "Poarta de siguranță de la scări rămâne închisă cât merge singur prin casă."
     },
     {
       "id": "s15-2-3-z6-fizic",
@@ -1909,20 +2022,26 @@
       "zi": 6,
       "zi_nume": "Sâmbătă",
       "pilon": "fizic",
-      "titlu": "Gustare în curte",
+      "titlu": "Pâine pentru păsări, în curte",
       "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "gustare",
-        "pătură opțională"
+        "o coajă de pâine",
+        "coșul pentru adunat",
+        "hainele lui de afară"
       ],
       "pasi": [
-        "Așezați-vă pe pătură sau pe treaptă.",
-        "Gustare mică împreună: „Gustare.”"
+        "Îmbrăcați-vă și luați în coș o coajă de pâine, ruptă în bucăți mari.",
+        "Afară, mergeți până la locul păsărilor, lângă gard sau lângă copac.",
+        "Aruncă el bucățile pe jos: „Pentru păsărele!”",
+        "Intrați și priviți de la fereastră dacă vin."
       ],
-      "gata_cand": "A gustat sau a stat la gustare.",
+      "gata_cand": "A aruncat cel puțin trei bucăți de pâine pentru păsări.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Arată pe geam pasărea când vine; faceți împreună „cip-cip”.",
+      "provocare": "A doua zi: „Unde am dus pâinea?” Vă conduce el la același loc.",
+      "siguranta": "E frig: ieșire de 5–10 minute, verificați des mâinile și nasul. Poarta curții rămâne închisă. Nu adunăm nimic de pe jos; dacă gustă din pâinea lui, nu e nicio problemă."
     },
     {
       "id": "s15-2-3-z6-mental",
@@ -1931,19 +2050,25 @@
       "zi": 6,
       "zi_nume": "Sâmbătă",
       "pilon": "mental",
-      "titlu": "Ce mâncăm azi?",
-      "durata_min": 3,
+      "titlu": "Alege gustarea",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "gustare"
+        "două gustări, o banană și un biscuit",
+        "cartea „Fructe și legume”"
       ],
       "pasi": [
-        "Arătați gustarea: „Mere.” sau „Pâine.” după ce e.",
-        "„Mâncare. Azi.”"
+        "Țineți în mâini două gustări: o banană și un biscuit.",
+        "„Ce vrei?” Arată el sau ia una.",
+        "Numiți ce a ales: „Banana!”",
+        "Căutați banana și în carte: „Arată-mi banana.”"
       ],
-      "gata_cand": "A privit și a auzit numele.",
+      "gata_cand": "A ales o gustare, arătând-o sau luând-o, apoi a arătat-o în carte.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Trei variante pe masă.",
+      "provocare": "Alege după poză: deschideți cartea la măr și la banană; arată el poza, iar voi îi dați fructul ales.",
+      "siguranta": "Bucăți moi, cât unghia degetului mare, mâncate stând jos. Fără boabe întregi de struguri, nuci, floricele sau morcov crud."
     },
     {
       "id": "s15-2-3-z6-resurse",
@@ -1952,19 +2077,26 @@
       "zi": 6,
       "zi_nume": "Sâmbătă",
       "pilon": "resurse",
-      "titlu": "Farfuria la loc",
-      "durata_min": 4,
+      "titlu": "Strângem după picnicul din casă",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "farfurie sau ambalaj"
+        "o pătură",
+        "coșul pentru adunat",
+        "farfurioare și pahare de plastic"
       ],
       "pasi": [
-        "Adunați resturile pe scurt.",
-        "„La loc.” la chiuvetă sau coș."
+        "Faceți un picnic pe pătură, în sufragerie: farfurioare, pahare și câteva bucăți de măr copt.",
+        "La final: „Strângem!” Pune el farfurioarele în coș.",
+        "Apoi paharele; voi împăturiți pătura, iar el o trage de un colț.",
+        "Duceți coșul împreună la bucătărie."
       ],
-      "gata_cand": "A ajutat la strâns.",
+      "gata_cand": "A pus în coș cel puțin trei obiecte de la picnic.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Sortează: farfurioarele într-o parte a coșului, paharele în cealaltă.",
+      "provocare": "Caută ce lipsește: o lingură „uitată” sub pătură.",
+      "siguranta": "Bucăți moi, cât unghia degetului mare, mâncate stând jos. Fără boabe întregi de struguri, nuci, floricele sau morcov crud. Vasele sunt de plastic."
     },
     {
       "id": "s15-2-3-z6-social",
@@ -1973,19 +2105,25 @@
       "zi": 6,
       "zi_nume": "Sâmbătă",
       "pilon": "social",
-      "titlu": "Împărțim",
-      "durata_min": 3,
+      "titlu": "Una pentru tine, una pentru mine",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "gustare"
+        "bucățele moi de fruct",
+        "două farfurioare"
       ],
       "pasi": [
-        "Rupeți sau separați în două pe scurt.",
-        "„Pentru tine. Pentru mine.”"
+        "Două farfurioare goale: una în fața lui, una în fața voastră.",
+        "Îi dați 4 bucățele: „Una pentru mine, una pentru tine.” Arătați întâi voi.",
+        "Le împarte el pe farfurii.",
+        "Mâncați împreună."
       ],
-      "gata_cand": "A primit o parte sau a privit.",
+      "gata_cand": "A pus bucățele pe ambele farfurii.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "O a treia farfurioară, pentru ursuleț.",
+      "provocare": "Câte una pe rând: o bucățică pe fiecare farfurie, până se termină.",
+      "siguranta": "Bucăți moi, cât unghia degetului mare, mâncate stând jos. Fără boabe întregi de struguri, nuci, floricele sau morcov crud."
     },
     {
       "id": "s15-2-3-z7-fizic",
@@ -1994,17 +2132,24 @@
       "zi": 7,
       "zi_nume": "Duminică",
       "pilon": "fizic",
-      "titlu": "Plimbare liberă",
+      "titlu": "Plimbare liberă după masă",
       "durata_min": 6,
       "mod_default": "A",
-      "materiale": [],
-      "pasi": [
-        "El dictează direcția pe scurt după masă.",
-        "Voi numiți „masă” doar dacă arată spre ea."
+      "materiale": [
+        "hainele lui de afară"
       ],
-      "gata_cand": "A mers liber câteva minute.",
+      "pasi": [
+        "După prânz, îmbrăcați-vă de afară.",
+        "El alege direcția prin curte.",
+        "Treceți pe la locul păsărilor: mai e pâine?",
+        "„Hai acasă” când îi e frig sau obosește."
+      ],
+      "gata_cand": "A mers liber câteva minute și v-a condus la locul păsărilor.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Urcă și coboară treapta de la intrare, ținut de mână, de două ori.",
+      "provocare": "Merge pe urmele voastre în zăpadă sau pe marginea unei borduri joase, ținut de mână.",
+      "siguranta": "E frig: ieșire de 5–10 minute, verificați des mâinile și nasul. Poarta curții rămâne închisă. La treaptă și la bordură, adultul e lângă el."
     },
     {
       "id": "s15-2-3-z7-mental",
@@ -2013,19 +2158,25 @@
       "zi": 7,
       "zi_nume": "Duminică",
       "pilon": "mental",
-      "titlu": "Carte cu mâncare",
-      "durata_min": 4,
+      "titlu": "Cartea cu fructe și legume",
+      "durata_min": 7,
       "mod_default": "A",
       "materiale": [
-        "carte cu imagini"
+        "cartea „Fructe și legume”",
+        "un măr și un morcov"
       ],
       "pasi": [
-        "El întoarce pagina.",
-        "Arătați mâncare din imagine dacă e clar: „Mâncare.”"
+        "Răsfoiți cartea împreună; el întoarce paginile.",
+        "„Arată-mi mărul.” Arată el.",
+        "Puneți mărul adevărat lângă poză: „La fel!”",
+        "La fel cu morcovul."
       ],
-      "gata_cand": "A întors pagina sau a privit.",
+      "gata_cand": "A arătat cel puțin trei fructe sau legume în carte.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Aduce el fructul din coș când îl vede în carte.",
+      "provocare": "Arătați un fruct adevărat; găsește el pagina lui.",
+      "siguranta": "Morcovul crud, întreg, e doar de arătat, nu de mușcat."
     },
     {
       "id": "s15-2-3-z7-resurse",
@@ -2034,19 +2185,25 @@
       "zi": 7,
       "zi_nume": "Duminică",
       "pilon": "resurse",
-      "titlu": "Farfuriile la loc",
-      "durata_min": 4,
+      "titlu": "Masa strânsă, masa ștearsă",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "farfurie"
+        "farfuria și paharul lui",
+        "buretele mare"
       ],
       "pasi": [
-        "Duceți o farfurie la chiuvetă sau dulap.",
-        "„La loc.”"
+        "După masă: „Strângem masa.”",
+        "Duce el farfuria și paharul la chiuvetă.",
+        "Îi dați buretele umed: șterge el masa.",
+        "„Masa e curată!”"
       ],
-      "gata_cand": "A ajutat cu farfuria.",
+      "gata_cand": "A dus cel puțin un vas și a șters masa cu buretele.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Împinge scaunul la loc, lângă masă, cu voi.",
+      "provocare": "Doi pași, fără să-i arătați: „Du paharul, apoi adu buretele.”",
+      "siguranta": "Buretele e mare, curat și doar umed, fără detergent. Doar vase care nu se sparg."
     },
     {
       "id": "s15-2-3-z7-social",
@@ -2056,16 +2213,24 @@
       "zi_nume": "Duminică",
       "pilon": "social",
       "titlu": "Noapte bună",
-      "durata_min": 3,
+      "durata_min": 5,
       "mod_default": "A",
-      "materiale": [],
-      "pasi": [
-        "„Noapte bună.”",
-        "Lumină mică, fără grabă."
+      "materiale": [
+        "cartea lui Cezar, cu paginile noi",
+        "veioza"
       ],
-      "gata_cand": "A auzit ritualul de noapte.",
+      "pasi": [
+        "Răsfoiți cartea lui la paginile noi: el la masă, cu paharul, cu lingura.",
+        "„Arată-mi unde mănâncă Cezar.” Arată el poza.",
+        "Lumină mică, fără grabă; stinge el veioza, cu voi.",
+        "„Noapte bună, Cezar.”"
+      ],
+      "gata_cand": "A arătat o poză din cartea lui sau a stins veioza cu voi.",
       "tema_saptamana": "Mâncare împreună",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Face „pa” ursulețului, care merge și el la culcare.",
+      "provocare": "Închideți cartea și întrebați: „Unde e paharul tău?” O deschide și caută pagina.",
+      "siguranta": "Cablul veiozei e prins și departe de pat; becul nu se atinge. Paginile cărții sunt acoperite cu folie."
     },
     {
       "id": "s16-2-3-z1-fizic",
@@ -2074,20 +2239,24 @@
       "zi": 1,
       "zi_nume": "Luni",
       "pilon": "fizic",
-      "titlu": "Bem din pahar",
-      "durata_min": 4,
+      "titlu": "Bea singur din paharul deschis",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "apă"
+        "paharul lui deschis"
       ],
       "pasi": [
-        "Oferiți paharul cu puțină apă.",
-        "„Apă. Beau.” Fără forțare."
+        "Turnați în paharul deschis apă cât două degete.",
+        "I-l dați; îl ține el cu ambele mâini.",
+        "Îl înclină încet și bea; voi țineți palma sub pahar, fără să-l prindeți.",
+        "Îl pune pe masă: „Ai băut singur!”"
       ],
-      "gata_cand": "A băut sau a gustat apă.",
+      "gata_cand": "A băut din paharul deschis și l-a pus jos fără să verse toată apa.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Bea ținând paharul cu o singură mână.",
+      "provocare": "Paharul e puțin mai plin: îl înclină mai încet.",
+      "siguranta": "Stă jos cât bea; un prosop pe genunchi e de ajuns."
     },
     {
       "id": "s16-2-3-z1-mental",
@@ -2096,20 +2265,25 @@
       "zi": 1,
       "zi_nume": "Luni",
       "pilon": "mental",
-      "titlu": "Pahar cu apă",
-      "durata_min": 3,
+      "titlu": "Paharul lui printre paharele familiei",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "apă"
+        "paharul lui deschis",
+        "paharele mamei și ale tatei"
       ],
       "pasi": [
-        "Arătați paharul: „Pahar. Apă.”",
-        "Atingeți paharul pe scurt."
+        "Puneți pe masă paharul lui și paharele voastre, de plastic sau de inox.",
+        "„Unde e paharul lui Cezar?” Arată el sau îl ia.",
+        "„Și al mamei?” I-l dă mamei.",
+        "Turnați apă în fiecare și beți toți trei."
       ],
-      "gata_cand": "A privit paharul cu apă.",
+      "gata_cand": "A găsit paharul lui printre celelalte și l-a luat.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Împarte el toate trei paharele, fiecare la omul potrivit.",
+      "provocare": "Schimbați locul paharelor cât se uită: îl găsește din nou pe al lui.",
+      "siguranta": "Doar vase care nu se sparg."
     },
     {
       "id": "s16-2-3-z1-resurse",
@@ -2118,19 +2292,25 @@
       "zi": 1,
       "zi_nume": "Luni",
       "pilon": "resurse",
-      "titlu": "Paharul la chiuvetă",
-      "durata_min": 4,
+      "titlu": "Paharul înapoi pe tava lui",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar"
+        "paharul lui deschis",
+        "tava lui"
       ],
       "pasi": [
-        "Duceți paharul la chiuvetă împreună.",
-        "„La loc.”"
+        "Lăsați paharul lui la vedere, în altă parte a camerei.",
+        "„Paharul tău stă pe tavă. Îl pui la loc?”",
+        "Îl duce el pe tavă.",
+        "„La locul lui.”"
       ],
-      "gata_cand": "A ajutat cu paharul.",
+      "gata_cand": "A dus paharul pe tava lui din altă parte a camerei.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Duce pe tavă și cana de turnat.",
+      "provocare": "Paharul e în altă cameră; îl caută fără să-i arătați unde.",
+      "siguranta": "Tava stă pe o măsuță joasă sau pe raftul de jos, ca să nu se urce după ea."
     },
     {
       "id": "s16-2-3-z1-social",
@@ -2139,20 +2319,25 @@
       "zi": 1,
       "zi_nume": "Luni",
       "pilon": "social",
-      "titlu": "Bem împreună",
-      "durata_min": 3,
+      "titlu": "Noroc! Ciocnim paharele",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "apă"
+        "paharul lui deschis",
+        "paharul vostru"
       ],
       "pasi": [
-        "Beți voi o înghițitură. „Apă.”",
-        "Oferiți-i paharul: „Și tu.” fără forțare."
+        "Amândoi aveți puțină apă în pahar.",
+        "Ciocniți ușor: „Noroc!”",
+        "Beți în același timp o gură.",
+        "Încă o dată: așteptați să întindă el paharul primul."
       ],
-      "gata_cand": "A văzut sau a băut împreună.",
+      "gata_cand": "A întins paharul să ciocnească și a băut o gură cu voi.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Ciocnește și cu celălalt părinte.",
+      "provocare": "Ridicați paharul și așteptați, fără niciun cuvânt: îl ridică și el, imitându-vă?",
+      "siguranta": "Doar pahare care nu se sparg; ciocniți ușor."
     },
     {
       "id": "s16-2-3-z2-fizic",
@@ -2161,20 +2346,26 @@
       "zi": 2,
       "zi_nume": "Marți",
       "pilon": "fizic",
-      "titlu": "Turnăm puțin",
-      "durata_min": 5,
+      "titlu": "Toarnă el din cană",
+      "durata_min": 7,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "cana cu apă"
+        "cana de turnat",
+        "paharul lui deschis",
+        "o tavă"
       ],
       "pasi": [
-        "Țineți cana împreună. Turnați puțin în pahar.",
-        "„Turnăm. Apă.”"
+        "Pe tavă: cana de turnat cu apă cât două degete și paharul lui.",
+        "Puneți mâna peste a lui, pe toartă, și turnați încet împreună.",
+        "A doua oară toarnă el; voi țineți paharul.",
+        "Ce a căzut pe tavă se șterge cu buretele."
       ],
-      "gata_cand": "A ajutat la turnat sau a privit.",
+      "gata_cand": "A turnat apă din cană, măcar o parte, în pahar.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Toarnă fără mâna voastră pe toartă.",
+      "provocare": "Toarnă în două pahare, câte puțin în fiecare.",
+      "siguranta": "Adultul stă lângă el tot timpul, chiar și la 2–3 cm de apă. Ștergeți imediat apa de pe jos, ca să nu alunece."
     },
     {
       "id": "s16-2-3-z2-mental",
@@ -2183,20 +2374,24 @@
       "zi": 2,
       "zi_nume": "Marți",
       "pilon": "mental",
-      "titlu": "Gol — sau cu apă?",
-      "durata_min": 3,
+      "titlu": "Paharul gol și paharul cu apă",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "apă"
+        "paharul lui deschis și încă un pahar de plastic"
       ],
       "pasi": [
-        "Arătați paharul gol: „Gol.”",
-        "Turnați puțin: „Cu apă.”"
+        "Puneți două pahare pe masă: unul gol, unul cu apă.",
+        "Înclinați-le pe rând: „Gol, nimic.” „Cu apă, uite apa!”",
+        "„Adu-mi paharul cu apă.” Îl aduce el.",
+        "Turnați apa în cel gol: acum amândouă au apă."
       ],
-      "gata_cand": "A văzut gol și cu apă.",
+      "gata_cand": "A adus paharul cu apă când i l-ați cerut.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "„Adu-mi paharul gol.”",
+      "provocare": "Trei pahare: gol, cu puțină apă și pe jumătate plin. „Unde e cea mai multă apă?” Arată el.",
+      "siguranta": "Puțină apă în pahare; ștergeți imediat ce se varsă."
     },
     {
       "id": "s16-2-3-z2-resurse",
@@ -2205,19 +2400,25 @@
       "zi": 2,
       "zi_nume": "Marți",
       "pilon": "resurse",
-      "titlu": "Cana la loc",
-      "durata_min": 4,
+      "titlu": "Buretele după turnat",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "cană"
+        "buretele mare",
+        "tava"
       ],
       "pasi": [
-        "Puneți cana pe masă sau pe raft.",
-        "„La loc.”"
+        "După turnat, pe tavă a rămas apă.",
+        "Îi dați buretele: „Ștergem.”",
+        "Șterge el, apoi stoarce buretele deasupra chiuvetei, cu voi.",
+        "Pune cana și paharul la loc pe tavă."
       ],
-      "gata_cand": "A ajutat cu cana.",
+      "gata_cand": "A șters apa cu buretele și l-a stors.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Șterge și o picătură de pe masă, pe care i-o arătați.",
+      "provocare": "Găsește singur unde s-a vărsat apa: „Unde e ud?”",
+      "siguranta": "Buretele e mare și curat, fără detergent; nu-l lăsați să-l mestece."
     },
     {
       "id": "s16-2-3-z2-social",
@@ -2226,20 +2427,26 @@
       "zi": 2,
       "zi_nume": "Marți",
       "pilon": "social",
-      "titlu": "Turnăm pe rând",
-      "durata_min": 3,
+      "titlu": "Toarnă-mi și mie",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "apă"
+        "cana de turnat",
+        "paharul lui deschis",
+        "un pahar pentru voi"
       ],
       "pasi": [
-        "Voi turnați o dată. „Acum tu.”",
-        "Așteptați fără grabă, țineți paharul stabil."
+        "Turnați voi o dată în paharul lui: „Pentru tine.”",
+        "Îi întindeți paharul vostru: „Și mie?”",
+        "Toarnă el; voi țineți paharul drept.",
+        "Beți amândoi: „Mulțumesc!”"
       ],
-      "gata_cand": "A turnat sau a ținut paharul.",
+      "gata_cand": "A turnat în paharul vostru când l-ați întins.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Toarnă și pentru tata.",
+      "provocare": "Toarnă pentru ursuleț, într-un pahar mic, și i-l duce „să bea”.",
+      "siguranta": "Turnați deasupra tăvii; în cană e doar puțină apă."
     },
     {
       "id": "s16-2-3-z3-fizic",
@@ -2248,19 +2455,25 @@
       "zi": 3,
       "zi_nume": "Miercuri",
       "pilon": "fizic",
-      "titlu": "Cărăm paharul",
-      "durata_min": 5,
+      "titlu": "Apă pentru ursuleț, la 5 pași",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "pahar cu puțină apă"
+        "paharul lui deschis",
+        "ursulețul"
       ],
       "pasi": [
-        "El ține paharul (sau pe jumătate cu voi).",
-        "Mergeți 5 pași: „Cărăm. Apă.”"
+        "Ursulețul stă la 5 pași: „Ursulețului îi e sete.”",
+        "Turnați puțină apă; el ține paharul cu ambele mâini.",
+        "Merge până la ursuleț și pune paharul în fața lui.",
+        "„I-ai adus apă!”"
       ],
-      "gata_cand": "A cărat paharul câțiva pași.",
+      "gata_cand": "A dus paharul cu apă până la ursuleț și l-a pus jos.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Ursulețul stă mai departe, în camera alăturată.",
+      "provocare": "Pe drum trece peste o pernă joasă, cu paharul în mâini.",
+      "siguranta": "Paharul nu se sparge; drumul e liber, iar apa de pe jos se șterge imediat."
     },
     {
       "id": "s16-2-3-z3-mental",
@@ -2269,19 +2482,24 @@
       "zi": 3,
       "zi_nume": "Miercuri",
       "pilon": "mental",
-      "titlu": "Unde e apa?",
-      "durata_min": 3,
+      "titlu": "Sticla care sclipește",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "pahar cu apă"
+        "sticla cu apă care sclipește"
       ],
       "pasi": [
-        "Puneți paharul la vedere.",
-        "„Unde e apa? Uite.”"
+        "Arătați-i sticla: o întoarceți încet și priviți sclipiciul care cade.",
+        "I-o dați: o întoarce sau o rostogolește el.",
+        "„Unde e sclipiciul? Jos!” Așteptați să arate.",
+        "Întoarceți-o iar: „Acum cade!”"
       ],
-      "gata_cand": "A arătat sau a privit paharul.",
+      "gata_cand": "A întors sau a rostogolit sticla și a urmărit cu privirea sclipiciul.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Două sticle, una cu apă și una goală: le scutură pe rând și ascultă.",
+      "provocare": "Ascundeți sticla sub pătură, sub ochii lui: o găsește și o întoarce din nou.",
+      "siguranta": "Capacul e lipit cu adeziv și înfășurat cu bandă; verificați-l înainte de fiecare joc. Dacă sticla se crapă, o aruncați."
     },
     {
       "id": "s16-2-3-z3-resurse",
@@ -2290,19 +2508,24 @@
       "zi": 3,
       "zi_nume": "Miercuri",
       "pilon": "resurse",
-      "titlu": "Paharul pe masă",
-      "durata_min": 4,
+      "titlu": "Paharele familiei, fiecare la locul lui",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar"
+        "paharele și farfuriile familiei, de plastic"
       ],
       "pasi": [
-        "Așezați paharul pe masă la locul cunoscut.",
-        "„La loc. Pe masă.”"
+        "Puneți pe masă trei farfurii; paharele stau alături, pe tavă.",
+        "„Paharul tău.” Îl pune lângă farfuria lui.",
+        "„Al mamei.” Îl pune lângă farfuria mamei.",
+        "Și pe al tatei."
       ],
-      "gata_cand": "A ajutat să așeze paharul.",
+      "gata_cand": "A pus cel puțin două pahare lângă farfuriile potrivite.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Pune și câte o lingură lângă fiecare pahar.",
+      "provocare": "Îi dați paharele pe rând, fără să spuneți al cui e fiecare: le duce el la locul potrivit.",
+      "siguranta": "Doar vase care nu se sparg."
     },
     {
       "id": "s16-2-3-z3-social",
@@ -2311,19 +2534,24 @@
       "zi": 3,
       "zi_nume": "Miercuri",
       "pilon": "social",
-      "titlu": "Dăm paharul",
-      "durata_min": 3,
+      "titlu": "Paharul trece din mână în mână",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar"
+        "un pahar de plastic"
       ],
       "pasi": [
-        "El oferă paharul: „Ține.”",
-        "Voi primiți și mulțumiți pe scurt."
+        "Stați toți trei pe jos, în cerc.",
+        "Mama îi dă paharul gol: „Dă-i-l lui tata.”",
+        "Tata îl primește și i-l dă înapoi: „Acum la mama.”",
+        "Faceți 3–4 ture, apoi turnați apă și beți toți."
       ],
-      "gata_cand": "A dat sau a primit paharul.",
+      "gata_cand": "A dus paharul la omul cerut cel puțin de două ori.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Paharul are puțină apă; îl duce fără să verse.",
+      "provocare": "Adăugați ursulețul în cerc; el vine la rând după tata.",
+      "siguranta": "Doar vase care nu se sparg."
     },
     {
       "id": "s16-2-3-z4-fizic",
@@ -2332,20 +2560,26 @@
       "zi": 4,
       "zi_nume": "Joi",
       "pilon": "fizic",
-      "titlu": "Mâinile cu apă",
-      "durata_min": 5,
+      "titlu": "Spălăm merele în lighean",
+      "durata_min": 7,
       "mod_default": "A",
       "materiale": [
-        "apă",
-        "săpun"
+        "ligheanul cu apă",
+        "trei mere",
+        "un prosop"
       ],
       "pasi": [
-        "Deschideți robinetul pe scurt împreună.",
-        "„Apă pe mâini.” Ștergeți-vă."
+        "Ligheanul stă pe jos, pe un prosop, cu apă călduță cât o palmă.",
+        "Puneți merele în apă: plutesc!",
+        "Le freacă el cu mâinile și le scoate pe prosop, unul câte unul.",
+        "Mâncați împreună dintr-un măr spălat, tăiat în felii foarte subțiri."
       ],
-      "gata_cand": "A spălat mâinile sau a atins apa.",
+      "gata_cand": "A spălat și a scos din lighean cel puțin două mere.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Le pune pe toate într-un castron, după ce le-a uscat cu prosopul.",
+      "provocare": "Mere și o mandarină: „Adu-mi mandarina.” O scoate pe cea cerută.",
+      "siguranta": "Adultul stă lângă el tot timpul, chiar și la 2–3 cm de apă. Ștergeți imediat apa de pe jos, ca să nu alunece. Mărul crud se dă în felii foarte subțiri sau ras."
     },
     {
       "id": "s16-2-3-z4-mental",
@@ -2354,17 +2588,24 @@
       "zi": 4,
       "zi_nume": "Joi",
       "pilon": "mental",
-      "titlu": "Apă de la robinet",
-      "durata_min": 3,
+      "titlu": "Apă călduță, apă rece",
+      "durata_min": 5,
       "mod_default": "A",
-      "materiale": [],
-      "pasi": [
-        "Arătați robinetul: „Robinet. Apă.”",
-        "Deschideți și închideți pe scurt."
+      "materiale": [
+        "două castroane cu apă"
       ],
-      "gata_cand": "A văzut apa de la robinet.",
+      "pasi": [
+        "Două castroane: unul cu apă călduță, unul cu apă rece de la robinet.",
+        "Băgați mâna în fiecare: „Călduță... aaah. Rece... brrr!”",
+        "Bagă și el mâna, pe rând, în fiecare.",
+        "„Unde e apa călduță?” Arată sau bagă mâna."
+      ],
+      "gata_cand": "A băgat mâna în ambele castroane și a ales unul când l-ați întrebat.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Imită „brrr”, strângând din umeri, când atinge apa rece.",
+      "provocare": "Un al treilea castron, cu o bucată mare de gheață, mai mare decât pumnul lui: o atinge și se uită cum se topește.",
+      "siguranta": "Apa călduță e sub 37 de grade, verificată cu cotul. Adultul stă lângă castroane, iar gheața nu ajunge la gură."
     },
     {
       "id": "s16-2-3-z4-resurse",
@@ -2373,19 +2614,25 @@
       "zi": 4,
       "zi_nume": "Joi",
       "pilon": "resurse",
-      "titlu": "Prosopul la loc",
-      "durata_min": 4,
+      "titlu": "Uscăm podeaua după lighean",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "prosop"
+        "un prosop vechi",
+        "coșul de rufe"
       ],
       "pasi": [
-        "Ștergeți mâinile.",
-        "Agățați prosopul: „La loc.”"
+        "După ce ați golit ligheanul, pe jos au rămas stropi.",
+        "Îi dați un prosop: „Uscăm podeaua.”",
+        "Șterge el stropii, apoi duce prosopul ud la coșul de rufe.",
+        "„Podeaua e uscată!”"
       ],
-      "gata_cand": "A ajutat cu prosopul.",
+      "gata_cand": "A șters stropii și a dus prosopul la coș.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Duce și ligheanul gol la baie, cu voi.",
+      "provocare": "„Unde e ud?” Caută el singur stropii și îi șterge.",
+      "siguranta": "Ligheanul îl goliți voi; podeaua se șterge înainte să meargă prin cameră."
     },
     {
       "id": "s16-2-3-z4-social",
@@ -2394,19 +2641,26 @@
       "zi": 4,
       "zi_nume": "Joi",
       "pilon": "social",
-      "titlu": "Spălăm pe rând",
-      "durata_min": 3,
+      "titlu": "Baie pentru păpușa de plastic",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "apă"
+        "ligheanul cu apă",
+        "o păpușă de plastic",
+        "buretele mare"
       ],
       "pasi": [
-        "Voi spălați o mână. „Acum tu.”",
-        "Așteptați fără grabă."
+        "Ligheanul cu puțină apă călduță și păpușa de plastic.",
+        "Spălați voi o mână a păpușii cu buretele: „Acum tu.”",
+        "Pe rând: el spală, voi spălați.",
+        "La final o înfășurați împreună într-un prosop."
       ],
-      "gata_cand": "A spălat pe rând sau a privit.",
+      "gata_cand": "A spălat păpușa cu buretele, pe rând cu voi.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "„Spală-i picioarele.” Le găsește și le spală.",
+      "provocare": "Două jucării de plastic, la cerere: întâi mașinuța, apoi păpușa.",
+      "siguranta": "Adultul stă lângă el tot timpul, chiar și la 2–3 cm de apă. Ștergeți imediat apa de pe jos, ca să nu alunece."
     },
     {
       "id": "s16-2-3-z5-fizic",
@@ -2415,20 +2669,25 @@
       "zi": 5,
       "zi_nume": "Vineri",
       "pilon": "fizic",
-      "titlu": "Bem când e sete",
-      "durata_min": 4,
+      "titlu": "Dansăm, apoi bem apă",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "apă"
+        "paharul lui deschis",
+        "o colindă veselă, pe telefon"
       ],
       "pasi": [
-        "Oferiți apă: „Sete? Apă.”",
-        "Beți împreună dacă vrea."
+        "Puneți o colindă veselă și dansați împreună: sărituri, învârtiri, bătăi din palme.",
+        "Când se termină: „Uf, ne e sete!” Atingeți-vă gâtul.",
+        "Mergeți împreună la tava cu paharul; bea el.",
+        "Încă o colindă, încă o pauză de apă."
       ],
-      "gata_cand": "A băut sau a refuzat clar.",
+      "gata_cand": "După dans a mers la pahar și a băut sau a cerut apă cu un gest.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Aduce el paharul de pe tavă când se oprește muzica.",
+      "provocare": "Se oprește din dans când opriți muzica și pornește din nou când o porniți.",
+      "siguranta": "Loc liber de dans, departe de colțurile mesei; apa o bea stând jos."
     },
     {
       "id": "s16-2-3-z5-mental",
@@ -2437,20 +2696,24 @@
       "zi": 5,
       "zi_nume": "Vineri",
       "pilon": "mental",
-      "titlu": "Ți-e sete?",
-      "durata_min": 3,
+      "titlu": "Semnul pentru apă",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "apă"
+        "paharul lui deschis"
       ],
       "pasi": [
-        "Spuneți: „Sete.”",
-        "Arătați paharul: „Apă.”"
+        "Înainte să-i dați apă, faceți semnul: mâna strânsă, ca și cum ar ține un pahar, dusă la gură.",
+        "„Apă? Vrei apă?” Faceți semnul și dați-i paharul.",
+        "Repetați de fiecare dată când bea azi.",
+        "Când face el semnul sau arată paharul, îi dați imediat apă."
       ],
-      "gata_cand": "A auzit sete și apă.",
+      "gata_cand": "A cerut apă arătând paharul, aducându-l sau făcând semnul.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Un semn și pentru „încă”: atingeți de două ori vârfurile degetelor de la o mână de cele de la cealaltă; voi mai turnați.",
+      "provocare": "Paharul stă pe tavă, la vedere, dar nu la îndemână: vă conduce la el sau face semnul.",
+      "siguranta": "Puțină apă în pahar; bea stând jos."
     },
     {
       "id": "s16-2-3-z5-resurse",
@@ -2459,20 +2722,26 @@
       "zi": 5,
       "zi_nume": "Vineri",
       "pilon": "resurse",
-      "titlu": "Paharul puțin, la loc",
-      "durata_min": 4,
+      "titlu": "Își toarnă singur și pune la loc",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "apă"
+        "cana de turnat",
+        "paharul lui deschis",
+        "tava lui"
       ],
       "pasi": [
-        "Turnați puțină apă. Beți pe scurt.",
-        "Puneți paharul la loc: „La loc.”"
+        "Pe tava lui: cana de turnat cu puțină apă și paharul.",
+        "„Ți-e sete? Toarnă-ți.” Toarnă el.",
+        "Bea, apoi pune paharul înapoi pe tavă.",
+        "Ce s-a vărsat, șterge cu buretele."
       ],
-      "gata_cand": "A băut și a ajutat cu paharul.",
+      "gata_cand": "Și-a turnat, a băut și a pus paharul înapoi pe tavă.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Duce cana goală la voi, ca s-o umpleți.",
+      "provocare": "Toată ziua tava stă la locul ei: merge singur la ea când îi e sete.",
+      "siguranta": "Doar apă, puțină, în cană. Tava stă pe o măsuță joasă sau pe raftul de jos, ca să nu se urce după ea."
     },
     {
       "id": "s16-2-3-z5-social",
@@ -2481,20 +2750,24 @@
       "zi": 5,
       "zi_nume": "Vineri",
       "pilon": "social",
-      "titlu": "Oferim apă",
-      "durata_min": 3,
+      "titlu": "Apă pentru cine vine acasă",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "apă"
+        "paharul lui deschis"
       ],
       "pasi": [
-        "Duceți paharul unui adult: „Apă?”",
-        "Stați pe scurt, fără forțare."
+        "Când intră cineva în casă, tata de la muncă sau un bunic, turnați puțină apă.",
+        "„Îi duci apă?” Ține el paharul.",
+        "I-l dă; omul bea și îi mulțumește.",
+        "Duce paharul gol înapoi pe tavă."
       ],
-      "gata_cand": "A participat la oferit.",
+      "gata_cand": "A dus paharul cu apă cuiva din casă și i l-a dat.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "După pahar, duce și un șervețel.",
+      "provocare": "„Cui îi ducem apă?” Alege el omul și merge la el.",
+      "siguranta": "Pahar care nu se sparge, cu puțină apă."
     },
     {
       "id": "s16-2-3-z6-fizic",
@@ -2503,19 +2776,25 @@
       "zi": 6,
       "zi_nume": "Sâmbătă",
       "pilon": "fizic",
-      "titlu": "Bem afară",
-      "durata_min": 5,
+      "titlu": "Gheața din curte",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "pahar sau sticlă cu apă"
+        "un castron de plastic cu apă, pus afară peste noapte",
+        "hainele și mănușile lui"
       ],
       "pasi": [
-        "Ieșiți 1–2 minute cu apa.",
-        "Beți pe scurt: „Apă. Afară.”"
+        "Vineri seara puneți afară un castron de plastic cu apă.",
+        "Sâmbătă, îmbrăcați, mergeți la castron: apa s-a făcut gheață!",
+        "Atinge el gheața cu mănușa, apoi o clipă cu degetul: „Rece! Brrr!”",
+        "Duceți castronul în casă și îl puneți pe tavă."
       ],
-      "gata_cand": "A băut afară sau a ținut paharul.",
+      "gata_cand": "A mers până la castron și a atins gheața.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Duce el castronul în casă, cu voi.",
+      "provocare": "Dacă a nins, umple găleata cu zăpadă și o duce în casă, să vedeți ce se întâmplă cu ea.",
+      "siguranta": "E frig: ieșire de 5–10 minute, verificați des mâinile și nasul. Poarta curții rămâne închisă. Gheața rămâne o bucată mare, cât castronul; nu o spargeți în bucăți mici și nu ajunge la gură."
     },
     {
       "id": "s16-2-3-z6-mental",
@@ -2524,20 +2803,25 @@
       "zi": 6,
       "zi_nume": "Sâmbătă",
       "pilon": "mental",
-      "titlu": "Plantă și apă",
-      "durata_min": 3,
+      "titlu": "Udăm bradul",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "plantă",
-        "apă puțină"
+        "stropitoarea mică sau paharul lui",
+        "bradul sau o plantă din casă"
       ],
       "pasi": [
-        "Arătați planta: „Plantă.”",
-        "Turnați puțină apă la rădăcină: „Apă.”"
+        "„Bradul bea și el apă.” Arătați-i suportul cu apă; la un brad artificial, udați o plantă din casă.",
+        "Turnați puțină apă în stropitoare sau în paharul lui.",
+        "Toarnă el în suportul bradului, cu voi lângă el.",
+        "Ascultați apa: „Glu-glu. Bradul a băut.”"
       ],
-      "gata_cand": "A privit udatul plantei.",
+      "gata_cand": "A turnat apă în suportul bradului sau la rădăcina plantei.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Udă și o plantă din casă: „Și floarea vrea apă.”",
+      "provocare": "Vă duce el, cu stropitoarea, la fiecare plantă din cameră, una după alta.",
+      "siguranta": "Bradul e prins bine în suport; pe ramurile de jos nu stau globuri de sticlă sau ornamente mici, iar cablul luminițelor e la spate. Apa din suportul bradului nu se bea."
     },
     {
       "id": "s16-2-3-z6-resurse",
@@ -2546,19 +2830,25 @@
       "zi": 6,
       "zi_nume": "Sâmbătă",
       "pilon": "resurse",
-      "titlu": "Paharul după afară",
-      "durata_min": 4,
+      "titlu": "Gheața s-a topit: golim castronul",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar sau sticlă"
+        "castronul adus din curte",
+        "tava"
       ],
       "pasi": [
-        "Intrați. Puneți paharul la loc.",
-        "„La loc.”"
+        "După-amiază vă uitați la castronul de pe tavă: gheața s-a topit.",
+        "„Unde e gheața? S-a făcut apă!” Înclinați castronul.",
+        "Îl duce el, cu voi, și varsă apa în chiuvetă.",
+        "Pune castronul gol la loc."
       ],
-      "gata_cand": "A ajutat să pună paharul la loc.",
+      "gata_cand": "A dus castronul și a vărsat apa, cu ajutorul vostru.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Mai pune afară, cu voi, un castron cu apă pentru mâine.",
+      "provocare": "Comparați castronul rămas afară, cu gheață, cu cel din casă, cu apă: „Adu-mi apa.” Îl aduce pe cel potrivit.",
+      "siguranta": "Apa topită nu se bea. E frig: ieșire de 5–10 minute, verificați des mâinile și nasul. Poarta curții rămâne închisă."
     },
     {
       "id": "s16-2-3-z6-social",
@@ -2567,20 +2857,25 @@
       "zi": 6,
       "zi_nume": "Sâmbătă",
       "pilon": "social",
-      "titlu": "Bem după joacă",
-      "durata_min": 3,
+      "titlu": "Ceai călduț pentru toată familia",
+      "durata_min": 6,
       "mod_default": "A",
       "materiale": [
-        "pahar",
-        "apă"
+        "paharul lui deschis",
+        "câte o cană pentru fiecare din familie"
       ],
       "pasi": [
-        "După pași afară: oferiți apă.",
-        "„Apă. Împreună.”"
+        "După curte, faceți un ceai de mușețel și lăsați-l să se răcească până e călduț.",
+        "Puneți pe masă câte o cană goală pentru fiecare; el le împarte, câte una fiecăruia.",
+        "Turnați voi; în paharul lui ajunge doar ceai călduț.",
+        "Beți împreună, cu mâinile pe cană, să se încălzească."
       ],
-      "gata_cand": "A băut sau a acceptat paharul.",
+      "gata_cand": "A dat câte o cană la cel puțin doi oameni și a băut cu voi.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Pune el câte un biscuit lângă fiecare cană.",
+      "provocare": "Ia o cană și pentru ursuleț și îl „servește”.",
+      "siguranta": "Băuturile calde ale adulților stau departe de marginea mesei; în paharul lui ajunge doar ceai călduț, verificat pe încheietura voastră."
     },
     {
       "id": "s16-2-3-z7-fizic",
@@ -2589,17 +2884,25 @@
       "zi": 7,
       "zi_nume": "Duminică",
       "pilon": "fizic",
-      "titlu": "Plimbare, apoi bem apă",
+      "titlu": "Plimbare la luminițe, apoi apă",
       "durata_min": 6,
       "mod_default": "A",
-      "materiale": [],
-      "pasi": [
-        "El dictează direcția pe scurt.",
-        "La final oferiți apă dacă vrea."
+      "materiale": [
+        "hainele lui de afară",
+        "paharul lui deschis"
       ],
-      "gata_cand": "A mers liber câteva minute.",
+      "pasi": [
+        "Spre seară, îmbrăcați-vă și ieșiți în curte.",
+        "Mergeți spre luminițele de Crăciun ale casei; el alege drumul.",
+        "Arată el luminițele; voi le numiți: „Luminițe! Steaua!”",
+        "Acasă, bea apă din paharul lui."
+      ],
+      "gata_cand": "A mers câteva minute și a arătat luminițele.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Urcă și coboară treapta de la intrare, ținut de mână.",
+      "provocare": "„Unde e steaua?” A doua oară vă conduce el la ea, fără să-i arătați drumul.",
+      "siguranta": "E frig: ieșire de 5–10 minute, verificați des mâinile și nasul. Poarta curții rămâne închisă. Prelungitoarele și cablurile luminițelor nu sunt în calea lui."
     },
     {
       "id": "s16-2-3-z7-mental",
@@ -2608,19 +2911,25 @@
       "zi": 7,
       "zi_nume": "Duminică",
       "pilon": "mental",
-      "titlu": "Cartea cu apa",
-      "durata_min": 4,
+      "titlu": "Cartea lui Cezar: apa",
+      "durata_min": 7,
       "mod_default": "A",
       "materiale": [
-        "carte cu imagini"
+        "cartea lui Cezar, cu paginile apei",
+        "cartea „Fructe și legume”"
       ],
       "pasi": [
-        "El întoarce pagina.",
-        "Arătați apă sau pahar din imagine dacă e clar: „Apă.”"
+        "Adăugați în cartea lui pozele săptămânii: el bea din pahar, toarnă, spală merele, udă bradul.",
+        "Răsfoiți: „Unde e Cezar? Toarnă apă!”",
+        "La fiecare pagină: „Arată-mi paharul. Unde e bradul?” Arată el.",
+        "Căutați apoi mărul și în cartea cu fructe: „Pe acesta l-ai spălat!”"
       ],
-      "gata_cand": "A întors pagina sau a privit.",
+      "gata_cand": "A arătat în poze cel puțin două lucruri din săptămâna lui.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Imită ce face Cezar în poză: bea dintr-un pahar gol, toarnă.",
+      "provocare": "Arătați o poză; aduce el obiectul adevărat din cameră, paharul sau cana.",
+      "siguranta": "Paginile sunt acoperite cu folie și au colțurile rotunjite; inelele sunt mai mari de 3,2 cm sau sunt înlocuite cu o sfoară scurtă, legată strâns."
     },
     {
       "id": "s16-2-3-z7-resurse",
@@ -2629,19 +2938,26 @@
       "zi": 7,
       "zi_nume": "Duminică",
       "pilon": "resurse",
-      "titlu": "Paharul pe raft",
-      "durata_min": 4,
+      "titlu": "Tava lui, gata pentru săptămâna viitoare",
+      "durata_min": 5,
       "mod_default": "A",
       "materiale": [
-        "pahar"
+        "tava lui",
+        "paharul lui deschis",
+        "cana de turnat"
       ],
       "pasi": [
-        "Puneți paharul pe raft sau la chiuvetă.",
-        "„La loc.”"
+        "Duminică seara, verificați tava: paharul și cana sunt acolo?",
+        "Lipsește ceva? Caută el prin casă; ați lăsat paharul în bucătărie.",
+        "Pune totul pe tavă.",
+        "„Totul e gata pentru mâine.”"
       ],
-      "gata_cand": "A ajutat cu paharul.",
+      "gata_cand": "A găsit ce lipsea și a pus pe tavă.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Șterge tava cu buretele înainte.",
+      "provocare": "Lipsesc două lucruri, în locuri diferite; le caută pe rând.",
+      "siguranta": "Tava stă pe o măsuță joasă sau pe raftul de jos, ca să nu se urce după ea."
     },
     {
       "id": "s16-2-3-z7-social",
@@ -2651,16 +2967,24 @@
       "zi_nume": "Duminică",
       "pilon": "social",
       "titlu": "Noapte bună",
-      "durata_min": 3,
+      "durata_min": 5,
       "mod_default": "A",
-      "materiale": [],
-      "pasi": [
-        "„Noapte bună.”",
-        "Lumină mică, fără grabă."
+      "materiale": [
+        "veioza",
+        "bradul luminat"
       ],
-      "gata_cand": "A auzit ritualul de noapte.",
+      "pasi": [
+        "Seara, în fața bradului luminat: „Noapte bună, brad!”",
+        "Stingeți voi luminițele; el face „pa”.",
+        "Lumină mică, fără grabă; o gură de apă înainte de culcare.",
+        "„Noapte bună, Cezar.”"
+      ],
+      "gata_cand": "A făcut „pa” bradului sau a stins veioza cu voi.",
       "tema_saptamana": "Apă și sete",
-      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+      "nota": null,
+      "pas_in_plus": "Pune ursulețul la culcare și îl învelește.",
+      "provocare": "Răsfoiți cartea lui la pagina cu bradul: arată el bradul din poză, apoi pe cel adevărat.",
+      "siguranta": "Bradul e prins bine în suport; pe ramurile de jos nu stau globuri de sticlă sau ornamente mici, iar cablul luminițelor e la spate. Apa din suportul bradului nu se bea. Telecomanda luminițelor, cu baterii mici, stă sus, la adult."
     }
   ]
 }
