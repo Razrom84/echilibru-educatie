@@ -17,8 +17,8 @@ BACKUP_PATH = ROOT / "docs" / "backup" / "live-1-2-S15-S16-backup-20261207.json"
 BACKUP_SHA = "935473c84c7222e21ada62ef19aa8b5a16b29d9201191b0d6233656108189f85"
 SEED_PATH = ROOT / "content" / "seed-s13-s16-banda-1-2.json"
 MATERIALS_PATH = ROOT / "content" / "materiale-s15-s16-banda-1-2.json"
-CONTENT_SQL = ROOT / "supabase" / "migrations" / "20261207110000_gifted_b12_s15s16_continut.sql"
-ROLLBACK_SQL = ROOT / "supabase" / "rollback" / "20261207110000_gifted_b12_s15s16_rollback.sql"
+CONTENT_SQL = ROOT / "supabase" / "migrations" / "20261207084053_gifted_b12_s15s16_continut.sql"
+ROLLBACK_SQL = ROOT / "supabase" / "rollback" / "20261207084053_gifted_b12_s15s16_rollback.sql"
 BACKUP_TABLE = "backup_20261207_b12_s15s16"
 N = 56
 
@@ -344,7 +344,7 @@ $b12s15$;
 def write_rollback(materials) -> None:
     ids = ", ".join(sql_text(m["id"]) for m in materials)
     ROLLBACK_SQL.write_text(
-        f"""-- Revenire manuală pentru 20261207110000_gifted_b12_s15s16_continut.sql. NU se rulează automat.
+        f"""-- Revenire manuală pentru 20261207084053_gifted_b12_s15s16_continut.sql. NU se rulează automat.
 -- Pune înapoi cele {N} activități din {BACKUP_TABLE} (titlu, materiale, durata, pași,
 -- „gata când”, nota) și golește treptele. Scoate materialele b12 S15–S16.
 -- Nu șterge activități, nu atinge copiii, bifele, notele sau pozele.
