@@ -1,4 +1,4 @@
--- Revenire manuală pentru 20261207110000_gifted_b12_s15s16_continut.sql. NU se rulează automat.
+-- Revenire manuală pentru 20261207084053_gifted_b12_s15s16_continut.sql. NU se rulează automat.
 -- Pune înapoi cele 56 activități din backup_20261207_b12_s15s16 (titlu, materiale, durata, pași,
 -- „gata când”, nota) și golește treptele. Scoate materialele b12 S15–S16.
 -- Nu șterge activități, nu atinge copiii, bifele, notele sau pozele.
