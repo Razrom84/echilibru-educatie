@@ -1,6 +1,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import rawCatalog23 from "../../content/materiale-s1-s4-banda-2-3.json";
-import rawCatalog12 from "../../content/materiale-s13-s14-banda-1-2.json";
+import rawCatalog12a from "../../content/materiale-s13-s14-banda-1-2.json";
+import rawCatalog12b from "../../content/materiale-s15-s16-banda-1-2.json";
 import { liveIdForSeed, type CatalogBand } from "@/lib/catalog-parity";
 import { PILLAR_META } from "@/lib/pillars";
 import { getSeedActivities } from "@/lib/seed/week1";
@@ -64,6 +65,17 @@ type CatalogFile = {
   materiale: CatalogMaterial[];
 };
 
+/** Band 1–2 catalog: S13–S14 (17.11) and S15–S16 (07.12), one file per batch. */
+const rawCatalog12: CatalogFile = (() => {
+  const a = rawCatalog12a as unknown as CatalogFile;
+  const b = rawCatalog12b as unknown as CatalogFile;
+  return {
+    data_verificare: b.data_verificare ?? a.data_verificare,
+    saptamani: [...a.saptamani, ...b.saptamani],
+    materiale: [...a.materiale, ...b.materiale],
+  };
+})();
+
 /**
  * Gifted weeks per band, each with its local catalog. Add a band or a week
  * here; nothing else in the code is tied to one band.
@@ -71,7 +83,7 @@ type CatalogFile = {
  */
 export const GIFTED_CONFIG: Record<CatalogBand, { weeks: readonly number[]; catalog: CatalogFile }> = {
   "2-3": { weeks: [1, 2, 3, 4], catalog: rawCatalog23 as CatalogFile },
-  "1-2": { weeks: [13, 14], catalog: rawCatalog12 as unknown as CatalogFile },
+  "1-2": { weeks: [13, 14, 15, 16], catalog: rawCatalog12 },
 };
 
 export const MATERIAL_ID_PREFIX: Record<CatalogBand, string> = { "2-3": "", "1-2": "b12-" };

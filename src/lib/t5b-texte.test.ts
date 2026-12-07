@@ -135,6 +135,8 @@ describe("T5b texte aprobate", () => {
       // S1–S4 on band 2–3 are the gifted catalog now. The older T5b wording
       // stays in the fixture as the pre-image; gifted-s1-s4.test.ts checks it.
       if (row.banda === "2-3" && row.saptamana <= 4) continue;
+      // Same for 1–2 S13–S16 (gifted since 17.11 and 07.12).
+      if (row.banda === "1-2" && row.saptamana >= 13 && row.saptamana <= 16) continue;
       const seed = seedOf(row);
       const step1 = A_STEP1[row.id] ?? B_STEP1[row.id];
       const rewroteSteps =

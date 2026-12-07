@@ -1,0 +1,1347 @@
+[
+ {
+  "id": "s15-2-3-z1-fizic",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 1,
+  "pilon": "fizic",
+  "titlu": "La masă pe scaun",
+  "durata_min": 5,
+  "mod_default": "A",
+  "materiale": [
+   "scaun"
+  ],
+  "pasi": [
+   "Mergeți la masă. Așezați-vă pe scaun.",
+   "„Masă. Scaun.” pe scurt."
+  ],
+  "gata_cand": "S-a așezat la masă sau a încercat.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z1-mental",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 1,
+  "pilon": "mental",
+  "titlu": "Farfuria pe masă",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "farfurie"
+  ],
+  "pasi": [
+   "Arătați farfuria: „Farfurie.”",
+   "Puneți-o pe masă: „Pe masă.”"
+  ],
+  "gata_cand": "A privit farfuria pe masă.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z1-resurse",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 1,
+  "pilon": "resurse",
+  "titlu": "Farfuria la chiuvetă după",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "farfurie"
+  ],
+  "pasi": [
+   "Duceți farfuria la chiuvetă împreună.",
+   "„La loc. La chiuvetă.”"
+  ],
+  "gata_cand": "A ajutat cu farfuria.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z1-social",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 1,
+  "pilon": "social",
+  "titlu": "Stăm la masă împreună",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [],
+  "pasi": [
+   "Stați amândoi la masă 1 minut.",
+   "„Împreună. Masă.”"
+  ],
+  "gata_cand": "A stat pe scurt la masă cu adultul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z2-fizic",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 2,
+  "pilon": "fizic",
+  "titlu": "Gustare cu mâna",
+  "durata_min": 5,
+  "mod_default": "A",
+  "materiale": [
+   "gustare mică"
+  ],
+  "pasi": [
+   "Oferiți o bucată mică de gustare.",
+   "„Gustare. Mână.” Fără forțare."
+  ],
+  "gata_cand": "A luat sau a gustat pe scurt.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z2-mental",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 2,
+  "pilon": "mental",
+  "titlu": "Mâncare pe farfurie",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "farfurie",
+   "gustare"
+  ],
+  "pasi": [
+   "Arătați: „Mâncare. Pe farfurie.”",
+   "Atingeți farfuria pe scurt."
+  ],
+  "gata_cand": "A văzut mâncarea pe farfurie.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z2-resurse",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 2,
+  "pilon": "resurse",
+  "titlu": "Șervețelul la loc",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "șervețel"
+  ],
+  "pasi": [
+   "Ștergeți gura pe scurt dacă e nevoie.",
+   "Puneți șervețelul la loc: „La loc.”"
+  ],
+  "gata_cand": "A ajutat cu șervețelul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z2-social",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 2,
+  "pilon": "social",
+  "titlu": "Ține gustarea",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "gustare"
+  ],
+  "pasi": [
+   "Oferiți: „Ține.”",
+   "Primiți înapoi blând dacă dă, fără forțare."
+  ],
+  "gata_cand": "A primit sau a oferit gustarea.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z3-fizic",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 3,
+  "pilon": "fizic",
+  "titlu": "Lingura la gură pe scurt",
+  "durata_min": 5,
+  "mod_default": "A",
+  "materiale": [
+   "lingură",
+   "mâncare moale"
+  ],
+  "pasi": [
+   "Țineți lingura împreună.",
+   "Duți-o spre gură dacă vrea: „Lingură.”"
+  ],
+  "gata_cand": "A ținut lingura sau a gustat.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z3-mental",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 3,
+  "pilon": "mental",
+  "titlu": "Lingură și farfurie",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "lingură",
+   "farfurie"
+  ],
+  "pasi": [
+   "Arătați: „Lingură.”",
+   "Arătați: „Farfurie.”"
+  ],
+  "gata_cand": "A privit ambele obiecte.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z3-resurse",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 3,
+  "pilon": "resurse",
+  "titlu": "Lingura la chiuvetă",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "lingură"
+  ],
+  "pasi": [
+   "Duceți lingura la chiuvetă.",
+   "„La loc.”"
+  ],
+  "gata_cand": "A ajutat cu lingura.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z3-social",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 3,
+  "pilon": "social",
+  "titlu": "Mâncăm pe rând cu lingura",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "lingură"
+  ],
+  "pasi": [
+   "Voi gustați pe scurt. „Acum tu.”",
+   "Așteptați fără grabă."
+  ],
+  "gata_cand": "A participat pe rând sau a privit.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z4-fizic",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 4,
+  "pilon": "fizic",
+  "titlu": "Cărăm paharul la masă",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "pahar"
+  ],
+  "pasi": [
+   "El ține paharul (sau pe jumătate cu voi).",
+   "Mergeți 3–5 pași până la masă: „Pahar. Masă.”"
+  ],
+  "gata_cand": "A cărat paharul câțiva pași.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z4-mental",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 4,
+  "pilon": "mental",
+  "titlu": "Pahar lângă farfurie",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "farfurie"
+  ],
+  "pasi": [
+   "Puneți paharul lângă farfurie.",
+   "„Pahar. Farfurie. Lângă.”"
+  ],
+  "gata_cand": "A văzut paharul lângă farfurie.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:12:59.426595+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z4-resurse",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 4,
+  "pilon": "resurse",
+  "titlu": "Paharul la chiuvetă după masă",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "pahar"
+  ],
+  "pasi": [
+   "După masă, duceți paharul la chiuvetă împreună.",
+   "„La loc.”"
+  ],
+  "gata_cand": "A ajutat cu paharul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z4-social",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 4,
+  "pilon": "social",
+  "titlu": "Mulțumesc la masă",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [],
+  "pasi": [
+   "La masă, după o înghițitură: „Mulțumesc.”",
+   "Modelați voi; el imită dacă vrea."
+  ],
+  "gata_cand": "A auzit și/sau a încercat cuvântul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z5-fizic",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 5,
+  "pilon": "fizic",
+  "titlu": "Spălăm mâinile înainte de masă",
+  "durata_min": 5,
+  "mod_default": "A",
+  "materiale": [
+   "apă",
+   "săpun"
+  ],
+  "pasi": [
+   "Spălați mâinile împreună pe scurt.",
+   "„Mâini. Curate. Masă.”"
+  ],
+  "gata_cand": "A spălat mâinile sau a încercat.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z5-mental",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 5,
+  "pilon": "mental",
+  "titlu": "Înainte de masă, după masă",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [],
+  "pasi": [
+   "La chiuvetă: „Înainte. Masă.”",
+   "După mâncare: „După. Gata.”"
+  ],
+  "gata_cand": "A auzit înainte și după.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z5-resurse",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 5,
+  "pilon": "resurse",
+  "titlu": "Prosopul la loc după mâini",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "prosop"
+  ],
+  "pasi": [
+   "Ștergeți mâinile pe scurt.",
+   "Agățați prosopul: „La loc.”"
+  ],
+  "gata_cand": "A ajutat cu prosopul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z5-social",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 5,
+  "pilon": "social",
+  "titlu": "Chemați la masă",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [],
+  "pasi": [
+   "Spuneți împreună: „La masă!”",
+   "Duceți-l spre masă fără grabă."
+  ],
+  "gata_cand": "A mers spre masă sau a auzit chemarea.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z6-fizic",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 6,
+  "pilon": "fizic",
+  "titlu": "Gustare în curte",
+  "durata_min": 6,
+  "mod_default": "A",
+  "materiale": [
+   "gustare",
+   "pătură opțională"
+  ],
+  "pasi": [
+   "Așezați-vă pe pătură sau pe treaptă.",
+   "Gustare mică împreună: „Gustare.”"
+  ],
+  "gata_cand": "A gustat sau a stat la gustare.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z6-mental",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 6,
+  "pilon": "mental",
+  "titlu": "Ce mâncăm azi?",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "gustare"
+  ],
+  "pasi": [
+   "Arătați gustarea: „Mere.” sau „Pâine.” după ce e.",
+   "„Mâncare. Azi.”"
+  ],
+  "gata_cand": "A privit și a auzit numele.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z6-resurse",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 6,
+  "pilon": "resurse",
+  "titlu": "Ambalajul / farfuria la loc",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "farfurie sau ambalaj"
+  ],
+  "pasi": [
+   "Adunați resturile pe scurt.",
+   "„La loc.” la chiuvetă sau coș."
+  ],
+  "gata_cand": "A ajutat la strâns.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z6-social",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 6,
+  "pilon": "social",
+  "titlu": "Împărțim gustarea",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "gustare"
+  ],
+  "pasi": [
+   "Rupeți sau separați în două pe scurt.",
+   "„Pentru tine. Pentru mine.”"
+  ],
+  "gata_cand": "A primit o parte sau a privit.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z7-fizic",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 7,
+  "pilon": "fizic",
+  "titlu": "Plimbare liberă după masă",
+  "durata_min": 6,
+  "mod_default": "A",
+  "materiale": [],
+  "pasi": [
+   "El dictează direcția pe scurt după masă.",
+   "Voi numiți „masă” doar dacă arată spre ea."
+  ],
+  "gata_cand": "A mers liber câteva minute.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z7-mental",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 7,
+  "pilon": "mental",
+  "titlu": "Carte cu mâncare",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "carte cu imagini"
+  ],
+  "pasi": [
+   "El întoarce pagina.",
+   "Arătați mâncare din imagine dacă e clar: „Mâncare.”"
+  ],
+  "gata_cand": "A întors pagina sau a privit.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z7-resurse",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 7,
+  "pilon": "resurse",
+  "titlu": "Farfuriile la loc",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "farfurie"
+  ],
+  "pasi": [
+   "Duceți o farfurie la chiuvetă sau dulap.",
+   "„La loc.”"
+  ],
+  "gata_cand": "A ajutat cu farfuria.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s15-2-3-z7-social",
+  "banda": "1-2",
+  "saptamana": 15,
+  "zi": 7,
+  "pilon": "social",
+  "titlu": "Noapte bună",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [],
+  "pasi": [
+   "„Noapte bună.”",
+   "Lumină mică, fără grabă."
+  ],
+  "gata_cand": "A auzit ritualul de noapte.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Mâncare împreună",
+  "created_at": "2026-09-05T10:13:15.108576+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z1-fizic",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 1,
+  "pilon": "fizic",
+  "titlu": "Bem apă din pahar",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "apă"
+  ],
+  "pasi": [
+   "Oferiți paharul cu puțină apă.",
+   "„Apă. Beau.” Fără forțare."
+  ],
+  "gata_cand": "A băut sau a gustat apă.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z1-mental",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 1,
+  "pilon": "mental",
+  "titlu": "Pahar cu apă",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "apă"
+  ],
+  "pasi": [
+   "Arătați paharul: „Pahar. Apă.”",
+   "Atingeți paharul pe scurt."
+  ],
+  "gata_cand": "A privit paharul cu apă.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z1-resurse",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 1,
+  "pilon": "resurse",
+  "titlu": "Paharul la chiuvetă",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "pahar"
+  ],
+  "pasi": [
+   "Duceți paharul la chiuvetă împreună.",
+   "„La loc.”"
+  ],
+  "gata_cand": "A ajutat cu paharul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z1-social",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 1,
+  "pilon": "social",
+  "titlu": "Bem apă împreună",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "apă"
+  ],
+  "pasi": [
+   "Beți voi o înghițitură. „Apă.”",
+   "Oferiți-i paharul: „Și tu.” fără forțare."
+  ],
+  "gata_cand": "A văzut sau a băut împreună.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z2-fizic",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 2,
+  "pilon": "fizic",
+  "titlu": "Turnăm puțină apă",
+  "durata_min": 5,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "cana cu apă"
+  ],
+  "pasi": [
+   "Țineți cana împreună. Turnați puțin în pahar.",
+   "„Turnăm. Apă.”"
+  ],
+  "gata_cand": "A ajutat la turnat sau a privit.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z2-mental",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 2,
+  "pilon": "mental",
+  "titlu": "Gol și cu apă",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "apă"
+  ],
+  "pasi": [
+   "Arătați paharul gol: „Gol.”",
+   "Turnați puțin: „Cu apă.”"
+  ],
+  "gata_cand": "A văzut gol și cu apă.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z2-resurse",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 2,
+  "pilon": "resurse",
+  "titlu": "Cana la loc pe masă",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "cană"
+  ],
+  "pasi": [
+   "Puneți cana pe masă sau pe raft.",
+   "„La loc.”"
+  ],
+  "gata_cand": "A ajutat cu cana.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z2-social",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 2,
+  "pilon": "social",
+  "titlu": "Turnăm pe rând",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "apă"
+  ],
+  "pasi": [
+   "Voi turnați o dată. „Acum tu.”",
+   "Așteptați fără grabă, țineți paharul stabil."
+  ],
+  "gata_cand": "A turnat sau a ținut paharul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z3-fizic",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 3,
+  "pilon": "fizic",
+  "titlu": "Cărăm paharul cu apă 5 pași",
+  "durata_min": 5,
+  "mod_default": "A",
+  "materiale": [
+   "pahar cu puțină apă"
+  ],
+  "pasi": [
+   "El ține paharul (sau pe jumătate cu voi).",
+   "Mergeți 5 pași: „Cărăm. Apă.”"
+  ],
+  "gata_cand": "A cărat paharul câțiva pași.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z3-mental",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 3,
+  "pilon": "mental",
+  "titlu": "Unde e apa?",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "pahar cu apă"
+  ],
+  "pasi": [
+   "Puneți paharul la vedere.",
+   "„Unde e apa? Uite.”"
+  ],
+  "gata_cand": "A arătat sau a privit paharul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z3-resurse",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 3,
+  "pilon": "resurse",
+  "titlu": "Paharul pe masă la locul lui",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "pahar"
+  ],
+  "pasi": [
+   "Așezați paharul pe masă la locul cunoscut.",
+   "„La loc. Pe masă.”"
+  ],
+  "gata_cand": "A ajutat să așeze paharul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z3-social",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 3,
+  "pilon": "social",
+  "titlu": "Dăm paharul adultului",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "pahar"
+  ],
+  "pasi": [
+   "El oferă paharul: „Ține.”",
+   "Voi primiți și mulțumiți pe scurt."
+  ],
+  "gata_cand": "A dat sau a primit paharul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z4-fizic",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 4,
+  "pilon": "fizic",
+  "titlu": "Spălăm mâinile cu apă",
+  "durata_min": 5,
+  "mod_default": "A",
+  "materiale": [
+   "apă",
+   "săpun"
+  ],
+  "pasi": [
+   "Deschideți robinetul pe scurt împreună.",
+   "„Apă pe mâini.” Ștergeți-vă."
+  ],
+  "gata_cand": "A spălat mâinile sau a atins apa.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z4-mental",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 4,
+  "pilon": "mental",
+  "titlu": "Apă de la robinet",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [],
+  "pasi": [
+   "Arătați robinetul: „Robinet. Apă.”",
+   "Deschideți și închideți pe scurt."
+  ],
+  "gata_cand": "A văzut apa de la robinet.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:34.799964+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z4-resurse",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 4,
+  "pilon": "resurse",
+  "titlu": "Prosopul după apă pe mâini",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "prosop"
+  ],
+  "pasi": [
+   "Ștergeți mâinile.",
+   "Agățați prosopul: „La loc.”"
+  ],
+  "gata_cand": "A ajutat cu prosopul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z4-social",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 4,
+  "pilon": "social",
+  "titlu": "Spălăm pe rând",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "apă"
+  ],
+  "pasi": [
+   "Voi spălați o mână. „Acum tu.”",
+   "Așteptați fără grabă."
+  ],
+  "gata_cand": "A spălat pe rând sau a privit.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z5-fizic",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 5,
+  "pilon": "fizic",
+  "titlu": "Bea când e sete",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "apă"
+  ],
+  "pasi": [
+   "Oferiți apă: „Sete? Apă.”",
+   "Beți împreună dacă vrea."
+  ],
+  "gata_cand": "A băut sau a refuzat clar.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z5-mental",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 5,
+  "pilon": "mental",
+  "titlu": "Ți-e sete?",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "apă"
+  ],
+  "pasi": [
+   "Spuneți: „Sete.”",
+   "Arătați paharul: „Apă.”"
+  ],
+  "gata_cand": "A auzit sete și apă.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z5-resurse",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 5,
+  "pilon": "resurse",
+  "titlu": "Paharul plin puțin, apoi la loc",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "apă"
+  ],
+  "pasi": [
+   "Turnați puțină apă. Beți pe scurt.",
+   "Puneți paharul la loc: „La loc.”"
+  ],
+  "gata_cand": "A băut și a ajutat cu paharul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z5-social",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 5,
+  "pilon": "social",
+  "titlu": "Oferim apă cuiva din casă",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "apă"
+  ],
+  "pasi": [
+   "Duceți paharul unui adult: „Apă?”",
+   "Stați pe scurt, fără forțare."
+  ],
+  "gata_cand": "A participat la oferit.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z6-fizic",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 6,
+  "pilon": "fizic",
+  "titlu": "Bem afară",
+  "durata_min": 5,
+  "mod_default": "A",
+  "materiale": [
+   "pahar sau sticlă cu apă"
+  ],
+  "pasi": [
+   "Ieșiți 1–2 minute cu apa.",
+   "Beți pe scurt: „Apă. Afară.”"
+  ],
+  "gata_cand": "A băut afară sau a ținut paharul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z6-mental",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 6,
+  "pilon": "mental",
+  "titlu": "Plantă și apă",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "plantă",
+   "apă puțină"
+  ],
+  "pasi": [
+   "Arătați planta: „Plantă.”",
+   "Turnați puțină apă la rădăcină: „Apă.”"
+  ],
+  "gata_cand": "A privit udatul plantei.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z6-resurse",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 6,
+  "pilon": "resurse",
+  "titlu": "Sticla / paharul la loc după afară",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "pahar sau sticlă"
+  ],
+  "pasi": [
+   "Intrați. Puneți paharul la loc.",
+   "„La loc.”"
+  ],
+  "gata_cand": "A ajutat să pună paharul la loc.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z6-social",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 6,
+  "pilon": "social",
+  "titlu": "Bem apă după joacă afară",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [
+   "pahar",
+   "apă"
+  ],
+  "pasi": [
+   "După pași afară: oferiți apă.",
+   "„Apă. Împreună.”"
+  ],
+  "gata_cand": "A băut sau a acceptat paharul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z7-fizic",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 7,
+  "pilon": "fizic",
+  "titlu": "Plimbare, apoi bem apă",
+  "durata_min": 6,
+  "mod_default": "A",
+  "materiale": [],
+  "pasi": [
+   "El dictează direcția pe scurt.",
+   "La final oferiți apă dacă vrea."
+  ],
+  "gata_cand": "A mers liber câteva minute.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z7-mental",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 7,
+  "pilon": "mental",
+  "titlu": "Carte: apă și pahar",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "carte cu imagini"
+  ],
+  "pasi": [
+   "El întoarce pagina.",
+   "Arătați apă sau pahar din imagine dacă e clar: „Apă.”"
+  ],
+  "gata_cand": "A întors pagina sau a privit.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z7-resurse",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 7,
+  "pilon": "resurse",
+  "titlu": "Paharul pe raft la loc",
+  "durata_min": 4,
+  "mod_default": "A",
+  "materiale": [
+   "pahar"
+  ],
+  "pasi": [
+   "Puneți paharul pe raft sau la chiuvetă.",
+   "„La loc.”"
+  ],
+  "gata_cand": "A ajutat cu paharul.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ },
+ {
+  "id": "s16-2-3-z7-social",
+  "banda": "1-2",
+  "saptamana": 16,
+  "zi": 7,
+  "pilon": "social",
+  "titlu": "Noapte bună",
+  "durata_min": 3,
+  "mod_default": "A",
+  "materiale": [],
+  "pasi": [
+   "„Noapte bună.”",
+   "Lumină mică, fără grabă."
+  ],
+  "gata_cand": "A auzit ritualul de noapte.",
+  "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza.",
+  "tema_saptamana": "Apă și sete",
+  "created_at": "2026-09-05T10:13:51.119199+00:00",
+  "pas_in_plus": null,
+  "provocare": null,
+  "siguranta": null
+ }
+]

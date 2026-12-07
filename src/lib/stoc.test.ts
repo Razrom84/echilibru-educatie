@@ -59,11 +59,11 @@ const item = (over: Partial<StocItem>): StocItem => ({
 });
 
 describe("gifted config", () => {
-  it("2–3 S1–S4 stays gifted, 1–2 S13–S14 is added, nothing else", () => {
+  it("2–3 S1–S4 stays gifted, 1–2 S13–S16 is added, nothing else", () => {
     expect([1, 2, 3, 4].every((week) => giftedWeek("2-3", week))).toBe(true);
     expect(giftedWeek("2-3", 5)).toBe(false);
-    expect(giftedWeek("1-2", 13) && giftedWeek("1-2", 14)).toBe(true);
-    expect(giftedWeek("1-2", 12) || giftedWeek("1-2", 15) || giftedWeek("1-2", 1)).toBe(false);
+    expect([13, 14, 15, 16].every((week) => giftedWeek("1-2", week))).toBe(true);
+    expect(giftedWeek("1-2", 12) || giftedWeek("1-2", 17) || giftedWeek("1-2", 1)).toBe(false);
     expect(giftedWeek("3-4", 1)).toBe(false);
   });
 
@@ -81,9 +81,9 @@ describe("gifted config", () => {
     }
   });
 
-  it("1–2 materials never show outside S13–S14", () => {
+  it("1–2 materials never show outside S13–S16", () => {
     expect(localWeekMaterials("1-2", 12).materials).toEqual([]);
-    expect(localWeekMaterials("1-2", 15).materials).toEqual([]);
+    expect(localWeekMaterials("1-2", 17).materials).toEqual([]);
   });
 
   it("readWeekMaterials asks Familie for 1–2 S13 even without a local catalog", async () => {
@@ -123,32 +123,34 @@ describe("gifted config", () => {
     expect(applyGiftedCatalog([s12], "1-2", 12)[0]).toBe(s12);
   });
 
-  it("1–2 S13–S14 catalog: 11 materials, b12- ids, Cristina's keys, links to 56 live ids only", () => {
+  it("1–2 S13–S16 catalog: 11 + 12 materials, b12- ids, Cristina's keys, live ids only", () => {
     const all = allCatalogMaterials("1-2");
-    expect(all).toHaveLength(11);
+    expect(all).toHaveLength(23);
     expect(localWeekMaterials("1-2", 13).materials).toHaveLength(5);
     expect(localWeekMaterials("1-2", 14).materials).toHaveLength(6);
+    expect(localWeekMaterials("1-2", 15).materials).toHaveLength(6);
+    expect(localWeekMaterials("1-2", 16).materials).toHaveLength(6);
     const keys = new Set(all.map((m) => m.produs_cheie));
-    for (const key of ["galeata-si-lopatica", "cos-de-la-usa-diy", "cartea-lui-cezar-print", "toba-cratita"]) {
+    for (const key of ["galeata-si-lopatica", "cos-de-la-usa-diy", "cartea-lui-cezar-print", "toba-cratita", "pahar-deschis-silicon", "cana-turnat-plastic"]) {
       expect(keys.has(key)).toBe(true);
     }
     for (const material of all) {
-      expect(material.id).toMatch(/^b12-s1[34]-m\d$/);
-      expect(material.activitati.every((id) => /^s1[34]-2-3-z[1-7]-[a-z]+$/.test(id))).toBe(true);
+      expect(material.id).toMatch(/^b12-s1[3-6]-m\d$/);
+      expect(material.activitati.every((id) => /^s1[3-6]-2-3-z[1-7]-[a-z]+$/.test(id))).toBe(true);
       expect(material.categorie && STOC_CATEGORII.some((c) => c.key === material.categorie)).toBe(true);
       expect(JSON.stringify(material)).not.toMatch(/\*\*|[şţŞŢ]/);
     }
   });
 
-  it("1–2 seed S13–S14 has tiers on all 56 rows and no age note", () => {
-    const rows = [13, 14].flatMap((week) => getSeedActivities(week, "1-2"));
-    expect(rows).toHaveLength(56);
+  it("1–2 seed S13–S16 has tiers on all 112 rows and no age note", () => {
+    const rows = [13, 14, 15, 16].flatMap((week) => getSeedActivities(week, "1-2"));
+    expect(rows).toHaveLength(112);
     for (const row of rows) {
       expect(row.pasi).toHaveLength(4);
       expect(row.pas_in_plus?.trim() && row.provocare?.trim() && row.gata_cand.trim()).toBeTruthy();
       expect(row.nota).toBeNull();
     }
-    expect(getSeedActivities(15, "1-2").every((row) => !row.pas_in_plus)).toBe(true);
+    expect(getSeedActivities(17, "1-2").every((row) => !row.pas_in_plus)).toBe(true);
   });
 
   it("starter items share Cristina's keys, so a ticked bucket covers b12-s14-m4", () => {
@@ -260,10 +262,14 @@ describe("catalog age and safety text", () => {
     }
     // „Mergem la vânătoare de urși”: 12, not 36 from „3–5 ani”.
     expect(minAgeForMaterial(allCatalogMaterials("2-3").find((m) => m.id === "s3-m3"))).toBe(12);
-    // The 11 home materials for 1–2 S13–S14: 12 months, never unknown.
+    // 1–2 S13–S16: every material has an explicit age, never unknown.
+    // The open silicone cup is 6 months (seller page); all the rest 12.
     const b12 = allCatalogMaterials("1-2");
-    expect(b12).toHaveLength(11);
-    for (const material of b12) expect(minAgeForMaterial(material), material.id).toBe(12);
+    expect(b12).toHaveLength(23);
+    for (const material of b12) {
+      const want = material.produs_cheie === "pahar-deschis-silicon" ? 6 : 12;
+      expect(minAgeForMaterial(material), material.id).toBe(want);
+    }
     expect(minAgeForMaterial({ varsta: null })).toBeNull();
   });
 
@@ -289,8 +295,14 @@ describe("catalog age and safety text", () => {
     expect(STOC_SAFETY_NOTE).toContain("șnururi");
   });
 
-  it("home-made 1–2 materials have no buy link", () => {
-    expect(allCatalogMaterials("1-2").every((m) => m.doar_acasa && !m.link)).toBe(true);
+  it("home-made 1–2 materials have no buy link; bought ones have link and price", () => {
+    const all = allCatalogMaterials("1-2");
+    expect(all.filter((m) => m.doar_acasa).every((m) => !m.link)).toBe(true);
+    const bought = all.filter((m) => !m.doar_acasa);
+    expect(bought.map((m) => m.id).sort()).toEqual(
+      ["b12-s15-m1", "b12-s15-m2", "b12-s15-m5", "b12-s16-m1", "b12-s16-m2", "b12-s16-m5"],
+    );
+    expect(bought.every((m) => m.link?.startsWith("https://www.emag.ro/") && m.pret)).toBe(true);
   });
 });
 

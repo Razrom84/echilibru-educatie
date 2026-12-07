@@ -564,6 +564,9 @@ describe("P5 titluri aprobate (T4)", () => {
     );
 
     for (const row of P5_TITLES) {
+      // 1–2 S13–S16 are the gifted catalog now; the P5 title is the pre-image,
+      // locked in the gifted backups (docs/backup) and checked by the migrations.
+      if (row.band === "1-2" && row.week >= 13 && row.week <= 16) continue;
       const own = getSeedActivities(row.week, row.band).find(
         (activity) => activity.id === row.seedId,
       );

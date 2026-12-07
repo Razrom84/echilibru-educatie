@@ -1,0 +1,4880 @@
+{
+ "banda": "1-2",
+ "generat": "2026-12-07",
+ "copil": "Cezar, născut pe 11.06.2025 (18 luni pe 11.12.2026)",
+ "nota_format": "Ca b12-s13-s14/data.json. live_id e id-ul exact din Familie (fără mapare), banda 1-2. siguranta goală înseamnă NULL în bază; nota e NULL pe toate rândurile. Cheile de sus data_verificare, saptamani și materiale repetă catalogul în formatul din content/materiale-s13-s14-banda-1-2.json; materiale_activitati sunt legăturile activitate–material.",
+ "weeks": [
+  {
+   "n": 15,
+   "theme": "Mâncare împreună",
+   "range": "7–13 decembrie 2026",
+   "info": [
+    [
+     "Cezar în săptămâna asta",
+     "17 luni și aproape 4 săptămâni; vineri, 11 decembrie, face 18 luni. Merge sigur, urcă și coboară ținut de mână și începe să se joace „de-a” (hrănește ursulețul). Înțelege instrucțiuni în doi pași; cunoaște aproape toate obiectele și animalele obișnuite, dar încă nu le numește."
+    ],
+    [
+     "Cum vorbim cu el",
+     "îi cerem să arate, să aducă, să pună ceva lângă altceva și să potrivească. Noi numim și extindem; dacă încearcă o silabă, un sunet de animal sau un semn, e un bonus, nu o cerință."
+    ],
+    [
+     "Arcul săptămânii",
+     "luni vine la masă și pune farfuria pe contur; marți ia bucățele cu două degete și potrivește poza cu fructul; miercuri mănâncă singur cu lingura și sortează lingurile de pahare; joi cară paharul și pune masa; vineri își spală mâinile în lighean și îl aduce pe tata la masă; sâmbătă hrănește păsările și își alege gustarea; duminică își vede mesele în cartea lui."
+    ],
+    [
+     "Axe principale",
+     "mâncatul singur (cu degetele, cu lingura, din paharul deschis), poza potrivită cu lucrul adevărat, sortarea pe categorii, „câte unul fiecăruia”, ordinea în doi pași, ajutorul la masă."
+    ],
+    [
+     "Decembrie",
+     "ieșirile sunt scurte, de 5–10 minute; gustarea și picnicul se mută în casă."
+    ],
+    [
+     "Cum folosiți treptele",
+     "baza e de ajuns; „Pas în plus” și „Provocare” le încercați doar dacă baza iese ușor. Dacă refuză, vă opriți."
+    ]
+   ],
+   "activities": [
+    {
+     "day": 1,
+     "pillar": "fizic",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Vine la masă și urcă pe scaun",
+     "live_id": "s15-2-3-z1-fizic",
+     "banda": "1-2",
+     "materiale": "scaunul lui de masă",
+     "materiale_lista": [
+      "scaunul lui de masă"
+     ],
+     "materiale_surse": [
+      {
+       "text": "scaunul lui de masă",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Chemați-l: „La masă!” și bateți ușor cu palma pe scaunul lui.",
+      "Vine el până la masă; dacă se oprește, întindeți mâna și așteptați.",
+      "Urcă pe scaun cu un genunchi întâi, iar voi îl sprijiniți de mijloc.",
+      "Așezat: „Ai ajuns la masă!” Bateți palma."
+     ],
+     "gata": "A venit la masă când l-ați chemat și a încercat să urce pe scaun.",
+     "plus": "Instrucțiune în doi pași: „Adu ursulețul și vino la masă.”",
+     "provocare": "Pe masă stau trei farfurii: a lui, a mamei, a tatei. Merge el la scaunul unde e farfuria lui.",
+     "siguranta": "Scaunul lui de masă e stabil; dacă are centură, o prindeți. Urcă doar cu adultul lângă el.",
+     "nota": null,
+     "live": {
+      "title": "La masă pe scaun",
+      "dur": 5,
+      "materiale": "scaun",
+      "pasi": [
+       "Mergeți la masă. Așezați-vă pe scaun.",
+       "„Masă. Scaun.” pe scurt."
+      ],
+      "gata": "S-a așezat la masă sau a încercat.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: venim la masă și ne așezăm. Nou: vine el la chemare și urcă cu sprijin, nu e doar așezat de adult.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 1,
+     "pillar": "mental",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Farfuria pe conturul ei",
+     "live_id": "s15-2-3-z1-mental",
+     "banda": "1-2",
+     "materiale": "suportul „Masa pusă”; farfuria lui",
+     "materiale_lista": [
+      "suportul „Masa pusă”",
+      "farfuria lui"
+     ],
+     "materiale_surse": [
+      {
+       "text": "suportul „Masa pusă”",
+       "sursa": "m:b12-s15-m3"
+      },
+      {
+       "text": "farfuria lui",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [
+      "suport-masa-contur-print"
+     ],
+     "baza": [
+      "Puneți suportul „Masa pusă” pe masă: „Aici stă farfuria.” Atingeți conturul.",
+      "Îi dați farfuria lui: „Pune farfuria la locul ei.”",
+      "O așază el pe contur; dacă iese strâmb, e bine.",
+      "Ridicați-o împreună și o mai pune o dată."
+     ],
+     "gata": "A pus farfuria pe conturul ei de pe suport.",
+     "plus": "Și paharul: îl pune pe cercul mic, lângă farfurie.",
+     "provocare": "Îi dați, amestecate, paharul, farfuria și lingura: le pune pe fiecare pe conturul potrivit.",
+     "siguranta": "Farfurie de plastic sau de bambus pentru copii; suportul are colțurile rotunjite.",
+     "nota": null,
+     "live": {
+      "title": "Farfuria pe masă",
+      "dur": 3,
+      "materiale": "farfurie",
+      "pasi": [
+       "Arătați farfuria: „Farfurie.”",
+       "Puneți-o pe masă: „Pe masă.”"
+      ],
+      "gata": "A privit farfuria pe masă.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: farfuria pe masă. Nou: o potrivește el pe contur, nu doar o privește.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 1,
+     "pillar": "resurse",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Farfuria lui la chiuvetă",
+     "live_id": "s15-2-3-z1-resurse",
+     "banda": "1-2",
+     "materiale": "farfuria lui",
+     "materiale_lista": [
+      "farfuria lui"
+     ],
+     "materiale_surse": [
+      {
+       "text": "farfuria lui",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "După masă: „Gata. Duci farfuria?”",
+      "Coboară de pe scaun cu ajutorul vostru și ia farfuria goală în mâini.",
+      "O duce până la chiuvetă și v-o dă.",
+      "„Mulțumesc! Farfuria merge la spălat.”"
+     ],
+     "gata": "A dus farfuria goală până la chiuvetă și v-a dat-o.",
+     "plus": "Duce și lingura, pusă în farfurie.",
+     "provocare": "Duce farfuria lui, apoi se întoarce după farfuria de plastic a mamei.",
+     "siguranta": "Doar vase care nu se sparg; cuțitele și vasele de sticlă rămân la adult.",
+     "nota": null,
+     "live": {
+      "title": "Farfuria la chiuvetă după",
+      "dur": 4,
+      "materiale": "farfurie",
+      "pasi": [
+       "Duceți farfuria la chiuvetă împreună.",
+       "„La loc. La chiuvetă.”"
+      ],
+      "gata": "A ajutat cu farfuria.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: farfuria la chiuvetă. Nou: o duce el, de la masă până la voi.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 1,
+     "pillar": "social",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Câte un șervețel pentru fiecare",
+     "live_id": "s15-2-3-z1-social",
+     "banda": "1-2",
+     "materiale": "trei șervețele",
+     "materiale_lista": [
+      "trei șervețele"
+     ],
+     "materiale_surse": [
+      {
+       "text": "trei șervețele",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Țineți în mână trei șervețele: „Unul pentru mama, unul pentru tata, unul pentru Cezar.”",
+      "Îi dați unul: „Dă-i-l mamei.” Îl duce el.",
+      "Apoi următorul, la tata, iar ultimul e al lui.",
+      "Stați toți trei la masă un minut: „Toți avem.”"
+     ],
+     "gata": "A dus câte un șervețel la cel puțin doi oameni de la masă.",
+     "plus": "Pune el șervețelul lângă fiecare farfurie, nu în mână.",
+     "provocare": "Așezați și ursulețul la masă. Așteptați: ia încă un șervețel pentru el sau vă arată că lipsește?",
+     "siguranta": "",
+     "nota": null,
+     "live": {
+      "title": "Stăm la masă împreună",
+      "dur": 3,
+      "materiale": "fără",
+      "pasi": [
+       "Stați amândoi la masă 1 minut.",
+       "„Împreună. Masă.”"
+      ],
+      "gata": "A stat pe scurt la masă cu adultul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: stăm împreună la masă. Nou: împarte el câte un șervețel fiecăruia, unul la unul.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 2,
+     "pillar": "fizic",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Bucățele luate cu două degete",
+     "live_id": "s15-2-3-z2-fizic",
+     "banda": "1-2",
+     "materiale": "bucățele moi de banană sau de măr copt; un castron mic",
+     "materiale_lista": [
+      "bucățele moi de banană sau de măr copt",
+      "un castron mic"
+     ],
+     "materiale_surse": [
+      {
+       "text": "bucățele moi de banană sau de măr copt",
+       "sursa": "casa"
+      },
+      {
+       "text": "un castron mic",
+       "sursa": "lista:castroane-linguri"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Puneți în castron 5–6 bucățele moi, cât unghia degetului mare.",
+      "Arătați cum prindeți una cu degetul mare și cu arătătorul: „Ciupim.”",
+      "Ia el câte una și o mănâncă.",
+      "Când castronul e gol: „Gata!” Îl întoarce el, să vadă."
+     ],
+     "gata": "A prins cel puțin trei bucățele cu degetele și le-a dus la gură.",
+     "plus": "Mută bucățelele din castron pe farfurie, una câte una, apoi le mănâncă.",
+     "provocare": "Două castroane, cu banană și cu măr copt: „Dă-mi o bucată de banană.” Alege el castronul potrivit.",
+     "siguranta": "Bucăți moi, cât unghia degetului mare, mâncate stând jos. Fără boabe întregi de struguri, nuci, floricele sau morcov crud.",
+     "nota": null,
+     "live": {
+      "title": "Gustare cu mâna",
+      "dur": 5,
+      "materiale": "gustare mică",
+      "pasi": [
+       "Oferiți o bucată mică de gustare.",
+       "„Gustare. Mână.” Fără forțare."
+      ],
+      "gata": "A luat sau a gustat pe scurt.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: gustarea cu mâna. Nou: prinde cu două degete și alege după cerere.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 2,
+     "pillar": "mental",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Poza și mâncarea",
+     "live_id": "s15-2-3-z2-mental",
+     "banda": "1-2",
+     "materiale": "cartonașele „Ce mâncăm?”; o banană și un măr",
+     "materiale_lista": [
+      "cartonașele „Ce mâncăm?”",
+      "o banană și un măr"
+     ],
+     "materiale_surse": [
+      {
+       "text": "cartonașele „Ce mâncăm?”",
+       "sursa": "m:b12-s15-m4"
+      },
+      {
+       "text": "o banană și un măr",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [
+      "cartonase-mancare-print"
+     ],
+     "baza": [
+      "Puneți pe masă banana și mărul.",
+      "Arătați cartonașul cu banana: „Unde e banana?”",
+      "Pune el cartonașul lângă banana adevărată.",
+      "La fel cu mărul; apoi gustați împreună din fructul ales."
+     ],
+     "gata": "A pus cel puțin un cartonaș lângă fructul adevărat.",
+     "plus": "Trei mâncăruri și trei cartonașe: adăugați pâinea sau iaurtul.",
+     "provocare": "Ascundeți fructul sub un prosop și arătați doar cartonașul: îl caută și îl scoate pe cel potrivit.",
+     "siguranta": "Cartonașele au colțurile rotunjite și folia bine lipită. Fructele le tăiați voi, în bucăți moi.",
+     "nota": null,
+     "live": {
+      "title": "Mâncare pe farfurie",
+      "dur": 3,
+      "materiale": "farfurie, gustare",
+      "pasi": [
+       "Arătați: „Mâncare. Pe farfurie.”",
+       "Atingeți farfuria pe scurt."
+      ],
+      "gata": "A văzut mâncarea pe farfurie.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: mâncarea arătată. Nou: potrivește poza cu mâncarea adevărată.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 2,
+     "pillar": "resurse",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Șervețelul la coșul de gunoi",
+     "live_id": "s15-2-3-z2-resurse",
+     "banda": "1-2",
+     "materiale": "un șervețel; coșul de gunoi din bucătărie",
+     "materiale_lista": [
+      "un șervețel",
+      "coșul de gunoi din bucătărie"
+     ],
+     "materiale_surse": [
+      {
+       "text": "un șervețel",
+       "sursa": "casa"
+      },
+      {
+       "text": "coșul de gunoi din bucătărie",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "După gustare, îi dați șervețelul: „Ștergem gura.” Se șterge el, voi ajutați.",
+      "„Șervețelul merge la gunoi.” Arătați coșul.",
+      "Îl duce el și îl aruncă.",
+      "Bateți palma: „La loc!”"
+     ],
+     "gata": "A dus șervețelul folosit și l-a aruncat în coș.",
+     "plus": "Șterge el și masa cu buretele umed, înainte să arunce șervețelul.",
+     "provocare": "Doi pași, fără să-i arătați: „Aruncă șervețelul, apoi adu-mi farfuria.”",
+     "siguranta": "Coșul de gunoi are capac, iar sacul stă bine prins; după aceea îi spălați mâinile.",
+     "nota": null,
+     "live": {
+      "title": "Șervețelul la loc",
+      "dur": 4,
+      "materiale": "șervețel",
+      "pasi": [
+       "Ștergeți gura pe scurt dacă e nevoie.",
+       "Puneți șervețelul la loc: „La loc.”"
+      ],
+      "gata": "A ajutat cu șervețelul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: șervețelul după masă. Nou: îl aruncă el, iar „Pas în plus” adaugă ștersul mesei.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 2,
+     "pillar": "social",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "O bucată pentru mama",
+     "live_id": "s15-2-3-z2-social",
+     "banda": "1-2",
+     "materiale": "bucățele moi de fruct",
+     "materiale_lista": [
+      "bucățele moi de fruct"
+     ],
+     "materiale_surse": [
+      {
+       "text": "bucățele moi de fruct",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Puneți în fața lui câteva bucățele.",
+      "Deschideți palma: „Îmi dai și mie una?”",
+      "Vă pune una în palmă; „Mulțumesc!” și o mâncați.",
+      "Apoi îi oferiți voi una: „Pentru tine.”"
+     ],
+     "gata": "V-a dat o bucată când ați întins palma.",
+     "plus": "Duce o bucată pe o farfurioară și celuilalt părinte.",
+     "provocare": "Dă câte una fiecăruia de la masă, inclusiv ursulețului, fără ajutorul vostru.",
+     "siguranta": "Bucăți moi, cât unghia degetului mare, mâncate stând jos. Fără boabe întregi de struguri, nuci, floricele sau morcov crud.",
+     "nota": null,
+     "live": {
+      "title": "Ține gustarea",
+      "dur": 3,
+      "materiale": "gustare",
+      "pasi": [
+       "Oferiți: „Ține.”",
+       "Primiți înapoi blând dacă dă, fără forțare."
+      ],
+      "gata": "A primit sau a oferit gustarea.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: ținem și dăm gustarea. Nou: oferă el, întâi la cerere, apoi din proprie inițiativă.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 3,
+     "pillar": "fizic",
+     "dur": 7,
+     "mod_default": "A",
+     "title": "Lingura duce iaurtul la gură",
+     "live_id": "s15-2-3-z3-fizic",
+     "banda": "1-2",
+     "materiale": "iaurt gros sau piure; lingura lui și un castron",
+     "materiale_lista": [
+      "iaurt gros sau piure",
+      "lingura lui și un castron"
+     ],
+     "materiale_surse": [
+      {
+       "text": "iaurt gros sau piure",
+       "sursa": "casa"
+      },
+      {
+       "text": "lingura lui și un castron",
+       "sursa": "lista:castroane-linguri"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Puneți puțin iaurt gros într-un castron greu sau cu ventuză.",
+      "Încărcați lingura și i-o dați în mână.",
+      "O duce el la gură; voi țineți castronul.",
+      "Încearcă singur să ia din castron; ce cade e în regulă."
+     ],
+     "gata": "A dus singur la gură cel puțin trei linguri.",
+     "plus": "Ia el iaurtul din castron cu lingura, fără să i-o încărcați voi.",
+     "provocare": "Un piure mai moale, care alunecă mai ușor din lingură: îl ține drept până la gură.",
+     "siguranta": "Mâncarea e călduță, verificată pe încheietura voastră; stă jos, la masă, cât mănâncă.",
+     "nota": null,
+     "live": {
+      "title": "Lingura la gură pe scurt",
+      "dur": 5,
+      "materiale": "lingură, mâncare moale",
+      "pasi": [
+       "Țineți lingura împreună.",
+       "Duți-o spre gură dacă vrea: „Lingură.”"
+      ],
+      "gata": "A ținut lingura sau a gustat.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: lingura la gură. Nou: mănâncă singur cu lingura, iar voi doar țineți castronul.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 3,
+     "pillar": "mental",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Lingurile într-un castron, paharele în altul",
+     "live_id": "s15-2-3-z3-mental",
+     "banda": "1-2",
+     "materiale": "trei linguri de plastic sau de lemn și două castroane; trei pahare de plastic",
+     "materiale_lista": [
+      "trei linguri de plastic sau de lemn și două castroane",
+      "trei pahare de plastic"
+     ],
+     "materiale_surse": [
+      {
+       "text": "trei linguri de plastic sau de lemn și două castroane",
+       "sursa": "lista:castroane-linguri"
+      },
+      {
+       "text": "trei pahare de plastic",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Puneți amestecate pe masă trei linguri și trei pahare.",
+      "Puneți o lingură într-un castron: „Aici stau lingurile.” Un pahar merge în celălalt.",
+      "Îi dați pe rând câte unul: „Unde merge?”",
+      "Le sortează el; la final: „Lingurile cu lingurile!”"
+     ],
+     "gata": "A pus cel puțin patru obiecte în castronul potrivit.",
+     "plus": "Adăugați și farfurioare: trei feluri de obiecte, trei locuri.",
+     "provocare": "Fără model: castroanele sunt goale, iar el le grupează cum crede. Apoi întrebați „Unde sunt lingurile?” și arată castronul.",
+     "siguranta": "Doar linguri de plastic sau de lemn și pahare care nu se sparg; fără furculițe și cuțite.",
+     "nota": null,
+     "live": {
+      "title": "Lingură și farfurie",
+      "dur": 3,
+      "materiale": "lingură, farfurie",
+      "pasi": [
+       "Arătați: „Lingură.”",
+       "Arătați: „Farfurie.”"
+      ],
+      "gata": "A privit ambele obiecte.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: lingura și farfuria. Nou: sortează pe categorii, nu doar privește.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 3,
+     "pillar": "resurse",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Lingurile la spălat",
+     "live_id": "s15-2-3-z3-resurse",
+     "banda": "1-2",
+     "materiale": "lingurile de la masă și un castron",
+     "materiale_lista": [
+      "lingurile de la masă și un castron"
+     ],
+     "materiale_surse": [
+      {
+       "text": "lingurile de la masă și un castron",
+       "sursa": "lista:castroane-linguri"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "După masă, puneți un castron gol lângă el: „Strângem lingurile.”",
+      "Pune el lingurile în castron.",
+      "Duce castronul la chiuvetă și vi-l dă.",
+      "„Mulțumesc. Le spălăm.” Se uită cum curge apa."
+     ],
+     "gata": "A strâns lingurile și a dus castronul până la chiuvetă.",
+     "plus": "Strânge și lingurile părinților, de plastic.",
+     "provocare": "Pe masă sunt amestecate linguri și pahare: strânge doar lingurile.",
+     "siguranta": "Doar linguri; cuțitele și furculițele rămân la adult.",
+     "nota": null,
+     "live": {
+      "title": "Lingura la chiuvetă",
+      "dur": 4,
+      "materiale": "lingură",
+      "pasi": [
+       "Duceți lingura la chiuvetă.",
+       "„La loc.”"
+      ],
+      "gata": "A ajutat cu lingura.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: lingura la chiuvetă. Nou: strânge el lingurile și le duce.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 3,
+     "pillar": "social",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Hrănim ursulețul",
+     "live_id": "s15-2-3-z3-social",
+     "banda": "1-2",
+     "materiale": "ursulețul; o lingură și un castron gol",
+     "materiale_lista": [
+      "ursulețul",
+      "o lingură și un castron gol"
+     ],
+     "materiale_surse": [
+      {
+       "text": "ursulețul",
+       "sursa": "lista:ursulet-papusa"
+      },
+      {
+       "text": "o lingură și un castron gol",
+       "sursa": "lista:castroane-linguri"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Așezați ursulețul la masă, lângă el.",
+      "Voi „hrăniți” ursulețul cu lingura goală: „Ham! Bun!”",
+      "Îi dați lingura: „Acum tu îi dai.”",
+      "Pe rând: o lingură pentru ursuleț, una pentru Cezar, din mâncarea lui."
+     ],
+     "gata": "A dus lingura la gura ursulețului cel puțin o dată, prefăcându-se că îl hrănește.",
+     "plus": "Îi șterge ursulețului gura cu un șervețel, după ce a „mâncat”.",
+     "provocare": "Doi musafiri, ursulețul și păpușa: „Acum păpușa.” Le dă pe rând, cum îi cereți.",
+     "siguranta": "",
+     "nota": null,
+     "live": {
+      "title": "Mâncăm pe rând cu lingura",
+      "dur": 3,
+      "materiale": "lingură",
+      "pasi": [
+       "Voi gustați pe scurt. „Acum tu.”",
+       "Așteptați fără grabă."
+      ],
+      "gata": "A participat pe rând sau a privit.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: mâncăm pe rând cu lingura. Nou: joc de-a hrănitul, în care el imită ce face adultul.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 4,
+     "pillar": "fizic",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Cărăm paharul la masă",
+     "live_id": "s15-2-3-z4-fizic",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis; cana de turnat",
+     "materiale_lista": [
+      "paharul lui deschis",
+      "cana de turnat"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s15-m1"
+      },
+      {
+       "text": "cana de turnat",
+       "sursa": "m:b12-s15-m2"
+      }
+     ],
+     "produs_cheie": [
+      "cana-turnat-plastic",
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Turnați din cana de turnat, în paharul lui deschis, apă cât două degete.",
+      "„Duci paharul la masă?” Îl ține el cu ambele mâini.",
+      "Merge 3–5 pași până la masă și îl pune jos.",
+      "Bea o gură stând la masă: „Ai adus apa!”"
+     ],
+     "gata": "A cărat paharul câțiva pași și l-a pus pe masă fără să-l scape.",
+     "plus": "Pune paharul pe cercul lui de pe suportul „Masa pusă”.",
+     "provocare": "Puțin mai multă apă și un drum mai lung, de la bucătărie până la masă.",
+     "siguranta": "Paharul nu se sparge; ștergeți imediat apa vărsată, ca să nu alunece.",
+     "nota": null,
+     "live": {
+      "title": "Cărăm paharul la masă",
+      "dur": 4,
+      "materiale": "pahar",
+      "pasi": [
+       "El ține paharul (sau pe jumătate cu voi).",
+       "Mergeți 3–5 pași până la masă: „Pahar. Masă.”"
+      ],
+      "gata": "A cărat paharul câțiva pași.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: cărăm paharul la masă. Nou: paharul lui deschis, cu apă, pus pe masă de el.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 4,
+     "pillar": "mental",
+     "dur": 7,
+     "mod_default": "A",
+     "title": "Masa pusă: farfuria, paharul, lingura",
+     "live_id": "s15-2-3-z4-mental",
+     "banda": "1-2",
+     "materiale": "suportul „Masa pusă”; paharul lui deschis; farfuria și lingura lui",
+     "materiale_lista": [
+      "suportul „Masa pusă”",
+      "paharul lui deschis",
+      "farfuria și lingura lui"
+     ],
+     "materiale_surse": [
+      {
+       "text": "suportul „Masa pusă”",
+       "sursa": "m:b12-s15-m3"
+      },
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s15-m1"
+      },
+      {
+       "text": "farfuria și lingura lui",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon",
+      "suport-masa-contur-print"
+     ],
+     "baza": [
+      "Puneți suportul pe masă; farfuria, paharul și lingura stau alături.",
+      "„Pune farfuria.” O pune el pe contur.",
+      "„Acum paharul, lângă farfurie.” Apoi lingura.",
+      "Masa e pusă: „Gata, putem mânca!”"
+     ],
+     "gata": "A pus cel puțin două obiecte pe conturul lor de pe suport.",
+     "plus": "Toate trei, la o singură cerere: „Pune masa.”",
+     "provocare": "Fără suport: pune paharul lângă farfurie, cum a văzut pe contur.",
+     "siguranta": "Doar vase care nu se sparg.",
+     "nota": null,
+     "live": {
+      "title": "Pahar lângă farfurie",
+      "dur": 3,
+      "materiale": "pahar, farfurie",
+      "pasi": [
+       "Puneți paharul lângă farfurie.",
+       "„Pahar. Farfurie. Lângă.”"
+      ],
+      "gata": "A văzut paharul lângă farfurie.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: paharul lângă farfurie. Nou: pune el toată masa, după modelul de pe suport.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 4,
+     "pillar": "resurse",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Paharul lui stă pe tavă",
+     "live_id": "s15-2-3-z4-resurse",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis; o tavă",
+     "materiale_lista": [
+      "paharul lui deschis",
+      "o tavă"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s15-m1"
+      },
+      {
+       "text": "o tavă",
+       "sursa": "lista:tava"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Alegeți un loc al paharului: o tavă la înălțimea lui.",
+      "După ce bea: „Unde stă paharul?” Arătați tava.",
+      "Îl duce el și îl pune pe tavă.",
+      "„La locul lui.”"
+     ],
+     "gata": "A pus paharul pe tava lui după ce a băut.",
+     "plus": "Când îi e sete, aduce el paharul de pe tavă.",
+     "provocare": "Lăsați paharul în altă cameră: „Unde e paharul tău?” Îl caută și îl pune la loc pe tavă.",
+     "siguranta": "Tava stă pe o măsuță joasă sau pe raftul de jos, ca să nu se urce după ea.",
+     "nota": null,
+     "live": {
+      "title": "Paharul la chiuvetă după masă",
+      "dur": 4,
+      "materiale": "pahar",
+      "pasi": [
+       "După masă, duceți paharul la chiuvetă împreună.",
+       "„La loc.”"
+      ],
+      "gata": "A ajutat cu paharul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Schimbat: paharul nu mai merge doar la chiuvetă; are un loc al lui, pe tavă, unde îl găsește singur.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 4,
+     "pillar": "social",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Dăm și primim la masă",
+     "live_id": "s15-2-3-z4-social",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis; cana de turnat",
+     "materiale_lista": [
+      "paharul lui deschis",
+      "cana de turnat"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s15-m1"
+      },
+      {
+       "text": "cana de turnat",
+       "sursa": "m:b12-s15-m2"
+      }
+     ],
+     "produs_cheie": [
+      "cana-turnat-plastic",
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "La masă, întindeți mâna: „Îmi dai paharul?”",
+      "Vi-l dă; „Mulțumesc!”, cu un zâmbet și cu mâna pe piept.",
+      "Turnați din cana de turnat puțină apă și i-l dați înapoi: „Poftim.”",
+      "Repetați de 2–3 ori; dacă face și el gestul de mulțumire, bucurați-vă."
+     ],
+     "gata": "V-a dat paharul când i l-ați cerut și l-a primit înapoi.",
+     "plus": "Face el gestul de mulțumire, cu mâna pe piept, când primește paharul.",
+     "provocare": "Dă paharul cui îi cereți: „Dă-i-l lui tata.”",
+     "siguranta": "Paharul nu se sparge, iar apa e puțină.",
+     "nota": null,
+     "live": {
+      "title": "Mulțumesc la masă",
+      "dur": 3,
+      "materiale": "fără",
+      "pasi": [
+       "La masă, după o înghițitură: „Mulțumesc.”",
+       "Modelați voi; el imită dacă vrea."
+      ],
+      "gata": "A auzit și/sau a încercat cuvântul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: „mulțumesc” la masă. Nou: nu-i cerem cuvântul; dă, primește și poate imita gestul. Cuvântul rămâne o invitație.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 5,
+     "pillar": "fizic",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Mâinile în lighean",
+     "live_id": "s15-2-3-z5-fizic",
+     "banda": "1-2",
+     "materiale": "un lighean cu apă călduță; săpun; prosopul lui",
+     "materiale_lista": [
+      "un lighean cu apă călduță",
+      "săpun",
+      "prosopul lui"
+     ],
+     "materiale_surse": [
+      {
+       "text": "un lighean cu apă călduță",
+       "sursa": "casa"
+      },
+      {
+       "text": "săpun",
+       "sursa": "casa"
+      },
+      {
+       "text": "prosopul lui",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Puneți pe jos, pe un prosop, ligheanul cu 2–3 cm de apă călduță.",
+      "„Spălăm mâinile, apoi mâncăm.” Puneți-i un strop de săpun în palme.",
+      "Freacă el palmele, apoi le bagă în apă: „Pleacă spuma!”",
+      "Le șterge pe prosop."
+     ],
+     "gata": "A frecat palmele cu săpun și le-a clătit în apă.",
+     "plus": "Freacă și dosul palmelor și între degete, imitându-vă.",
+     "provocare": "Ia el singur săpunul, apoi spală și mâinile unei păpuși de plastic.",
+     "siguranta": "Adultul stă lângă el tot timpul, chiar și la 2–3 cm de apă. Ștergeți imediat apa de pe jos, ca să nu alunece. Apa e călduță, verificată cu cotul.",
+     "nota": null,
+     "live": {
+      "title": "Spălăm mâinile înainte de masă",
+      "dur": 5,
+      "materiale": "apă, săpun",
+      "pasi": [
+       "Spălați mâinile împreună pe scurt.",
+       "„Mâini. Curate. Masă.”"
+      ],
+      "gata": "A spălat mâinile sau a încercat.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: spălăm mâinile înainte de masă. Nou: ligheanul stă pe jos, la înălțimea lui, ca să lucreze singur, fără să fie ridicat la chiuvetă.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 5,
+     "pillar": "mental",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Întâi mâinile, apoi masa",
+     "live_id": "s15-2-3-z5-mental",
+     "banda": "1-2",
+     "materiale": "cartea lui Cezar",
+     "materiale_lista": [
+      "cartea lui Cezar"
+     ],
+     "materiale_surse": [
+      {
+       "text": "cartea lui Cezar",
+       "sursa": "m:b12-s15-m6"
+      }
+     ],
+     "produs_cheie": [
+      "cartea-lui-cezar-print"
+     ],
+     "baza": [
+      "Înainte de masă: „Întâi spălăm mâinile, apoi mergem la masă.”",
+      "Așteptați: merge el spre lighean?",
+      "După spălat: „Acum masa.” Merge la scaunul lui.",
+      "După masă: „Gata masa. Acum ștergem gura.”"
+     ],
+     "gata": "A mers întâi la spălat și apoi la masă, cu cel mult un semn din partea voastră.",
+     "plus": "„Întâi adu baveta, apoi vino la masă.”",
+     "provocare": "Arătați-i în cartea lui pozele cu ligheanul și cu masa: arată el ce urmează acum.",
+     "siguranta": "",
+     "nota": null,
+     "live": {
+      "title": "Înainte de masă, după masă",
+      "dur": 3,
+      "materiale": "fără",
+      "pasi": [
+       "La chiuvetă: „Înainte. Masă.”",
+       "După mâncare: „După. Gata.”"
+      ],
+      "gata": "A auzit înainte și după.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: înainte și după masă. Nou: urmează o ordine în doi pași, nu doar aude cuvintele.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 5,
+     "pillar": "resurse",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Prosopul în coșul de rufe",
+     "live_id": "s15-2-3-z5-resurse",
+     "banda": "1-2",
+     "materiale": "prosopul lui; coșul de rufe",
+     "materiale_lista": [
+      "prosopul lui",
+      "coșul de rufe"
+     ],
+     "materiale_surse": [
+      {
+       "text": "prosopul lui",
+       "sursa": "casa"
+      },
+      {
+       "text": "coșul de rufe",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "După spălat, se șterge pe prosop.",
+      "„Prosopul e ud. Îl ducem la coșul de rufe.”",
+      "Îl duce el și îl pune în coș.",
+      "Ia un prosop curat din sertarul de jos și vi-l dă."
+     ],
+     "gata": "A dus prosopul ud în coșul de rufe.",
+     "plus": "Duce după masă și baveta murdară, tot la coș.",
+     "provocare": "Două prosoape, unul ud și unul uscat: pe cel ud îl duce la coș, pe cel uscat îl lasă.",
+     "siguranta": "Coșul de rufe e jos și ușor; detergenții stau închiși, sus.",
+     "nota": null,
+     "live": {
+      "title": "Prosopul la loc după mâini",
+      "dur": 4,
+      "materiale": "prosop",
+      "pasi": [
+       "Ștergeți mâinile pe scurt.",
+       "Agățați prosopul: „La loc.”"
+      ],
+      "gata": "A ajutat cu prosopul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Înlocuit: varianta actuală agăța prosopul; acasă nu are unde să-l prindă singur, așa că îl duce la coșul de rufe și aduce unul curat.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 5,
+     "pillar": "social",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Îl aduce pe tata la masă",
+     "live_id": "s15-2-3-z5-social",
+     "banda": "1-2",
+     "materiale": "niciunul",
+     "materiale_lista": [],
+     "materiale_surse": [],
+     "produs_cheie": [],
+     "baza": [
+      "Masa e pusă; tata e în altă cameră.",
+      "„Hai să-l chemăm pe tata la masă!” Îl conduceți până la ușă.",
+      "Merge el la tata și îl trage de mână.",
+      "Tata vine: „M-ai chemat la masă!”"
+     ],
+     "gata": "A mers la tata și l-a adus de mână spre masă.",
+     "plus": "Îi aduce pe amândoi, pe rând.",
+     "provocare": "Fără să meargă cineva cu el: „Du-te și adu-l pe tata.”",
+     "siguranta": "Poarta de siguranță de la scări rămâne închisă cât merge singur prin casă.",
+     "nota": null,
+     "live": {
+      "title": "Chemați la masă",
+      "dur": 3,
+      "materiale": "fără",
+      "pasi": [
+       "Spuneți împreună: „La masă!”",
+       "Duceți-l spre masă fără grabă."
+      ],
+      "gata": "A mers spre masă sau a auzit chemarea.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: chemarea la masă. Nou: îl aduce el pe tata; un „ta-ta” e un bonus, nu o cerință.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 6,
+     "pillar": "fizic",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Pâine pentru păsări, în curte",
+     "live_id": "s15-2-3-z6-fizic",
+     "banda": "1-2",
+     "materiale": "o coajă de pâine; coșul pentru adunat; hainele lui de afară",
+     "materiale_lista": [
+      "o coajă de pâine",
+      "coșul pentru adunat",
+      "hainele lui de afară"
+     ],
+     "materiale_surse": [
+      {
+       "text": "o coajă de pâine",
+       "sursa": "casa"
+      },
+      {
+       "text": "coșul pentru adunat",
+       "sursa": "lista:cos-adunat"
+      },
+      {
+       "text": "hainele lui de afară",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Îmbrăcați-vă și luați în coș o coajă de pâine, ruptă în bucăți mari.",
+      "Afară, mergeți până la locul păsărilor, lângă gard sau lângă copac.",
+      "Aruncă el bucățile pe jos: „Pentru păsărele!”",
+      "Intrați și priviți de la fereastră dacă vin."
+     ],
+     "gata": "A aruncat cel puțin trei bucăți de pâine pentru păsări.",
+     "plus": "Arată pe geam pasărea când vine; faceți împreună „cip-cip”.",
+     "provocare": "A doua zi: „Unde am dus pâinea?” Vă conduce el la același loc.",
+     "siguranta": "E frig: ieșire de 5–10 minute, verificați des mâinile și nasul. Poarta curții rămâne închisă. Nu adunăm nimic de pe jos; dacă gustă din pâinea lui, nu e nicio problemă.",
+     "nota": null,
+     "live": {
+      "title": "Gustare în curte",
+      "dur": 6,
+      "materiale": "gustare, pătură opțională",
+      "pasi": [
+       "Așezați-vă pe pătură sau pe treaptă.",
+       "Gustare mică împreună: „Gustare.”"
+      ],
+      "gata": "A gustat sau a stat la gustare.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Înlocuit: gustarea în curte nu se potrivește cu frigul din decembrie; ieșim scurt și hrănim păsările, iar gustarea rămâne în casă.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 6,
+     "pillar": "mental",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Alege gustarea",
+     "live_id": "s15-2-3-z6-mental",
+     "banda": "1-2",
+     "materiale": "două gustări, o banană și un biscuit; cartea „Fructe și legume”",
+     "materiale_lista": [
+      "două gustări, o banană și un biscuit",
+      "cartea „Fructe și legume”"
+     ],
+     "materiale_surse": [
+      {
+       "text": "două gustări, o banană și un biscuit",
+       "sursa": "casa"
+      },
+      {
+       "text": "cartea „Fructe și legume”",
+       "sursa": "m:b12-s15-m5"
+      }
+     ],
+     "produs_cheie": [
+      "carte-fructe-legume-bebe"
+     ],
+     "baza": [
+      "Țineți în mâini două gustări: o banană și un biscuit.",
+      "„Ce vrei?” Arată el sau ia una.",
+      "Numiți ce a ales: „Banana!”",
+      "Căutați banana și în carte: „Arată-mi banana.”"
+     ],
+     "gata": "A ales o gustare, arătând-o sau luând-o, apoi a arătat-o în carte.",
+     "plus": "Trei variante pe masă.",
+     "provocare": "Alege după poză: deschideți cartea la măr și la banană; arată el poza, iar voi îi dați fructul ales.",
+     "siguranta": "Bucăți moi, cât unghia degetului mare, mâncate stând jos. Fără boabe întregi de struguri, nuci, floricele sau morcov crud.",
+     "nota": null,
+     "live": {
+      "title": "Ce mâncăm azi?",
+      "dur": 3,
+      "materiale": "gustare",
+      "pasi": [
+       "Arătați gustarea: „Mere.” sau „Pâine.” după ce e.",
+       "„Mâncare. Azi.”"
+      ],
+      "gata": "A privit și a auzit numele.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: ce mâncăm azi. Nou: alege el, iar alegerea o găsește și în carte.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 6,
+     "pillar": "resurse",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Strângem după picnicul din casă",
+     "live_id": "s15-2-3-z6-resurse",
+     "banda": "1-2",
+     "materiale": "o pătură; coșul pentru adunat; farfurioare și pahare de plastic",
+     "materiale_lista": [
+      "o pătură",
+      "coșul pentru adunat",
+      "farfurioare și pahare de plastic"
+     ],
+     "materiale_surse": [
+      {
+       "text": "o pătură",
+       "sursa": "casa"
+      },
+      {
+       "text": "coșul pentru adunat",
+       "sursa": "lista:cos-adunat"
+      },
+      {
+       "text": "farfurioare și pahare de plastic",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Faceți un picnic pe pătură, în sufragerie: farfurioare, pahare și câteva bucăți de măr copt.",
+      "La final: „Strângem!” Pune el farfurioarele în coș.",
+      "Apoi paharele; voi împăturiți pătura, iar el o trage de un colț.",
+      "Duceți coșul împreună la bucătărie."
+     ],
+     "gata": "A pus în coș cel puțin trei obiecte de la picnic.",
+     "plus": "Sortează: farfurioarele într-o parte a coșului, paharele în cealaltă.",
+     "provocare": "Caută ce lipsește: o lingură „uitată” sub pătură.",
+     "siguranta": "Bucăți moi, cât unghia degetului mare, mâncate stând jos. Fără boabe întregi de struguri, nuci, floricele sau morcov crud. Vasele sunt de plastic.",
+     "nota": null,
+     "live": {
+      "title": "Ambalajul / farfuria la loc",
+      "dur": 4,
+      "materiale": "farfurie sau ambalaj",
+      "pasi": [
+       "Adunați resturile pe scurt.",
+       "„La loc.” la chiuvetă sau coș."
+      ],
+      "gata": "A ajutat la strâns.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: strângem după gustare. Nou: picnicul se face în casă, din cauza frigului, iar el strânge tot.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 6,
+     "pillar": "social",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Una pentru tine, una pentru mine",
+     "live_id": "s15-2-3-z6-social",
+     "banda": "1-2",
+     "materiale": "bucățele moi de fruct; două farfurioare",
+     "materiale_lista": [
+      "bucățele moi de fruct",
+      "două farfurioare"
+     ],
+     "materiale_surse": [
+      {
+       "text": "bucățele moi de fruct",
+       "sursa": "casa"
+      },
+      {
+       "text": "două farfurioare",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Două farfurioare goale: una în fața lui, una în fața voastră.",
+      "Îi dați 4 bucățele: „Una pentru mine, una pentru tine.” Arătați întâi voi.",
+      "Le împarte el pe farfurii.",
+      "Mâncați împreună."
+     ],
+     "gata": "A pus bucățele pe ambele farfurii.",
+     "plus": "O a treia farfurioară, pentru ursuleț.",
+     "provocare": "Câte una pe rând: o bucățică pe fiecare farfurie, până se termină.",
+     "siguranta": "Bucăți moi, cât unghia degetului mare, mâncate stând jos. Fără boabe întregi de struguri, nuci, floricele sau morcov crud.",
+     "nota": null,
+     "live": {
+      "title": "Împărțim gustarea",
+      "dur": 3,
+      "materiale": "gustare",
+      "pasi": [
+       "Rupeți sau separați în două pe scurt.",
+       "„Pentru tine. Pentru mine.”"
+      ],
+      "gata": "A primit o parte sau a privit.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: împărțim gustarea. Nou: împarte el, pe farfurii.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 7,
+     "pillar": "fizic",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Plimbare liberă după masă",
+     "live_id": "s15-2-3-z7-fizic",
+     "banda": "1-2",
+     "materiale": "hainele lui de afară",
+     "materiale_lista": [
+      "hainele lui de afară"
+     ],
+     "materiale_surse": [
+      {
+       "text": "hainele lui de afară",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "După prânz, îmbrăcați-vă de afară.",
+      "El alege direcția prin curte.",
+      "Treceți pe la locul păsărilor: mai e pâine?",
+      "„Hai acasă” când îi e frig sau obosește."
+     ],
+     "gata": "A mers liber câteva minute și v-a condus la locul păsărilor.",
+     "plus": "Urcă și coboară treapta de la intrare, ținut de mână, de două ori.",
+     "provocare": "Merge pe urmele voastre în zăpadă sau pe marginea unei borduri joase, ținut de mână.",
+     "siguranta": "E frig: ieșire de 5–10 minute, verificați des mâinile și nasul. Poarta curții rămâne închisă. La treaptă și la bordură, adultul e lângă el.",
+     "nota": null,
+     "live": {
+      "title": "Plimbare liberă după masă",
+      "dur": 6,
+      "materiale": "fără",
+      "pasi": [
+       "El dictează direcția pe scurt după masă.",
+       "Voi numiți „masă” doar dacă arată spre ea."
+      ],
+      "gata": "A mers liber câteva minute.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: plimbarea liberă după masă. Nou: drumul trece pe la păsări.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 7,
+     "pillar": "mental",
+     "dur": 7,
+     "mod_default": "A",
+     "title": "Cartea cu fructe și legume",
+     "live_id": "s15-2-3-z7-mental",
+     "banda": "1-2",
+     "materiale": "cartea „Fructe și legume”; un măr și un morcov",
+     "materiale_lista": [
+      "cartea „Fructe și legume”",
+      "un măr și un morcov"
+     ],
+     "materiale_surse": [
+      {
+       "text": "cartea „Fructe și legume”",
+       "sursa": "m:b12-s15-m5"
+      },
+      {
+       "text": "un măr și un morcov",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [
+      "carte-fructe-legume-bebe"
+     ],
+     "baza": [
+      "Răsfoiți cartea împreună; el întoarce paginile.",
+      "„Arată-mi mărul.” Arată el.",
+      "Puneți mărul adevărat lângă poză: „La fel!”",
+      "La fel cu morcovul."
+     ],
+     "gata": "A arătat cel puțin trei fructe sau legume în carte.",
+     "plus": "Aduce el fructul din coș când îl vede în carte.",
+     "provocare": "Arătați un fruct adevărat; găsește el pagina lui.",
+     "siguranta": "Morcovul crud, întreg, e doar de arătat, nu de mușcat.",
+     "nota": null,
+     "live": {
+      "title": "Carte cu mâncare",
+      "dur": 4,
+      "materiale": "carte cu imagini",
+      "pasi": [
+       "El întoarce pagina.",
+       "Arătați mâncare din imagine dacă e clar: „Mâncare.”"
+      ],
+      "gata": "A întors pagina sau a privit.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: cartea cu mâncare. Nou: potrivește poza cu fructul adevărat.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 7,
+     "pillar": "resurse",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Masa strânsă, masa ștearsă",
+     "live_id": "s15-2-3-z7-resurse",
+     "banda": "1-2",
+     "materiale": "farfuria și paharul lui; buretele mare",
+     "materiale_lista": [
+      "farfuria și paharul lui",
+      "buretele mare"
+     ],
+     "materiale_surse": [
+      {
+       "text": "farfuria și paharul lui",
+       "sursa": "m:b12-s15-m1"
+      },
+      {
+       "text": "buretele mare",
+       "sursa": "lista:burete-mare"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "După masă: „Strângem masa.”",
+      "Duce el farfuria și paharul la chiuvetă.",
+      "Îi dați buretele umed: șterge el masa.",
+      "„Masa e curată!”"
+     ],
+     "gata": "A dus cel puțin un vas și a șters masa cu buretele.",
+     "plus": "Împinge scaunul la loc, lângă masă, cu voi.",
+     "provocare": "Doi pași, fără să-i arătați: „Du paharul, apoi adu buretele.”",
+     "siguranta": "Buretele e mare, curat și doar umed, fără detergent. Doar vase care nu se sparg.",
+     "nota": null,
+     "live": {
+      "title": "Farfuriile la loc",
+      "dur": 4,
+      "materiale": "farfurie",
+      "pasi": [
+       "Duceți o farfurie la chiuvetă sau dulap.",
+       "„La loc.”"
+      ],
+      "gata": "A ajutat cu farfuria.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: farfuriile la loc. Nou: strânge și șterge masa, ca la sfârșitul săptămânii.",
+     "theme_live": "Mâncare împreună"
+    },
+    {
+     "day": 7,
+     "pillar": "social",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Noapte bună",
+     "live_id": "s15-2-3-z7-social",
+     "banda": "1-2",
+     "materiale": "cartea lui Cezar, cu paginile noi; veioza",
+     "materiale_lista": [
+      "cartea lui Cezar, cu paginile noi",
+      "veioza"
+     ],
+     "materiale_surse": [
+      {
+       "text": "cartea lui Cezar, cu paginile noi",
+       "sursa": "m:b12-s15-m6"
+      },
+      {
+       "text": "veioza",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [
+      "cartea-lui-cezar-print"
+     ],
+     "baza": [
+      "Răsfoiți cartea lui la paginile noi: el la masă, cu paharul, cu lingura.",
+      "„Arată-mi unde mănâncă Cezar.” Arată el poza.",
+      "Lumină mică, fără grabă; stinge el veioza, cu voi.",
+      "„Noapte bună, Cezar.”"
+     ],
+     "gata": "A arătat o poză din cartea lui sau a stins veioza cu voi.",
+     "plus": "Face „pa” ursulețului, care merge și el la culcare.",
+     "provocare": "Închideți cartea și întrebați: „Unde e paharul tău?” O deschide și caută pagina.",
+     "siguranta": "Cablul veiozei e prins și departe de pat; becul nu se atinge. Paginile cărții sunt acoperite cu folie.",
+     "nota": null,
+     "live": {
+      "title": "Noapte bună",
+      "dur": 3,
+      "materiale": "fără",
+      "pasi": [
+       "„Noapte bună.”",
+       "Lumină mică, fără grabă."
+      ],
+      "gata": "A auzit ritualul de noapte.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: ritualul și titlul. Nou: își vede săptămâna în cartea lui înainte de culcare.",
+     "theme_live": "Mâncare împreună"
+    }
+   ],
+   "materials": [
+    {
+     "n": 1,
+     "title": "Pahar deschis din silicon, 180 ml",
+     "extra": "cumpărat",
+     "bullets": [
+      {
+       "text": "Un pahar mic, fără capac, din silicon moale: nu se sparge și se ține bine în mâinile lui. Cu el învață să bea, să care și să pună paharul la loc, în ambele săptămâni.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Viață practică. Preț văzut pe eMAG pe 7 decembrie 2026: 27,45 lei, fără transport. Stoc: „În stoc”. Vârsta: 6 luni +.",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: joi fizic, joi mental, joi resurse, joi social, duminică resurse.",
+       "sub": []
+      },
+      {
+       "text": "Variantă de casă: Paharul mic din bucătărie.",
+       "sub": [
+        "Cum: 1) alegeți din bucătărie cel mai mic pahar care nu se sparge, de plastic sau de inox, de 150–200 ml; 2) verificați să nu aibă margini ciobite; 3) îl puneți pe tava lui.",
+        "Materiale și unelte: un pahar mic de plastic sau de inox.",
+        "Cost: 0 lei, cu un pahar din casă.",
+        "Durată: 2 minute.",
+        "Siguranță: fără sticlă sau porțelan; marginea paharului e întreagă."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       4,
+       "fizic"
+      ],
+      [
+       4,
+       "mental"
+      ],
+      [
+       4,
+       "resurse"
+      ],
+      [
+       4,
+       "social"
+      ],
+      [
+       7,
+       "resurse"
+      ]
+     ],
+     "uses_text": "Folosit la: joi fizic, joi mental, joi resurse, joi social, duminică resurse.",
+     "link": "https://www.emag.ro/pahar-din-silicon-pentru-copii-oaki-180ml-galben-pal-oakpy11/pd/D8W414MBM/",
+     "price": "27,45 lei",
+     "home_only": false,
+     "id": "b12-s15-m1",
+     "banda": "1-2",
+     "saptamana": 15,
+     "ordine": 1,
+     "nume": "Pahar deschis din silicon, 180 ml",
+     "produs_cheie": "pahar-deschis-silicon",
+     "categorie": "viata_practica",
+     "tip": "cumparat",
+     "producator": "Oaki",
+     "magazin": "eMAG",
+     "vanzator": "Oakishop",
+     "sursa": "eMAG",
+     "pret": "27,45 lei",
+     "pret_lei": 27.45,
+     "moneda": "lei",
+     "data_verificare": "2026-12-07",
+     "stoc": "„În stoc”",
+     "varsta": "6 luni +",
+     "varsta_min_luni": 6,
+     "nota_siguranta": "pahar fără capac și fără pai: îl umpleți doar cu puțină apă; e din silicon și nu se sparge.",
+     "doar_acasa": false,
+     "folosita": "Folosit la: joi fizic, joi mental, joi resurse, joi social, duminică resurse.",
+     "detaliu_pret": "Preț văzut: 27,45 lei. Stoc: „În stoc”. Vârsta: 6 luni +.",
+     "link_verificat": {
+      "http": 200,
+      "pret_pagina": 27.45,
+      "stoc_pagina": "În stoc",
+      "varsta_pagina": "6 luni +"
+     },
+     "note": [],
+     "descriere": "Un pahar mic, fără capac, din silicon moale: nu se sparge și se ține bine în mâinile lui. Cu el învață să bea, să care și să pună paharul la loc, în ambele săptămâni.",
+     "activitati": [
+      "s15-2-3-z4-fizic",
+      "s15-2-3-z4-mental",
+      "s15-2-3-z4-resurse",
+      "s15-2-3-z4-social",
+      "s15-2-3-z7-resurse"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s15-m1-acasa-1",
+       "tip": "diy",
+       "titlu": "Paharul mic din bucătărie",
+       "pasi": "1) alegeți din bucătărie cel mai mic pahar care nu se sparge, de plastic sau de inox, de 150–200 ml; 2) verificați să nu aibă margini ciobite; 3) îl puneți pe tava lui.",
+       "materiale_unelte": "un pahar mic de plastic sau de inox.",
+       "cost_estimat": "0 lei, cu un pahar din casă.",
+       "durata": "2 minute.",
+       "siguranta": "fără sticlă sau porțelan; marginea paharului e întreagă.",
+       "link_model": null,
+       "linii": [
+        "Un pahar mic, fără capac, din silicon moale: nu se sparge și se ține bine în mâinile lui. Cu el învață să bea, să care și să pună paharul la loc, în ambele săptămâni.",
+        "Cum: 1) alegeți din bucătărie cel mai mic pahar care nu se sparge, de plastic sau de inox, de 150–200 ml; 2) verificați să nu aibă margini ciobite; 3) îl puneți pe tava lui.",
+        "Materiale și unelte: un pahar mic de plastic sau de inox.",
+        "Cost: 0 lei, cu un pahar din casă.",
+        "Durată: 2 minute.",
+        "Siguranță: fără sticlă sau porțelan; marginea paharului e întreagă."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Cană gradată de plastic, 500 ml (cana de turnat)",
+     "extra": "cumpărat",
+     "bullets": [
+      {
+       "text": "O cană ușoară de plastic, cu toartă și cu cioc, din care turnați voi săptămâna asta; săptămâna viitoare toarnă el singur. Se umple doar cu apă cât două degete.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Viață practică. Preț văzut pe eMAG pe 7 decembrie 2026: 8,99 lei, fără transport. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: joi fizic, joi social.",
+       "sub": []
+      },
+      {
+       "text": "Variantă de casă: Cănuța cu cioc din bucătărie.",
+       "sub": [
+        "Cum: 1) căutați în bucătărie o cană de plastic cu toartă și cu cioc, de exemplu cana de măsurat a mixerului sau o cănuță de lapte; 2) turnați în ea apă cât două degete; 3) o puneți pe tavă, lângă paharul lui.",
+        "Materiale și unelte: o cană mică de plastic, cu toartă și cu cioc.",
+        "Cost: 0 lei, cu o cană din casă.",
+        "Durată: 2 minute.",
+        "Siguranță: fără sticlă; toarta se prinde ușor cu toată mâna."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       4,
+       "fizic"
+      ],
+      [
+       4,
+       "social"
+      ]
+     ],
+     "uses_text": "Folosit la: joi fizic, joi social.",
+     "link": "https://www.emag.ro/cana-gradata-500-ml-plastic-hu110/pd/DW40KLMBM/",
+     "price": "8,99 lei",
+     "home_only": false,
+     "id": "b12-s15-m2",
+     "banda": "1-2",
+     "saptamana": 15,
+     "ordine": 2,
+     "nume": "Cană gradată de plastic, 500 ml (cana de turnat)",
+     "produs_cheie": "cana-turnat-plastic",
+     "categorie": "viata_practica",
+     "tip": "cumparat",
+     "producator": "Enger",
+     "magazin": "eMAG",
+     "vanzator": "Old Nouveau",
+     "sursa": "eMAG",
+     "pret": "8,99 lei",
+     "pret_lei": 8.99,
+     "moneda": "lei",
+     "data_verificare": "2026-12-07",
+     "stoc": "„În stoc”",
+     "varsta": "pagina nu dă o vârstă (articol de bucătărie)",
+     "varsta_min_luni": 12,
+     "nota_siguranta": "articol de bucătărie, fără vârstă pe pagină: îl folosește doar cu adultul lângă el; în ea se pune doar apă rece sau călduță, cât două degete.",
+     "doar_acasa": false,
+     "folosita": "Folosit la: joi fizic, joi social.",
+     "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+     "link_verificat": {
+      "http": 200,
+      "pret_pagina": 8.99,
+      "stoc_pagina": "În stoc",
+      "varsta_pagina": null
+     },
+     "note": [],
+     "descriere": "O cană ușoară de plastic, cu toartă și cu cioc, din care turnați voi săptămâna asta; săptămâna viitoare toarnă el singur. Se umple doar cu apă cât două degete.",
+     "activitati": [
+      "s15-2-3-z4-fizic",
+      "s15-2-3-z4-social"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s15-m2-acasa-1",
+       "tip": "diy",
+       "titlu": "Cănuța cu cioc din bucătărie",
+       "pasi": "1) căutați în bucătărie o cană de plastic cu toartă și cu cioc, de exemplu cana de măsurat a mixerului sau o cănuță de lapte; 2) turnați în ea apă cât două degete; 3) o puneți pe tavă, lângă paharul lui.",
+       "materiale_unelte": "o cană mică de plastic, cu toartă și cu cioc.",
+       "cost_estimat": "0 lei, cu o cană din casă.",
+       "durata": "2 minute.",
+       "siguranta": "fără sticlă; toarta se prinde ușor cu toată mâna.",
+       "link_model": null,
+       "linii": [
+        "O cană ușoară de plastic, cu toartă și cu cioc, din care turnați voi săptămâna asta; săptămâna viitoare toarnă el singur. Se umple doar cu apă cât două degete.",
+        "Cum: 1) căutați în bucătărie o cană de plastic cu toartă și cu cioc, de exemplu cana de măsurat a mixerului sau o cănuță de lapte; 2) turnați în ea apă cât două degete; 3) o puneți pe tavă, lângă paharul lui.",
+        "Materiale și unelte: o cană mică de plastic, cu toartă și cu cioc.",
+        "Cost: 0 lei, cu o cană din casă.",
+        "Durată: 2 minute.",
+        "Siguranță: fără sticlă; toarta se prinde ușor cu toată mâna."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Suportul „Masa pusă”",
+     "extra": "tipărit acasă",
+     "bullets": [
+      {
+       "text": "O foaie mare cu conturul farfuriei, al paharului și al lingurii lui, acoperită cu folie. Arată unde stă fiecare lucru pe masă.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Viață practică. Preț: 0 lei, fără cumpărături.",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: luni mental, joi mental.",
+       "sub": []
+      },
+      {
+       "text": "Acasă: Suportul „Masa pusă”.",
+       "sub": [
+        "Cum: 1) puneți pe o foaie A3 sau pe un carton farfuria, paharul și lingura lui; 2) trasați conturul fiecăruia cu un marker gros, în culori diferite; 3) acoperiți foaia pe ambele fețe cu folie autoadezivă sau cu bandă transparentă lată; 4) rotunjiți colțurile.",
+        "Materiale și unelte: foaie A3 sau carton, marker gros, folie autoadezivă ori bandă transparentă lată, foarfecă.",
+        "Cost: 0 lei, cu lucruri din casă.",
+        "Durată: 15 minute.",
+        "Siguranță: colțuri rotunjite; dacă folia se desprinde, refaceți suportul."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       1,
+       "mental"
+      ],
+      [
+       4,
+       "mental"
+      ]
+     ],
+     "uses_text": "Folosit la: luni mental, joi mental.",
+     "link": null,
+     "price": null,
+     "home_only": true,
+     "id": "b12-s15-m3",
+     "banda": "1-2",
+     "saptamana": 15,
+     "ordine": 3,
+     "nume": "Suportul „Masa pusă”",
+     "produs_cheie": "suport-masa-contur-print",
+     "categorie": "viata_practica",
+     "tip": "print",
+     "producator": null,
+     "magazin": null,
+     "vanzator": null,
+     "sursa": "tipărit acasă",
+     "pret": null,
+     "pret_lei": null,
+     "moneda": null,
+     "data_verificare": null,
+     "stoc": null,
+     "varsta": null,
+     "varsta_min_luni": 12,
+     "nota_siguranta": null,
+     "doar_acasa": true,
+     "folosita": "Folosit la: luni mental, joi mental.",
+     "detaliu_pret": null,
+     "link_verificat": null,
+     "note": [],
+     "descriere": "O foaie mare cu conturul farfuriei, al paharului și al lingurii lui, acoperită cu folie. Arată unde stă fiecare lucru pe masă.",
+     "activitati": [
+      "s15-2-3-z1-mental",
+      "s15-2-3-z4-mental"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s15-m3-acasa-1",
+       "tip": "print",
+       "titlu": "Suportul „Masa pusă”",
+       "pasi": "1) puneți pe o foaie A3 sau pe un carton farfuria, paharul și lingura lui; 2) trasați conturul fiecăruia cu un marker gros, în culori diferite; 3) acoperiți foaia pe ambele fețe cu folie autoadezivă sau cu bandă transparentă lată; 4) rotunjiți colțurile.",
+       "materiale_unelte": "foaie A3 sau carton, marker gros, folie autoadezivă ori bandă transparentă lată, foarfecă.",
+       "cost_estimat": "0 lei, cu lucruri din casă.",
+       "durata": "15 minute.",
+       "siguranta": "colțuri rotunjite; dacă folia se desprinde, refaceți suportul.",
+       "link_model": null,
+       "linii": [
+        "O foaie mare cu conturul farfuriei, al paharului și al lingurii lui, acoperită cu folie. Arată unde stă fiecare lucru pe masă.",
+        "Cum: 1) puneți pe o foaie A3 sau pe un carton farfuria, paharul și lingura lui; 2) trasați conturul fiecăruia cu un marker gros, în culori diferite; 3) acoperiți foaia pe ambele fețe cu folie autoadezivă sau cu bandă transparentă lată; 4) rotunjiți colțurile.",
+        "Materiale și unelte: foaie A3 sau carton, marker gros, folie autoadezivă ori bandă transparentă lată, foarfecă.",
+        "Cost: 0 lei, cu lucruri din casă.",
+        "Durată: 15 minute.",
+        "Siguranță: colțuri rotunjite; dacă folia se desprinde, refaceți suportul."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Cartonașe „Ce mâncăm?”",
+     "extra": "tipărit acasă",
+     "bullets": [
+      {
+       "text": "6 cartonașe cu mâncarea lui de zi cu zi: măr, banană, pâine, iaurt, morcov și brânză.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Sortare și potrivire. Preț: 0 lei, fără cumpărături.",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: marți mental.",
+       "sub": []
+      },
+      {
+       "text": "Acasă: Cartonașe „Ce mâncăm?”.",
+       "sub": [
+        "Cum: 1) fotografiați mâncarea din casă sau desenați-o simplu, cât o carte poștală; 2) tipăriți pozele și lipiți-le pe carton; 3) acoperiți-le pe ambele fețe cu folie autoadezivă sau cu bandă transparentă lată; 4) rotunjiți colțurile cu foarfeca.",
+        "Materiale și unelte: pozele sau desenele, carton, folie autoadezivă ori bandă transparentă, foarfecă.",
+        "Cost: 0 lei dacă aveți imprimantă sau desenați.",
+        "Durată: 30 de minute.",
+        "Siguranță: colțuri rotunjite; dacă folia se desprinde, refaceți cartonașul."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       2,
+       "mental"
+      ]
+     ],
+     "uses_text": "Folosit la: marți mental.",
+     "link": null,
+     "price": null,
+     "home_only": true,
+     "id": "b12-s15-m4",
+     "banda": "1-2",
+     "saptamana": 15,
+     "ordine": 4,
+     "nume": "Cartonașe „Ce mâncăm?”",
+     "produs_cheie": "cartonase-mancare-print",
+     "categorie": "sortare",
+     "tip": "print",
+     "producator": null,
+     "magazin": null,
+     "vanzator": null,
+     "sursa": "tipărit acasă",
+     "pret": null,
+     "pret_lei": null,
+     "moneda": null,
+     "data_verificare": null,
+     "stoc": null,
+     "varsta": null,
+     "varsta_min_luni": 12,
+     "nota_siguranta": null,
+     "doar_acasa": true,
+     "folosita": "Folosit la: marți mental.",
+     "detaliu_pret": null,
+     "link_verificat": null,
+     "note": [],
+     "descriere": "6 cartonașe cu mâncarea lui de zi cu zi: măr, banană, pâine, iaurt, morcov și brânză.",
+     "activitati": [
+      "s15-2-3-z2-mental"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s15-m4-acasa-1",
+       "tip": "print",
+       "titlu": "Cartonașe „Ce mâncăm?”",
+       "pasi": "1) fotografiați mâncarea din casă sau desenați-o simplu, cât o carte poștală; 2) tipăriți pozele și lipiți-le pe carton; 3) acoperiți-le pe ambele fețe cu folie autoadezivă sau cu bandă transparentă lată; 4) rotunjiți colțurile cu foarfeca.",
+       "materiale_unelte": "pozele sau desenele, carton, folie autoadezivă ori bandă transparentă, foarfecă.",
+       "cost_estimat": "0 lei dacă aveți imprimantă sau desenați.",
+       "durata": "30 de minute.",
+       "siguranta": "colțuri rotunjite; dacă folia se desprinde, refaceți cartonașul.",
+       "link_model": null,
+       "linii": [
+        "6 cartonașe cu mâncarea lui de zi cu zi: măr, banană, pâine, iaurt, morcov și brânză.",
+        "Cum: 1) fotografiați mâncarea din casă sau desenați-o simplu, cât o carte poștală; 2) tipăriți pozele și lipiți-le pe carton; 3) acoperiți-le pe ambele fețe cu folie autoadezivă sau cu bandă transparentă lată; 4) rotunjiți colțurile cu foarfeca.",
+        "Materiale și unelte: pozele sau desenele, carton, folie autoadezivă ori bandă transparentă, foarfecă.",
+        "Cost: 0 lei dacă aveți imprimantă sau desenați.",
+        "Durată: 30 de minute.",
+        "Siguranță: colțuri rotunjite; dacă folia se desprinde, refaceți cartonașul."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Carte cartonată „Fructe și legume” (colecția „Bebe învață”)",
+     "extra": "cumpărat",
+     "bullets": [
+      {
+       "text": "O carte cartonată, cu poze mari de fructe și legume. O răsfoiește singur și potrivește pozele cu fructele adevărate; o folosim și săptămâna viitoare.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Cărți. Preț văzut pe eMAG pe 7 decembrie 2026: 17,49 lei, fără transport. Stoc: „Ultimele 2 produse”. Vârsta: 1–3 ani (pagina: „1 an, 2 ani, 3 ani”).",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: sâmbătă mental, duminică mental.",
+       "sub": []
+      },
+      {
+       "text": "Variantă de casă: Cartea fructelor din pliante.",
+       "sub": [
+        "Cum: 1) decupați din pliantele supermarketului 6–8 fructe și legume mari, pe care le aveți și în casă; 2) lipiți câte unul pe un carton cât o carte poștală; 3) acoperiți-le pe ambele fețe cu folie și rotunjiți colțurile; 4) prindeți-le cu două inele mari sau cu o sfoară scurtă, legată strâns.",
+        "Materiale și unelte: pliante, carton, lipici, folie autoadezivă, perforator, 2 inele mari sau sfoară.",
+        "Cost: 0 lei, cu lucruri din casă.",
+        "Durată: 30 de minute.",
+        "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       6,
+       "mental"
+      ],
+      [
+       7,
+       "mental"
+      ]
+     ],
+     "uses_text": "Folosit la: sâmbătă mental, duminică mental.",
+     "link": "https://www.emag.ro/fructe-si-legume-bebe-invata-9786066008327/pd/EMDJW0BBM/",
+     "price": "17,49 lei",
+     "home_only": false,
+     "id": "b12-s15-m5",
+     "banda": "1-2",
+     "saptamana": 15,
+     "ordine": 5,
+     "nume": "Carte cartonată „Fructe și legume” (colecția „Bebe învață”)",
+     "produs_cheie": "carte-fructe-legume-bebe",
+     "categorie": "carti",
+     "tip": "cumparat",
+     "producator": "Editura Litera",
+     "magazin": "eMAG",
+     "vanzator": "Editura Litera",
+     "sursa": "eMAG",
+     "pret": "17,49 lei",
+     "pret_lei": 17.49,
+     "moneda": "lei",
+     "data_verificare": "2026-12-07",
+     "stoc": "„Ultimele 2 produse”",
+     "varsta": "1–3 ani (pagina: „1 an, 2 ani, 3 ani”)",
+     "varsta_min_luni": 12,
+     "nota_siguranta": "carte cartonată, cu coperta căptușită cu burete, pentru 1–3 ani; verificați colțurile dacă le mestecă.",
+     "doar_acasa": false,
+     "folosita": "Folosit la: sâmbătă mental, duminică mental.",
+     "detaliu_pret": "Preț văzut: 17,49 lei. Stoc: „Ultimele 2 produse”. Vârsta: 1–3 ani (pagina: „1 an, 2 ani, 3 ani”).",
+     "link_verificat": {
+      "http": 200,
+      "pret_pagina": 17.49,
+      "stoc_pagina": "Ultimele 2 produse",
+      "varsta_pagina": "1 an, 3 ani, 2 ani"
+     },
+     "note": [],
+     "descriere": "O carte cartonată, cu poze mari de fructe și legume. O răsfoiește singur și potrivește pozele cu fructele adevărate; o folosim și săptămâna viitoare.",
+     "activitati": [
+      "s15-2-3-z6-mental",
+      "s15-2-3-z7-mental"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s15-m5-acasa-1",
+       "tip": "print",
+       "titlu": "Cartea fructelor din pliante",
+       "pasi": "1) decupați din pliantele supermarketului 6–8 fructe și legume mari, pe care le aveți și în casă; 2) lipiți câte unul pe un carton cât o carte poștală; 3) acoperiți-le pe ambele fețe cu folie și rotunjiți colțurile; 4) prindeți-le cu două inele mari sau cu o sfoară scurtă, legată strâns.",
+       "materiale_unelte": "pliante, carton, lipici, folie autoadezivă, perforator, 2 inele mari sau sfoară.",
+       "cost_estimat": "0 lei, cu lucruri din casă.",
+       "durata": "30 de minute.",
+       "siguranta": "inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite.",
+       "link_model": null,
+       "linii": [
+        "O carte cartonată, cu poze mari de fructe și legume. O răsfoiește singur și potrivește pozele cu fructele adevărate; o folosim și săptămâna viitoare.",
+        "Cum: 1) decupați din pliantele supermarketului 6–8 fructe și legume mari, pe care le aveți și în casă; 2) lipiți câte unul pe un carton cât o carte poștală; 3) acoperiți-le pe ambele fețe cu folie și rotunjiți colțurile; 4) prindeți-le cu două inele mari sau cu o sfoară scurtă, legată strâns.",
+        "Materiale și unelte: pliante, carton, lipici, folie autoadezivă, perforator, 2 inele mari sau sfoară.",
+        "Cost: 0 lei, cu lucruri din casă.",
+        "Durată: 30 de minute.",
+        "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Cartea lui Cezar: la masă",
+     "extra": "tipărit acasă",
+     "bullets": [
+      {
+       "text": "Aceeași carte din săptămânile 13–14, cu pagini noi: el la masă, cu paharul, cu lingura și la lighean.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Cărți. Preț: 0 lei, fără cumpărături.",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: vineri mental, duminică social.",
+       "sub": []
+      },
+      {
+       "text": "Acasă: Cartea lui Cezar: la masă.",
+       "sub": [
+        "Cum: 1) fotografiați-l în timpul săptămânii la masă, bând din pahar, mâncând cu lingura și la lighean; 2) tipăriți pozele cât o carte poștală sau desenați-le simplu; 3) acoperiți-le cu folie și rotunjiți colțurile; 4) adăugați-le în carte, cu aceleași inele.",
+        "Materiale și unelte: cartea lui, pozele sau desenele, folie autoadezivă, perforator.",
+        "Cost: 0 lei dacă aveți imprimantă sau desenați.",
+        "Durată: 30 de minute.",
+        "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       5,
+       "mental"
+      ],
+      [
+       7,
+       "social"
+      ]
+     ],
+     "uses_text": "Folosit la: vineri mental, duminică social.",
+     "link": null,
+     "price": null,
+     "home_only": true,
+     "id": "b12-s15-m6",
+     "banda": "1-2",
+     "saptamana": 15,
+     "ordine": 6,
+     "nume": "Cartea lui Cezar: la masă",
+     "produs_cheie": "cartea-lui-cezar-print",
+     "categorie": "carti",
+     "tip": "print",
+     "producator": null,
+     "magazin": null,
+     "vanzator": null,
+     "sursa": "tipărit acasă",
+     "pret": null,
+     "pret_lei": null,
+     "moneda": null,
+     "data_verificare": null,
+     "stoc": null,
+     "varsta": null,
+     "varsta_min_luni": 12,
+     "nota_siguranta": null,
+     "doar_acasa": true,
+     "folosita": "Folosit la: vineri mental, duminică social.",
+     "detaliu_pret": null,
+     "link_verificat": null,
+     "note": [],
+     "descriere": "Aceeași carte din săptămânile 13–14, cu pagini noi: el la masă, cu paharul, cu lingura și la lighean.",
+     "activitati": [
+      "s15-2-3-z5-mental",
+      "s15-2-3-z7-social"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s15-m6-acasa-1",
+       "tip": "print",
+       "titlu": "Cartea lui Cezar: la masă",
+       "pasi": "1) fotografiați-l în timpul săptămânii la masă, bând din pahar, mâncând cu lingura și la lighean; 2) tipăriți pozele cât o carte poștală sau desenați-le simplu; 3) acoperiți-le cu folie și rotunjiți colțurile; 4) adăugați-le în carte, cu aceleași inele.",
+       "materiale_unelte": "cartea lui, pozele sau desenele, folie autoadezivă, perforator.",
+       "cost_estimat": "0 lei dacă aveți imprimantă sau desenați.",
+       "durata": "30 de minute.",
+       "siguranta": "inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite.",
+       "link_model": null,
+       "linii": [
+        "Aceeași carte din săptămânile 13–14, cu pagini noi: el la masă, cu paharul, cu lingura și la lighean.",
+        "Cum: 1) fotografiați-l în timpul săptămânii la masă, bând din pahar, mâncând cu lingura și la lighean; 2) tipăriți pozele cât o carte poștală sau desenați-le simplu; 3) acoperiți-le cu folie și rotunjiți colțurile; 4) adăugați-le în carte, cu aceleași inele.",
+        "Materiale și unelte: cartea lui, pozele sau desenele, folie autoadezivă, perforator.",
+        "Cost: 0 lei dacă aveți imprimantă sau desenați.",
+        "Durată: 30 de minute.",
+        "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+       ]
+      }
+     ]
+    }
+   ],
+   "free": "farfuria, lingura și paharele lui, castroane, șervețele, un lighean, prosopul, ursulețul, fructele de acasă și o coajă de pâine pentru păsări.",
+   "materials_heading": "Materialele săptămânii 15"
+  },
+  {
+   "n": 16,
+   "theme": "Apă și sete",
+   "range": "14–20 decembrie 2026",
+   "info": [
+    [
+     "Cezar în săptămâna asta",
+     "18 luni. Bea tot mai sigur din paharul deschis și îi place să toarne. Înțelege instrucțiuni în doi pași și imită gesturi; nu numește încă obiectele, dar poate cere cu un semn."
+    ],
+    [
+     "Cum vorbim cu el",
+     "îi cerem să arate, să aducă, să pună ceva lângă altceva și să potrivească. Noi numim și extindem; dacă încearcă o silabă, un sunet de animal sau un semn, e un bonus, nu o cerință."
+    ],
+    [
+     "Arcul săptămânii",
+     "luni bea singur din paharul deschis și își recunoaște paharul; marți toarnă din cană și alege paharul cu apă; miercuri cară apa până la ursuleț și urmărește sticla care sclipește; joi spală merele și simte apa călduță și rece; vineri dansează, bea și cere apă cu un semn; sâmbătă găsește gheața din curte și udă bradul; duminică merge la luminițe și își vede săptămâna în cartea lui."
+    ],
+    [
+     "Axe principale",
+     "turnatul și băutul singur, gol și plin, cald și rece, semnul pentru apă, grija pentru alții (apă pentru ursuleț, pentru tata, pentru brad), ordinea la tava lui."
+    ],
+    [
+     "Săptămâna dinaintea Crăciunului",
+     "bradul și luminițele intră în activități; globurile de sticlă și ornamentele mici stau sus, iar cablurile, la spate."
+    ],
+    [
+     "Cum folosiți treptele",
+     "baza e de ajuns; „Pas în plus” și „Provocare” le încercați doar dacă baza iese ușor. Dacă refuză, vă opriți."
+    ]
+   ],
+   "activities": [
+    {
+     "day": 1,
+     "pillar": "fizic",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Bea singur din paharul deschis",
+     "live_id": "s16-2-3-z1-fizic",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis",
+     "materiale_lista": [
+      "paharul lui deschis"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Turnați în paharul deschis apă cât două degete.",
+      "I-l dați; îl ține el cu ambele mâini.",
+      "Îl înclină încet și bea; voi țineți palma sub pahar, fără să-l prindeți.",
+      "Îl pune pe masă: „Ai băut singur!”"
+     ],
+     "gata": "A băut din paharul deschis și l-a pus jos fără să verse toată apa.",
+     "plus": "Bea ținând paharul cu o singură mână.",
+     "provocare": "Paharul e puțin mai plin: îl înclină mai încet.",
+     "siguranta": "Stă jos cât bea; un prosop pe genunchi e de ajuns.",
+     "nota": null,
+     "live": {
+      "title": "Bem apă din pahar",
+      "dur": 4,
+      "materiale": "pahar, apă",
+      "pasi": [
+       "Oferiți paharul cu puțină apă.",
+       "„Apă. Beau.” Fără forțare."
+      ],
+      "gata": "A băut sau a gustat apă.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: bem apă din pahar. Nou: paharul deschis, ținut și pus jos de el.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 1,
+     "pillar": "mental",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Paharul lui printre paharele familiei",
+     "live_id": "s16-2-3-z1-mental",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis; paharele mamei și ale tatei",
+     "materiale_lista": [
+      "paharul lui deschis",
+      "paharele mamei și ale tatei"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      },
+      {
+       "text": "paharele mamei și ale tatei",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Puneți pe masă paharul lui și paharele voastre, de plastic sau de inox.",
+      "„Unde e paharul lui Cezar?” Arată el sau îl ia.",
+      "„Și al mamei?” I-l dă mamei.",
+      "Turnați apă în fiecare și beți toți trei."
+     ],
+     "gata": "A găsit paharul lui printre celelalte și l-a luat.",
+     "plus": "Împarte el toate trei paharele, fiecare la omul potrivit.",
+     "provocare": "Schimbați locul paharelor cât se uită: îl găsește din nou pe al lui.",
+     "siguranta": "Doar vase care nu se sparg.",
+     "nota": null,
+     "live": {
+      "title": "Pahar cu apă",
+      "dur": 3,
+      "materiale": "pahar, apă",
+      "pasi": [
+       "Arătați paharul: „Pahar. Apă.”",
+       "Atingeți paharul pe scurt."
+      ],
+      "gata": "A privit paharul cu apă.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: paharul cu apă. Nou: își recunoaște paharul și îl alege dintre altele.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 1,
+     "pillar": "resurse",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Paharul înapoi pe tava lui",
+     "live_id": "s16-2-3-z1-resurse",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis; tava lui",
+     "materiale_lista": [
+      "paharul lui deschis",
+      "tava lui"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      },
+      {
+       "text": "tava lui",
+       "sursa": "lista:tava"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Lăsați paharul lui la vedere, în altă parte a camerei.",
+      "„Paharul tău stă pe tavă. Îl pui la loc?”",
+      "Îl duce el pe tavă.",
+      "„La locul lui.”"
+     ],
+     "gata": "A dus paharul pe tava lui din altă parte a camerei.",
+     "plus": "Duce pe tavă și cana de turnat.",
+     "provocare": "Paharul e în altă cameră; îl caută fără să-i arătați unde.",
+     "siguranta": "Tava stă pe o măsuță joasă sau pe raftul de jos, ca să nu se urce după ea.",
+     "nota": null,
+     "live": {
+      "title": "Paharul la chiuvetă",
+      "dur": 4,
+      "materiale": "pahar",
+      "pasi": [
+       "Duceți paharul la chiuvetă împreună.",
+       "„La loc.”"
+      ],
+      "gata": "A ajutat cu paharul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: paharul la locul lui. Nou: locul e tava din săptămâna trecută, iar el îl aduce de oriunde.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 1,
+     "pillar": "social",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Noroc! Ciocnim paharele",
+     "live_id": "s16-2-3-z1-social",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis; paharul vostru",
+     "materiale_lista": [
+      "paharul lui deschis",
+      "paharul vostru"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      },
+      {
+       "text": "paharul vostru",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Amândoi aveți puțină apă în pahar.",
+      "Ciocniți ușor: „Noroc!”",
+      "Beți în același timp o gură.",
+      "Încă o dată: așteptați să întindă el paharul primul."
+     ],
+     "gata": "A întins paharul să ciocnească și a băut o gură cu voi.",
+     "plus": "Ciocnește și cu celălalt părinte.",
+     "provocare": "Ridicați paharul și așteptați, fără niciun cuvânt: îl ridică și el, imitându-vă?",
+     "siguranta": "Doar pahare care nu se sparg; ciocniți ușor.",
+     "nota": null,
+     "live": {
+      "title": "Bem apă împreună",
+      "dur": 3,
+      "materiale": "pahar, apă",
+      "pasi": [
+       "Beți voi o înghițitură. „Apă.”",
+       "Oferiți-i paharul: „Și tu.” fără forțare."
+      ],
+      "gata": "A văzut sau a băut împreună.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: bem apă împreună. Nou: un mic ritual de imitație, pe care îl pornește el.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 2,
+     "pillar": "fizic",
+     "dur": 7,
+     "mod_default": "A",
+     "title": "Toarnă el din cană",
+     "live_id": "s16-2-3-z2-fizic",
+     "banda": "1-2",
+     "materiale": "cana de turnat; paharul lui deschis; o tavă",
+     "materiale_lista": [
+      "cana de turnat",
+      "paharul lui deschis",
+      "o tavă"
+     ],
+     "materiale_surse": [
+      {
+       "text": "cana de turnat",
+       "sursa": "m:b12-s16-m2"
+      },
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      },
+      {
+       "text": "o tavă",
+       "sursa": "lista:tava"
+      }
+     ],
+     "produs_cheie": [
+      "cana-turnat-plastic",
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Pe tavă: cana de turnat cu apă cât două degete și paharul lui.",
+      "Puneți mâna peste a lui, pe toartă, și turnați încet împreună.",
+      "A doua oară toarnă el; voi țineți paharul.",
+      "Ce a căzut pe tavă se șterge cu buretele."
+     ],
+     "gata": "A turnat apă din cană, măcar o parte, în pahar.",
+     "plus": "Toarnă fără mâna voastră pe toartă.",
+     "provocare": "Toarnă în două pahare, câte puțin în fiecare.",
+     "siguranta": "Adultul stă lângă el tot timpul, chiar și la 2–3 cm de apă. Ștergeți imediat apa de pe jos, ca să nu alunece.",
+     "nota": null,
+     "live": {
+      "title": "Turnăm puțină apă",
+      "dur": 5,
+      "materiale": "pahar, cana cu apă",
+      "pasi": [
+       "Țineți cana împreună. Turnați puțin în pahar.",
+       "„Turnăm. Apă.”"
+      ],
+      "gata": "A ajutat la turnat sau a privit.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: turnăm puțină apă. Nou: toarnă el din cana lui, pe tavă.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 2,
+     "pillar": "mental",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Paharul gol și paharul cu apă",
+     "live_id": "s16-2-3-z2-mental",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis și încă un pahar de plastic",
+     "materiale_lista": [
+      "paharul lui deschis și încă un pahar de plastic"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis și încă un pahar de plastic",
+       "sursa": "m:b12-s16-m1"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Puneți două pahare pe masă: unul gol, unul cu apă.",
+      "Înclinați-le pe rând: „Gol, nimic.” „Cu apă, uite apa!”",
+      "„Adu-mi paharul cu apă.” Îl aduce el.",
+      "Turnați apa în cel gol: acum amândouă au apă."
+     ],
+     "gata": "A adus paharul cu apă când i l-ați cerut.",
+     "plus": "„Adu-mi paharul gol.”",
+     "provocare": "Trei pahare: gol, cu puțină apă și pe jumătate plin. „Unde e cea mai multă apă?” Arată el.",
+     "siguranta": "Puțină apă în pahare; ștergeți imediat ce se varsă.",
+     "nota": null,
+     "live": {
+      "title": "Gol și cu apă",
+      "dur": 3,
+      "materiale": "pahar, apă",
+      "pasi": [
+       "Arătați paharul gol: „Gol.”",
+       "Turnați puțin: „Cu apă.”"
+      ],
+      "gata": "A văzut gol și cu apă.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: gol și cu apă. Nou: alege el paharul după cerere.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 2,
+     "pillar": "resurse",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Buretele după turnat",
+     "live_id": "s16-2-3-z2-resurse",
+     "banda": "1-2",
+     "materiale": "buretele mare; tava",
+     "materiale_lista": [
+      "buretele mare",
+      "tava"
+     ],
+     "materiale_surse": [
+      {
+       "text": "buretele mare",
+       "sursa": "lista:burete-mare"
+      },
+      {
+       "text": "tava",
+       "sursa": "lista:tava"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "După turnat, pe tavă a rămas apă.",
+      "Îi dați buretele: „Ștergem.”",
+      "Șterge el, apoi stoarce buretele deasupra chiuvetei, cu voi.",
+      "Pune cana și paharul la loc pe tavă."
+     ],
+     "gata": "A șters apa cu buretele și l-a stors.",
+     "plus": "Șterge și o picătură de pe masă, pe care i-o arătați.",
+     "provocare": "Găsește singur unde s-a vărsat apa: „Unde e ud?”",
+     "siguranta": "Buretele e mare și curat, fără detergent; nu-l lăsați să-l mestece.",
+     "nota": null,
+     "live": {
+      "title": "Cana la loc pe masă",
+      "dur": 4,
+      "materiale": "cană",
+      "pasi": [
+       "Puneți cana pe masă sau pe raft.",
+       "„La loc.”"
+      ],
+      "gata": "A ajutat cu cana.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: cana la loc. Nou: își curăță singur locul după turnat.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 2,
+     "pillar": "social",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Toarnă-mi și mie",
+     "live_id": "s16-2-3-z2-social",
+     "banda": "1-2",
+     "materiale": "cana de turnat; paharul lui deschis; un pahar pentru voi",
+     "materiale_lista": [
+      "cana de turnat",
+      "paharul lui deschis",
+      "un pahar pentru voi"
+     ],
+     "materiale_surse": [
+      {
+       "text": "cana de turnat",
+       "sursa": "m:b12-s16-m2"
+      },
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      },
+      {
+       "text": "un pahar pentru voi",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [
+      "cana-turnat-plastic",
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Turnați voi o dată în paharul lui: „Pentru tine.”",
+      "Îi întindeți paharul vostru: „Și mie?”",
+      "Toarnă el; voi țineți paharul drept.",
+      "Beți amândoi: „Mulțumesc!”"
+     ],
+     "gata": "A turnat în paharul vostru când l-ați întins.",
+     "plus": "Toarnă și pentru tata.",
+     "provocare": "Toarnă pentru ursuleț, într-un pahar mic, și i-l duce „să bea”.",
+     "siguranta": "Turnați deasupra tăvii; în cană e doar puțină apă.",
+     "nota": null,
+     "live": {
+      "title": "Turnăm pe rând",
+      "dur": 3,
+      "materiale": "pahar, apă",
+      "pasi": [
+       "Voi turnați o dată. „Acum tu.”",
+       "Așteptați fără grabă, țineți paharul stabil."
+      ],
+      "gata": "A turnat sau a ținut paharul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: turnăm pe rând. Nou: toarnă el pentru altcineva.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 3,
+     "pillar": "fizic",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Apă pentru ursuleț, la 5 pași",
+     "live_id": "s16-2-3-z3-fizic",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis; ursulețul",
+     "materiale_lista": [
+      "paharul lui deschis",
+      "ursulețul"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      },
+      {
+       "text": "ursulețul",
+       "sursa": "lista:ursulet-papusa"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Ursulețul stă la 5 pași: „Ursulețului îi e sete.”",
+      "Turnați puțină apă; el ține paharul cu ambele mâini.",
+      "Merge până la ursuleț și pune paharul în fața lui.",
+      "„I-ai adus apă!”"
+     ],
+     "gata": "A dus paharul cu apă până la ursuleț și l-a pus jos.",
+     "plus": "Ursulețul stă mai departe, în camera alăturată.",
+     "provocare": "Pe drum trece peste o pernă joasă, cu paharul în mâini.",
+     "siguranta": "Paharul nu se sparge; drumul e liber, iar apa de pe jos se șterge imediat.",
+     "nota": null,
+     "live": {
+      "title": "Cărăm paharul cu apă 5 pași",
+      "dur": 5,
+      "materiale": "pahar cu puțină apă",
+      "pasi": [
+       "El ține paharul (sau pe jumătate cu voi).",
+       "Mergeți 5 pași: „Cărăm. Apă.”"
+      ],
+      "gata": "A cărat paharul câțiva pași.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: cărăm paharul cu apă 5 pași. Nou: drumul are o țintă, iar „Provocare” adaugă un obstacol.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 3,
+     "pillar": "mental",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Sticla care sclipește",
+     "live_id": "s16-2-3-z3-mental",
+     "banda": "1-2",
+     "materiale": "sticla cu apă care sclipește",
+     "materiale_lista": [
+      "sticla cu apă care sclipește"
+     ],
+     "materiale_surse": [
+      {
+       "text": "sticla cu apă care sclipește",
+       "sursa": "m:b12-s16-m4"
+      }
+     ],
+     "produs_cheie": [
+      "sticla-senzoriala-diy"
+     ],
+     "baza": [
+      "Arătați-i sticla: o întoarceți încet și priviți sclipiciul care cade.",
+      "I-o dați: o întoarce sau o rostogolește el.",
+      "„Unde e sclipiciul? Jos!” Așteptați să arate.",
+      "Întoarceți-o iar: „Acum cade!”"
+     ],
+     "gata": "A întors sau a rostogolit sticla și a urmărit cu privirea sclipiciul.",
+     "plus": "Două sticle, una cu apă și una goală: le scutură pe rând și ascultă.",
+     "provocare": "Ascundeți sticla sub pătură, sub ochii lui: o găsește și o întoarce din nou.",
+     "siguranta": "Capacul e lipit cu adeziv și înfășurat cu bandă; verificați-l înainte de fiecare joc. Dacă sticla se crapă, o aruncați.",
+     "nota": null,
+     "live": {
+      "title": "Unde e apa?",
+      "dur": 3,
+      "materiale": "pahar cu apă",
+      "pasi": [
+       "Puneți paharul la vedere.",
+       "„Unde e apa? Uite.”"
+      ],
+      "gata": "A arătat sau a privit paharul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Înlocuit: în varianta actuală doar privea paharul cu apă; acum urmărește apa care se mișcă și sclipiciul care cade.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 3,
+     "pillar": "resurse",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Paharele familiei, fiecare la locul lui",
+     "live_id": "s16-2-3-z3-resurse",
+     "banda": "1-2",
+     "materiale": "paharele și farfuriile familiei, de plastic",
+     "materiale_lista": [
+      "paharele și farfuriile familiei, de plastic"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharele și farfuriile familiei, de plastic",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Puneți pe masă trei farfurii; paharele stau alături, pe tavă.",
+      "„Paharul tău.” Îl pune lângă farfuria lui.",
+      "„Al mamei.” Îl pune lângă farfuria mamei.",
+      "Și pe al tatei."
+     ],
+     "gata": "A pus cel puțin două pahare lângă farfuriile potrivite.",
+     "plus": "Pune și câte o lingură lângă fiecare pahar.",
+     "provocare": "Îi dați paharele pe rând, fără să spuneți al cui e fiecare: le duce el la locul potrivit.",
+     "siguranta": "Doar vase care nu se sparg.",
+     "nota": null,
+     "live": {
+      "title": "Paharul pe masă la locul lui",
+      "dur": 4,
+      "materiale": "pahar",
+      "pasi": [
+       "Așezați paharul pe masă la locul cunoscut.",
+       "„La loc. Pe masă.”"
+      ],
+      "gata": "A ajutat să așeze paharul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: paharul pe masă, la locul lui. Nou: pune paharele întregii familii.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 3,
+     "pillar": "social",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Paharul trece din mână în mână",
+     "live_id": "s16-2-3-z3-social",
+     "banda": "1-2",
+     "materiale": "un pahar de plastic",
+     "materiale_lista": [
+      "un pahar de plastic"
+     ],
+     "materiale_surse": [
+      {
+       "text": "un pahar de plastic",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Stați toți trei pe jos, în cerc.",
+      "Mama îi dă paharul gol: „Dă-i-l lui tata.”",
+      "Tata îl primește și i-l dă înapoi: „Acum la mama.”",
+      "Faceți 3–4 ture, apoi turnați apă și beți toți."
+     ],
+     "gata": "A dus paharul la omul cerut cel puțin de două ori.",
+     "plus": "Paharul are puțină apă; îl duce fără să verse.",
+     "provocare": "Adăugați ursulețul în cerc; el vine la rând după tata.",
+     "siguranta": "Doar vase care nu se sparg.",
+     "nota": null,
+     "live": {
+      "title": "Dăm paharul adultului",
+      "dur": 3,
+      "materiale": "pahar",
+      "pasi": [
+       "El oferă paharul: „Ține.”",
+       "Voi primiți și mulțumiți pe scurt."
+      ],
+      "gata": "A dat sau a primit paharul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: dăm paharul adultului. Nou: joc în cerc, pe ture, iar voi alegeți cui îl duce.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 4,
+     "pillar": "fizic",
+     "dur": 7,
+     "mod_default": "A",
+     "title": "Spălăm merele în lighean",
+     "live_id": "s16-2-3-z4-fizic",
+     "banda": "1-2",
+     "materiale": "ligheanul cu apă; trei mere; un prosop",
+     "materiale_lista": [
+      "ligheanul cu apă",
+      "trei mere",
+      "un prosop"
+     ],
+     "materiale_surse": [
+      {
+       "text": "ligheanul cu apă",
+       "sursa": "m:b12-s16-m3"
+      },
+      {
+       "text": "trei mere",
+       "sursa": "casa"
+      },
+      {
+       "text": "un prosop",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [
+      "lighean-apa"
+     ],
+     "baza": [
+      "Ligheanul stă pe jos, pe un prosop, cu apă călduță cât o palmă.",
+      "Puneți merele în apă: plutesc!",
+      "Le freacă el cu mâinile și le scoate pe prosop, unul câte unul.",
+      "Mâncați împreună dintr-un măr spălat, tăiat în felii foarte subțiri."
+     ],
+     "gata": "A spălat și a scos din lighean cel puțin două mere.",
+     "plus": "Le pune pe toate într-un castron, după ce le-a uscat cu prosopul.",
+     "provocare": "Mere și o mandarină: „Adu-mi mandarina.” O scoate pe cea cerută.",
+     "siguranta": "Adultul stă lângă el tot timpul, chiar și la 2–3 cm de apă. Ștergeți imediat apa de pe jos, ca să nu alunece. Mărul crud se dă în felii foarte subțiri sau ras.",
+     "nota": null,
+     "live": {
+      "title": "Spălăm mâinile cu apă",
+      "dur": 5,
+      "materiale": "apă, săpun",
+      "pasi": [
+       "Deschideți robinetul pe scurt împreună.",
+       "„Apă pe mâini.” Ștergeți-vă."
+      ],
+      "gata": "A spălat mâinile sau a atins apa.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Înlocuit: în varianta actuală se spălau doar mâinile la robinet; acum spală fructele în lighean, pe jos, unde lucrează singur. Mâinile le spală tot aici.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 4,
+     "pillar": "mental",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Apă călduță, apă rece",
+     "live_id": "s16-2-3-z4-mental",
+     "banda": "1-2",
+     "materiale": "două castroane cu apă",
+     "materiale_lista": [
+      "două castroane cu apă"
+     ],
+     "materiale_surse": [
+      {
+       "text": "două castroane cu apă",
+       "sursa": "lista:castroane-linguri"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Două castroane: unul cu apă călduță, unul cu apă rece de la robinet.",
+      "Băgați mâna în fiecare: „Călduță... aaah. Rece... brrr!”",
+      "Bagă și el mâna, pe rând, în fiecare.",
+      "„Unde e apa călduță?” Arată sau bagă mâna."
+     ],
+     "gata": "A băgat mâna în ambele castroane și a ales unul când l-ați întrebat.",
+     "plus": "Imită „brrr”, strângând din umeri, când atinge apa rece.",
+     "provocare": "Un al treilea castron, cu o bucată mare de gheață, mai mare decât pumnul lui: o atinge și se uită cum se topește.",
+     "siguranta": "Apa călduță e sub 37 de grade, verificată cu cotul. Adultul stă lângă castroane, iar gheața nu ajunge la gură.",
+     "nota": null,
+     "live": {
+      "title": "Apă de la robinet",
+      "dur": 3,
+      "materiale": "fără",
+      "pasi": [
+       "Arătați robinetul: „Robinet. Apă.”",
+       "Deschideți și închideți pe scurt."
+      ],
+      "gata": "A văzut apa de la robinet.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Înlocuit: la robinet doar privea apa; acum compară cu mâna apa călduță și apa rece.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 4,
+     "pillar": "resurse",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Uscăm podeaua după lighean",
+     "live_id": "s16-2-3-z4-resurse",
+     "banda": "1-2",
+     "materiale": "un prosop vechi; coșul de rufe",
+     "materiale_lista": [
+      "un prosop vechi",
+      "coșul de rufe"
+     ],
+     "materiale_surse": [
+      {
+       "text": "un prosop vechi",
+       "sursa": "casa"
+      },
+      {
+       "text": "coșul de rufe",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "După ce ați golit ligheanul, pe jos au rămas stropi.",
+      "Îi dați un prosop: „Uscăm podeaua.”",
+      "Șterge el stropii, apoi duce prosopul ud la coșul de rufe.",
+      "„Podeaua e uscată!”"
+     ],
+     "gata": "A șters stropii și a dus prosopul la coș.",
+     "plus": "Duce și ligheanul gol la baie, cu voi.",
+     "provocare": "„Unde e ud?” Caută el singur stropii și îi șterge.",
+     "siguranta": "Ligheanul îl goliți voi; podeaua se șterge înainte să meargă prin cameră.",
+     "nota": null,
+     "live": {
+      "title": "Prosopul după apă pe mâini",
+      "dur": 4,
+      "materiale": "prosop",
+      "pasi": [
+       "Ștergeți mâinile.",
+       "Agățați prosopul: „La loc.”"
+      ],
+      "gata": "A ajutat cu prosopul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Înlocuit: varianta actuală agăța prosopul; acasă nu are unde să-l prindă singur, așa că șterge podeaua și duce prosopul la coșul de rufe.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 4,
+     "pillar": "social",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Baie pentru păpușa de plastic",
+     "live_id": "s16-2-3-z4-social",
+     "banda": "1-2",
+     "materiale": "ligheanul cu apă; o păpușă de plastic; buretele mare",
+     "materiale_lista": [
+      "ligheanul cu apă",
+      "o păpușă de plastic",
+      "buretele mare"
+     ],
+     "materiale_surse": [
+      {
+       "text": "ligheanul cu apă",
+       "sursa": "m:b12-s16-m3"
+      },
+      {
+       "text": "o păpușă de plastic",
+       "sursa": "casa"
+      },
+      {
+       "text": "buretele mare",
+       "sursa": "lista:burete-mare"
+      }
+     ],
+     "produs_cheie": [
+      "lighean-apa"
+     ],
+     "baza": [
+      "Ligheanul cu puțină apă călduță și păpușa de plastic.",
+      "Spălați voi o mână a păpușii cu buretele: „Acum tu.”",
+      "Pe rând: el spală, voi spălați.",
+      "La final o înfășurați împreună într-un prosop."
+     ],
+     "gata": "A spălat păpușa cu buretele, pe rând cu voi.",
+     "plus": "„Spală-i picioarele.” Le găsește și le spală.",
+     "provocare": "Două jucării de plastic, la cerere: întâi mașinuța, apoi păpușa.",
+     "siguranta": "Adultul stă lângă el tot timpul, chiar și la 2–3 cm de apă. Ștergeți imediat apa de pe jos, ca să nu alunece.",
+     "nota": null,
+     "live": {
+      "title": "Spălăm pe rând",
+      "dur": 3,
+      "materiale": "apă",
+      "pasi": [
+       "Voi spălați o mână. „Acum tu.”",
+       "Așteptați fără grabă."
+      ],
+      "gata": "A spălat pe rând sau a privit.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: spălăm pe rând. Nou: joc de-a baia, în care el are grijă de păpușă.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 5,
+     "pillar": "fizic",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Dansăm, apoi bem apă",
+     "live_id": "s16-2-3-z5-fizic",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis; o colindă veselă, pe telefon",
+     "materiale_lista": [
+      "paharul lui deschis",
+      "o colindă veselă, pe telefon"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      },
+      {
+       "text": "o colindă veselă, pe telefon",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Puneți o colindă veselă și dansați împreună: sărituri, învârtiri, bătăi din palme.",
+      "Când se termină: „Uf, ne e sete!” Atingeți-vă gâtul.",
+      "Mergeți împreună la tava cu paharul; bea el.",
+      "Încă o colindă, încă o pauză de apă."
+     ],
+     "gata": "După dans a mers la pahar și a băut sau a cerut apă cu un gest.",
+     "plus": "Aduce el paharul de pe tavă când se oprește muzica.",
+     "provocare": "Se oprește din dans când opriți muzica și pornește din nou când o porniți.",
+     "siguranta": "Loc liber de dans, departe de colțurile mesei; apa o bea stând jos.",
+     "nota": null,
+     "live": {
+      "title": "Bea când e sete",
+      "dur": 4,
+      "materiale": "pahar, apă",
+      "pasi": [
+       "Oferiți apă: „Sete? Apă.”",
+       "Beți împreună dacă vrea."
+      ],
+      "gata": "A băut sau a refuzat clar.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: bea când îi e sete. Nou: leagă mișcarea de sete, pe colinde.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 5,
+     "pillar": "mental",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Semnul pentru apă",
+     "live_id": "s16-2-3-z5-mental",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis",
+     "materiale_lista": [
+      "paharul lui deschis"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Înainte să-i dați apă, faceți semnul: mâna strânsă, ca și cum ar ține un pahar, dusă la gură.",
+      "„Apă? Vrei apă?” Faceți semnul și dați-i paharul.",
+      "Repetați de fiecare dată când bea azi.",
+      "Când face el semnul sau arată paharul, îi dați imediat apă."
+     ],
+     "gata": "A cerut apă arătând paharul, aducându-l sau făcând semnul.",
+     "plus": "Un semn și pentru „încă”: atingeți de două ori vârfurile degetelor de la o mână de cele de la cealaltă; voi mai turnați.",
+     "provocare": "Paharul stă pe tavă, la vedere, dar nu la îndemână: vă conduce la el sau face semnul.",
+     "siguranta": "Puțină apă în pahar; bea stând jos.",
+     "nota": null,
+     "live": {
+      "title": "Ți-e sete?",
+      "dur": 3,
+      "materiale": "pahar, apă",
+      "pasi": [
+       "Spuneți: „Sete.”",
+       "Arătați paharul: „Apă.”"
+      ],
+      "gata": "A auzit sete și apă.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: „Ți-e sete?”. Nou: își arată setea printr-un gest; cuvântul îl spunem noi.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 5,
+     "pillar": "resurse",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Își toarnă singur și pune la loc",
+     "live_id": "s16-2-3-z5-resurse",
+     "banda": "1-2",
+     "materiale": "cana de turnat; paharul lui deschis; tava lui",
+     "materiale_lista": [
+      "cana de turnat",
+      "paharul lui deschis",
+      "tava lui"
+     ],
+     "materiale_surse": [
+      {
+       "text": "cana de turnat",
+       "sursa": "m:b12-s16-m2"
+      },
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      },
+      {
+       "text": "tava lui",
+       "sursa": "lista:tava"
+      }
+     ],
+     "produs_cheie": [
+      "cana-turnat-plastic",
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Pe tava lui: cana de turnat cu puțină apă și paharul.",
+      "„Ți-e sete? Toarnă-ți.” Toarnă el.",
+      "Bea, apoi pune paharul înapoi pe tavă.",
+      "Ce s-a vărsat, șterge cu buretele."
+     ],
+     "gata": "Și-a turnat, a băut și a pus paharul înapoi pe tavă.",
+     "plus": "Duce cana goală la voi, ca s-o umpleți.",
+     "provocare": "Toată ziua tava stă la locul ei: merge singur la ea când îi e sete.",
+     "siguranta": "Doar apă, puțină, în cană. Tava stă pe o măsuță joasă sau pe raftul de jos, ca să nu se urce după ea.",
+     "nota": null,
+     "live": {
+      "title": "Paharul plin puțin, apoi la loc",
+      "dur": 4,
+      "materiale": "pahar, apă",
+      "pasi": [
+       "Turnați puțină apă. Beți pe scurt.",
+       "Puneți paharul la loc: „La loc.”"
+      ],
+      "gata": "A băut și a ajutat cu paharul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: paharul plin puțin, apoi la loc. Nou: toată ordinea o face el: toarnă, bea, pune la loc.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 5,
+     "pillar": "social",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Apă pentru cine vine acasă",
+     "live_id": "s16-2-3-z5-social",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis",
+     "materiale_lista": [
+      "paharul lui deschis"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Când intră cineva în casă, tata de la muncă sau un bunic, turnați puțină apă.",
+      "„Îi duci apă?” Ține el paharul.",
+      "I-l dă; omul bea și îi mulțumește.",
+      "Duce paharul gol înapoi pe tavă."
+     ],
+     "gata": "A dus paharul cu apă cuiva din casă și i l-a dat.",
+     "plus": "După pahar, duce și un șervețel.",
+     "provocare": "„Cui îi ducem apă?” Alege el omul și merge la el.",
+     "siguranta": "Pahar care nu se sparge, cu puțină apă.",
+     "nota": null,
+     "live": {
+      "title": "Oferim apă cuiva din casă",
+      "dur": 3,
+      "materiale": "pahar, apă",
+      "pasi": [
+       "Duceți paharul unui adult: „Apă?”",
+       "Stați pe scurt, fără forțare."
+      ],
+      "gata": "A participat la oferit.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: oferim apă cuiva din casă. Nou: o face când vine cineva, ca un obicei de gazdă.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 6,
+     "pillar": "fizic",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Gheața din curte",
+     "live_id": "s16-2-3-z6-fizic",
+     "banda": "1-2",
+     "materiale": "un castron de plastic cu apă, pus afară peste noapte; hainele și mănușile lui",
+     "materiale_lista": [
+      "un castron de plastic cu apă, pus afară peste noapte",
+      "hainele și mănușile lui"
+     ],
+     "materiale_surse": [
+      {
+       "text": "un castron de plastic cu apă, pus afară peste noapte",
+       "sursa": "lista:castroane-linguri"
+      },
+      {
+       "text": "hainele și mănușile lui",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Vineri seara puneți afară un castron de plastic cu apă.",
+      "Sâmbătă, îmbrăcați, mergeți la castron: apa s-a făcut gheață!",
+      "Atinge el gheața cu mănușa, apoi o clipă cu degetul: „Rece! Brrr!”",
+      "Duceți castronul în casă și îl puneți pe tavă."
+     ],
+     "gata": "A mers până la castron și a atins gheața.",
+     "plus": "Duce el castronul în casă, cu voi.",
+     "provocare": "Dacă a nins, umple găleata cu zăpadă și o duce în casă, să vedeți ce se întâmplă cu ea.",
+     "siguranta": "E frig: ieșire de 5–10 minute, verificați des mâinile și nasul. Poarta curții rămâne închisă. Gheața rămâne o bucată mare, cât castronul; nu o spargeți în bucăți mici și nu ajunge la gură.",
+     "nota": null,
+     "live": {
+      "title": "Bem afară",
+      "dur": 5,
+      "materiale": "pahar sau sticlă cu apă",
+      "pasi": [
+       "Ieșiți 1–2 minute cu apa.",
+       "Beți pe scurt: „Apă. Afară.”"
+      ],
+      "gata": "A băut afară sau a ținut paharul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Înlocuit: în varianta actuală beam apă afară; în decembrie apa din curte se face gheață, iar el o găsește și o atinge.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 6,
+     "pillar": "mental",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Udăm bradul",
+     "live_id": "s16-2-3-z6-mental",
+     "banda": "1-2",
+     "materiale": "stropitoarea mică sau paharul lui; bradul sau o plantă din casă",
+     "materiale_lista": [
+      "stropitoarea mică sau paharul lui",
+      "bradul sau o plantă din casă"
+     ],
+     "materiale_surse": [
+      {
+       "text": "stropitoarea mică sau paharul lui",
+       "sursa": "lista:stropitoare-mica"
+      },
+      {
+       "text": "bradul sau o plantă din casă",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "„Bradul bea și el apă.” Arătați-i suportul cu apă; la un brad artificial, udați o plantă din casă.",
+      "Turnați puțină apă în stropitoare sau în paharul lui.",
+      "Toarnă el în suportul bradului, cu voi lângă el.",
+      "Ascultați apa: „Glu-glu. Bradul a băut.”"
+     ],
+     "gata": "A turnat apă în suportul bradului sau la rădăcina plantei.",
+     "plus": "Udă și o plantă din casă: „Și floarea vrea apă.”",
+     "provocare": "Vă duce el, cu stropitoarea, la fiecare plantă din cameră, una după alta.",
+     "siguranta": "Bradul e prins bine în suport; pe ramurile de jos nu stau globuri de sticlă sau ornamente mici, iar cablul luminițelor e la spate. Apa din suportul bradului nu se bea.",
+     "nota": null,
+     "live": {
+      "title": "Plantă și apă",
+      "dur": 3,
+      "materiale": "plantă, apă puțină",
+      "pasi": [
+       "Arătați planta: „Plantă.”",
+       "Turnați puțină apă la rădăcină: „Apă.”"
+      ],
+      "gata": "A privit udatul plantei.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Schimbat: planta rămâne, dar acum e și bradul de Crăciun; udă el, nu doar privește.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 6,
+     "pillar": "resurse",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Gheața s-a topit: golim castronul",
+     "live_id": "s16-2-3-z6-resurse",
+     "banda": "1-2",
+     "materiale": "castronul adus din curte; tava",
+     "materiale_lista": [
+      "castronul adus din curte",
+      "tava"
+     ],
+     "materiale_surse": [
+      {
+       "text": "castronul adus din curte",
+       "sursa": "lista:castroane-linguri"
+      },
+      {
+       "text": "tava",
+       "sursa": "lista:tava"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "După-amiază vă uitați la castronul de pe tavă: gheața s-a topit.",
+      "„Unde e gheața? S-a făcut apă!” Înclinați castronul.",
+      "Îl duce el, cu voi, și varsă apa în chiuvetă.",
+      "Pune castronul gol la loc."
+     ],
+     "gata": "A dus castronul și a vărsat apa, cu ajutorul vostru.",
+     "plus": "Mai pune afară, cu voi, un castron cu apă pentru mâine.",
+     "provocare": "Comparați castronul rămas afară, cu gheață, cu cel din casă, cu apă: „Adu-mi apa.” Îl aduce pe cel potrivit.",
+     "siguranta": "Apa topită nu se bea. E frig: ieșire de 5–10 minute, verificați des mâinile și nasul. Poarta curții rămâne închisă.",
+     "nota": null,
+     "live": {
+      "title": "Sticla / paharul la loc după afară",
+      "dur": 4,
+      "materiale": "pahar sau sticlă",
+      "pasi": [
+       "Intrați. Puneți paharul la loc.",
+       "„La loc.”"
+      ],
+      "gata": "A ajutat să pună paharul la loc.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Înlocuit: în varianta actuală punea la loc paharul după ieșire; acum vede ce s-a întâmplat cu gheața și golește el castronul.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 6,
+     "pillar": "social",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Ceai călduț pentru toată familia",
+     "live_id": "s16-2-3-z6-social",
+     "banda": "1-2",
+     "materiale": "paharul lui deschis; câte o cană pentru fiecare din familie",
+     "materiale_lista": [
+      "paharul lui deschis",
+      "câte o cană pentru fiecare din familie"
+     ],
+     "materiale_surse": [
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      },
+      {
+       "text": "câte o cană pentru fiecare din familie",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "După curte, faceți un ceai de mușețel și lăsați-l să se răcească până e călduț.",
+      "Puneți pe masă câte o cană goală pentru fiecare; el le împarte, câte una fiecăruia.",
+      "Turnați voi; în paharul lui ajunge doar ceai călduț.",
+      "Beți împreună, cu mâinile pe cană, să se încălzească."
+     ],
+     "gata": "A dat câte o cană la cel puțin doi oameni și a băut cu voi.",
+     "plus": "Pune el câte un biscuit lângă fiecare cană.",
+     "provocare": "Ia o cană și pentru ursuleț și îl „servește”.",
+     "siguranta": "Băuturile calde ale adulților stau departe de marginea mesei; în paharul lui ajunge doar ceai călduț, verificat pe încheietura voastră.",
+     "nota": null,
+     "live": {
+      "title": "Bem apă după joacă afară",
+      "dur": 3,
+      "materiale": "pahar, apă",
+      "pasi": [
+       "După pași afară: oferiți apă.",
+       "„Apă. Împreună.”"
+      ],
+      "gata": "A băut sau a acceptat paharul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: bem după joaca de afară. Nou: împarte el câte o cană fiecăruia, ca la o masă în familie; băutura e călduță.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 7,
+     "pillar": "fizic",
+     "dur": 6,
+     "mod_default": "A",
+     "title": "Plimbare la luminițe, apoi apă",
+     "live_id": "s16-2-3-z7-fizic",
+     "banda": "1-2",
+     "materiale": "hainele lui de afară; paharul lui deschis",
+     "materiale_lista": [
+      "hainele lui de afară",
+      "paharul lui deschis"
+     ],
+     "materiale_surse": [
+      {
+       "text": "hainele lui de afară",
+       "sursa": "casa"
+      },
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      }
+     ],
+     "produs_cheie": [
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Spre seară, îmbrăcați-vă și ieșiți în curte.",
+      "Mergeți spre luminițele de Crăciun ale casei; el alege drumul.",
+      "Arată el luminițele; voi le numiți: „Luminițe! Steaua!”",
+      "Acasă, bea apă din paharul lui."
+     ],
+     "gata": "A mers câteva minute și a arătat luminițele.",
+     "plus": "Urcă și coboară treapta de la intrare, ținut de mână.",
+     "provocare": "„Unde e steaua?” A doua oară vă conduce el la ea, fără să-i arătați drumul.",
+     "siguranta": "E frig: ieșire de 5–10 minute, verificați des mâinile și nasul. Poarta curții rămâne închisă. Prelungitoarele și cablurile luminițelor nu sunt în calea lui.",
+     "nota": null,
+     "live": {
+      "title": "Plimbare, apoi bem apă",
+      "dur": 6,
+      "materiale": "fără",
+      "pasi": [
+       "El dictează direcția pe scurt.",
+       "La final oferiți apă dacă vrea."
+      ],
+      "gata": "A mers liber câteva minute.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: plimbarea, apoi apa. Nou: drumul de decembrie, cu luminițele de Crăciun.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 7,
+     "pillar": "mental",
+     "dur": 7,
+     "mod_default": "A",
+     "title": "Cartea lui Cezar: apa",
+     "live_id": "s16-2-3-z7-mental",
+     "banda": "1-2",
+     "materiale": "cartea lui Cezar, cu paginile apei; cartea „Fructe și legume”",
+     "materiale_lista": [
+      "cartea lui Cezar, cu paginile apei",
+      "cartea „Fructe și legume”"
+     ],
+     "materiale_surse": [
+      {
+       "text": "cartea lui Cezar, cu paginile apei",
+       "sursa": "m:b12-s16-m6"
+      },
+      {
+       "text": "cartea „Fructe și legume”",
+       "sursa": "m:b12-s16-m5"
+      }
+     ],
+     "produs_cheie": [
+      "carte-fructe-legume-bebe",
+      "cartea-lui-cezar-print"
+     ],
+     "baza": [
+      "Adăugați în cartea lui pozele săptămânii: el bea din pahar, toarnă, spală merele, udă bradul.",
+      "Răsfoiți: „Unde e Cezar? Toarnă apă!”",
+      "La fiecare pagină: „Arată-mi paharul. Unde e bradul?” Arată el.",
+      "Căutați apoi mărul și în cartea cu fructe: „Pe acesta l-ai spălat!”"
+     ],
+     "gata": "A arătat în poze cel puțin două lucruri din săptămâna lui.",
+     "plus": "Imită ce face Cezar în poză: bea dintr-un pahar gol, toarnă.",
+     "provocare": "Arătați o poză; aduce el obiectul adevărat din cameră, paharul sau cana.",
+     "siguranta": "Paginile sunt acoperite cu folie și au colțurile rotunjite; inelele sunt mai mari de 3,2 cm sau sunt înlocuite cu o sfoară scurtă, legată strâns.",
+     "nota": null,
+     "live": {
+      "title": "Carte: apă și pahar",
+      "dur": 4,
+      "materiale": "carte cu imagini",
+      "pasi": [
+       "El întoarce pagina.",
+       "Arătați apă sau pahar din imagine dacă e clar: „Apă.”"
+      ],
+      "gata": "A întors pagina sau a privit.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Înlocuit: în varianta actuală era o carte oarecare cu imagini; acum e cartea lui, cu săptămâna lui.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 7,
+     "pillar": "resurse",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Tava lui, gata pentru săptămâna viitoare",
+     "live_id": "s16-2-3-z7-resurse",
+     "banda": "1-2",
+     "materiale": "tava lui; paharul lui deschis; cana de turnat",
+     "materiale_lista": [
+      "tava lui",
+      "paharul lui deschis",
+      "cana de turnat"
+     ],
+     "materiale_surse": [
+      {
+       "text": "tava lui",
+       "sursa": "lista:tava"
+      },
+      {
+       "text": "paharul lui deschis",
+       "sursa": "m:b12-s16-m1"
+      },
+      {
+       "text": "cana de turnat",
+       "sursa": "m:b12-s16-m2"
+      }
+     ],
+     "produs_cheie": [
+      "cana-turnat-plastic",
+      "pahar-deschis-silicon"
+     ],
+     "baza": [
+      "Duminică seara, verificați tava: paharul și cana sunt acolo?",
+      "Lipsește ceva? Caută el prin casă; ați lăsat paharul în bucătărie.",
+      "Pune totul pe tavă.",
+      "„Totul e gata pentru mâine.”"
+     ],
+     "gata": "A găsit ce lipsea și a pus pe tavă.",
+     "plus": "Șterge tava cu buretele înainte.",
+     "provocare": "Lipsesc două lucruri, în locuri diferite; le caută pe rând.",
+     "siguranta": "Tava stă pe o măsuță joasă sau pe raftul de jos, ca să nu se urce după ea.",
+     "nota": null,
+     "live": {
+      "title": "Paharul pe raft la loc",
+      "dur": 4,
+      "materiale": "pahar",
+      "pasi": [
+       "Puneți paharul pe raft sau la chiuvetă.",
+       "„La loc.”"
+      ],
+      "gata": "A ajutat cu paharul.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: paharul la loc. Nou: verifică el tava și caută ce lipsește.",
+     "theme_live": "Apă și sete"
+    },
+    {
+     "day": 7,
+     "pillar": "social",
+     "dur": 5,
+     "mod_default": "A",
+     "title": "Noapte bună",
+     "live_id": "s16-2-3-z7-social",
+     "banda": "1-2",
+     "materiale": "veioza; bradul luminat",
+     "materiale_lista": [
+      "veioza",
+      "bradul luminat"
+     ],
+     "materiale_surse": [
+      {
+       "text": "veioza",
+       "sursa": "casa"
+      },
+      {
+       "text": "bradul luminat",
+       "sursa": "casa"
+      }
+     ],
+     "produs_cheie": [],
+     "baza": [
+      "Seara, în fața bradului luminat: „Noapte bună, brad!”",
+      "Stingeți voi luminițele; el face „pa”.",
+      "Lumină mică, fără grabă; o gură de apă înainte de culcare.",
+      "„Noapte bună, Cezar.”"
+     ],
+     "gata": "A făcut „pa” bradului sau a stins veioza cu voi.",
+     "plus": "Pune ursulețul la culcare și îl învelește.",
+     "provocare": "Răsfoiți cartea lui la pagina cu bradul: arată el bradul din poză, apoi pe cel adevărat.",
+     "siguranta": "Bradul e prins bine în suport; pe ramurile de jos nu stau globuri de sticlă sau ornamente mici, iar cablul luminițelor e la spate. Apa din suportul bradului nu se bea. Telecomanda luminițelor, cu baterii mici, stă sus, la adult.",
+     "nota": null,
+     "live": {
+      "title": "Noapte bună",
+      "dur": 3,
+      "materiale": "fără",
+      "pasi": [
+       "„Noapte bună.”",
+       "Lumină mică, fără grabă."
+      ],
+      "gata": "A auzit ritualul de noapte.",
+      "nota": "Vârsta 1–2: scurt, fără forțare; el poate refuza."
+     },
+     "diferenta": "Păstrat: ritualul și titlul. Nou: își ia la revedere de la brad, în săptămâna dinaintea Crăciunului.",
+     "theme_live": "Apă și sete"
+    }
+   ],
+   "materials": [
+    {
+     "n": 1,
+     "title": "Pahar deschis din silicon, 180 ml",
+     "extra": "cumpărat",
+     "bullets": [
+      {
+       "text": "Același pahar deschis din săptămâna trecută: săptămâna asta bea singur din el, îl recunoaște printre celelalte și îl pune pe tava lui.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Viață practică. Preț văzut pe eMAG pe 7 decembrie 2026: 27,45 lei, fără transport. Stoc: „În stoc”. Vârsta: 6 luni +.",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: luni fizic, luni mental, luni resurse, luni social, marți fizic, marți mental, marți social, miercuri fizic, vineri fizic, vineri mental, vineri resurse, vineri social, sâmbătă social, duminică fizic, duminică resurse.",
+       "sub": []
+      },
+      {
+       "text": "Variantă de casă: Paharul mic din bucătărie.",
+       "sub": [
+        "Cum: 1) alegeți din bucătărie cel mai mic pahar care nu se sparge, de plastic sau de inox, de 150–200 ml; 2) verificați să nu aibă margini ciobite; 3) îl puneți pe tava lui.",
+        "Materiale și unelte: un pahar mic de plastic sau de inox.",
+        "Cost: 0 lei, cu un pahar din casă.",
+        "Durată: 2 minute.",
+        "Siguranță: fără sticlă sau porțelan; marginea paharului e întreagă."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       1,
+       "fizic"
+      ],
+      [
+       1,
+       "mental"
+      ],
+      [
+       1,
+       "resurse"
+      ],
+      [
+       1,
+       "social"
+      ],
+      [
+       2,
+       "fizic"
+      ],
+      [
+       2,
+       "mental"
+      ],
+      [
+       2,
+       "social"
+      ],
+      [
+       3,
+       "fizic"
+      ],
+      [
+       5,
+       "fizic"
+      ],
+      [
+       5,
+       "mental"
+      ],
+      [
+       5,
+       "resurse"
+      ],
+      [
+       5,
+       "social"
+      ],
+      [
+       6,
+       "social"
+      ],
+      [
+       7,
+       "fizic"
+      ],
+      [
+       7,
+       "resurse"
+      ]
+     ],
+     "uses_text": "Folosit la: luni fizic, luni mental, luni resurse, luni social, marți fizic, marți mental, marți social, miercuri fizic, vineri fizic, vineri mental, vineri resurse, vineri social, sâmbătă social, duminică fizic, duminică resurse.",
+     "link": "https://www.emag.ro/pahar-din-silicon-pentru-copii-oaki-180ml-galben-pal-oakpy11/pd/D8W414MBM/",
+     "price": "27,45 lei",
+     "home_only": false,
+     "id": "b12-s16-m1",
+     "banda": "1-2",
+     "saptamana": 16,
+     "ordine": 1,
+     "nume": "Pahar deschis din silicon, 180 ml",
+     "produs_cheie": "pahar-deschis-silicon",
+     "categorie": "viata_practica",
+     "tip": "cumparat",
+     "producator": "Oaki",
+     "magazin": "eMAG",
+     "vanzator": "Oakishop",
+     "sursa": "eMAG",
+     "pret": "27,45 lei",
+     "pret_lei": 27.45,
+     "moneda": "lei",
+     "data_verificare": "2026-12-07",
+     "stoc": "„În stoc”",
+     "varsta": "6 luni +",
+     "varsta_min_luni": 6,
+     "nota_siguranta": "pahar fără capac și fără pai: îl umpleți doar cu puțină apă; e din silicon și nu se sparge.",
+     "doar_acasa": false,
+     "folosita": "Folosit la: luni fizic, luni mental, luni resurse, luni social, marți fizic, marți mental, marți social, miercuri fizic, vineri fizic, vineri mental, vineri resurse, vineri social, sâmbătă social, duminică fizic, duminică resurse.",
+     "detaliu_pret": "Preț văzut: 27,45 lei. Stoc: „În stoc”. Vârsta: 6 luni +.",
+     "link_verificat": {
+      "http": 200,
+      "pret_pagina": 27.45,
+      "stoc_pagina": "În stoc",
+      "varsta_pagina": "6 luni +"
+     },
+     "note": [],
+     "descriere": "Același pahar deschis din săptămâna trecută: săptămâna asta bea singur din el, îl recunoaște printre celelalte și îl pune pe tava lui.",
+     "activitati": [
+      "s16-2-3-z1-fizic",
+      "s16-2-3-z1-mental",
+      "s16-2-3-z1-resurse",
+      "s16-2-3-z1-social",
+      "s16-2-3-z2-fizic",
+      "s16-2-3-z2-mental",
+      "s16-2-3-z2-social",
+      "s16-2-3-z3-fizic",
+      "s16-2-3-z5-fizic",
+      "s16-2-3-z5-mental",
+      "s16-2-3-z5-resurse",
+      "s16-2-3-z5-social",
+      "s16-2-3-z6-social",
+      "s16-2-3-z7-fizic",
+      "s16-2-3-z7-resurse"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s16-m1-acasa-1",
+       "tip": "diy",
+       "titlu": "Paharul mic din bucătărie",
+       "pasi": "1) alegeți din bucătărie cel mai mic pahar care nu se sparge, de plastic sau de inox, de 150–200 ml; 2) verificați să nu aibă margini ciobite; 3) îl puneți pe tava lui.",
+       "materiale_unelte": "un pahar mic de plastic sau de inox.",
+       "cost_estimat": "0 lei, cu un pahar din casă.",
+       "durata": "2 minute.",
+       "siguranta": "fără sticlă sau porțelan; marginea paharului e întreagă.",
+       "link_model": null,
+       "linii": [
+        "Același pahar deschis din săptămâna trecută: săptămâna asta bea singur din el, îl recunoaște printre celelalte și îl pune pe tava lui.",
+        "Cum: 1) alegeți din bucătărie cel mai mic pahar care nu se sparge, de plastic sau de inox, de 150–200 ml; 2) verificați să nu aibă margini ciobite; 3) îl puneți pe tava lui.",
+        "Materiale și unelte: un pahar mic de plastic sau de inox.",
+        "Cost: 0 lei, cu un pahar din casă.",
+        "Durată: 2 minute.",
+        "Siguranță: fără sticlă sau porțelan; marginea paharului e întreagă."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Cană gradată de plastic, 500 ml (cana de turnat)",
+     "extra": "cumpărat",
+     "bullets": [
+      {
+       "text": "Aceeași cană din săptămâna trecută: acum toarnă el, pe tavă, în paharul lui și în paharul vostru.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Viață practică. Preț văzut pe eMAG pe 7 decembrie 2026: 8,99 lei, fără transport. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: marți fizic, marți social, vineri resurse, duminică resurse.",
+       "sub": []
+      },
+      {
+       "text": "Variantă de casă: Cănuța cu cioc din bucătărie.",
+       "sub": [
+        "Cum: 1) căutați în bucătărie o cană de plastic cu toartă și cu cioc, de exemplu cana de măsurat a mixerului sau o cănuță de lapte; 2) turnați în ea apă cât două degete; 3) o puneți pe tavă, lângă paharul lui.",
+        "Materiale și unelte: o cană mică de plastic, cu toartă și cu cioc.",
+        "Cost: 0 lei, cu o cană din casă.",
+        "Durată: 2 minute.",
+        "Siguranță: fără sticlă; toarta se prinde ușor cu toată mâna."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       2,
+       "fizic"
+      ],
+      [
+       2,
+       "social"
+      ],
+      [
+       5,
+       "resurse"
+      ],
+      [
+       7,
+       "resurse"
+      ]
+     ],
+     "uses_text": "Folosit la: marți fizic, marți social, vineri resurse, duminică resurse.",
+     "link": "https://www.emag.ro/cana-gradata-500-ml-plastic-hu110/pd/DW40KLMBM/",
+     "price": "8,99 lei",
+     "home_only": false,
+     "id": "b12-s16-m2",
+     "banda": "1-2",
+     "saptamana": 16,
+     "ordine": 2,
+     "nume": "Cană gradată de plastic, 500 ml (cana de turnat)",
+     "produs_cheie": "cana-turnat-plastic",
+     "categorie": "viata_practica",
+     "tip": "cumparat",
+     "producator": "Enger",
+     "magazin": "eMAG",
+     "vanzator": "Old Nouveau",
+     "sursa": "eMAG",
+     "pret": "8,99 lei",
+     "pret_lei": 8.99,
+     "moneda": "lei",
+     "data_verificare": "2026-12-07",
+     "stoc": "„În stoc”",
+     "varsta": "pagina nu dă o vârstă (articol de bucătărie)",
+     "varsta_min_luni": 12,
+     "nota_siguranta": "articol de bucătărie, fără vârstă pe pagină: îl folosește doar cu adultul lângă el; în ea se pune doar apă rece sau călduță, cât două degete.",
+     "doar_acasa": false,
+     "folosita": "Folosit la: marți fizic, marți social, vineri resurse, duminică resurse.",
+     "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+     "link_verificat": {
+      "http": 200,
+      "pret_pagina": 8.99,
+      "stoc_pagina": "În stoc",
+      "varsta_pagina": null
+     },
+     "note": [],
+     "descriere": "Aceeași cană din săptămâna trecută: acum toarnă el, pe tavă, în paharul lui și în paharul vostru.",
+     "activitati": [
+      "s16-2-3-z2-fizic",
+      "s16-2-3-z2-social",
+      "s16-2-3-z5-resurse",
+      "s16-2-3-z7-resurse"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s16-m2-acasa-1",
+       "tip": "diy",
+       "titlu": "Cănuța cu cioc din bucătărie",
+       "pasi": "1) căutați în bucătărie o cană de plastic cu toartă și cu cioc, de exemplu cana de măsurat a mixerului sau o cănuță de lapte; 2) turnați în ea apă cât două degete; 3) o puneți pe tavă, lângă paharul lui.",
+       "materiale_unelte": "o cană mică de plastic, cu toartă și cu cioc.",
+       "cost_estimat": "0 lei, cu o cană din casă.",
+       "durata": "2 minute.",
+       "siguranta": "fără sticlă; toarta se prinde ușor cu toată mâna.",
+       "link_model": null,
+       "linii": [
+        "Aceeași cană din săptămâna trecută: acum toarnă el, pe tavă, în paharul lui și în paharul vostru.",
+        "Cum: 1) căutați în bucătărie o cană de plastic cu toartă și cu cioc, de exemplu cana de măsurat a mixerului sau o cănuță de lapte; 2) turnați în ea apă cât două degete; 3) o puneți pe tavă, lângă paharul lui.",
+        "Materiale și unelte: o cană mică de plastic, cu toartă și cu cioc.",
+        "Cost: 0 lei, cu o cană din casă.",
+        "Durată: 2 minute.",
+        "Siguranță: fără sticlă; toarta se prinde ușor cu toată mâna."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Ligheanul cu apă",
+     "extra": "din casă",
+     "bullets": [
+      {
+       "text": "Un lighean de plastic pus pe jos, pe un prosop, cu apă călduță cât o palmă: aici spală merele și păpușa.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Apă și nisip. Preț: 0 lei, fără cumpărături.",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: joi fizic, joi social.",
+       "sub": []
+      },
+      {
+       "text": "Acasă: Ligheanul cu apă.",
+       "sub": [
+        "Cum: 1) luați un lighean sau o cutie mare de plastic; 2) puneți dedesubt un prosop vechi; 3) turnați apă călduță, 2–3 cm; 4) după joc îl goliți imediat.",
+        "Materiale și unelte: un lighean de plastic, un prosop vechi.",
+        "Cost: 0 lei.",
+        "Durată: 5 minute.",
+        "Siguranță: în lighean nu rămâne niciodată apă fără un adult lângă el."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       4,
+       "fizic"
+      ],
+      [
+       4,
+       "social"
+      ]
+     ],
+     "uses_text": "Folosit la: joi fizic, joi social.",
+     "link": null,
+     "price": null,
+     "home_only": true,
+     "id": "b12-s16-m3",
+     "banda": "1-2",
+     "saptamana": 16,
+     "ordine": 3,
+     "nume": "Ligheanul cu apă",
+     "produs_cheie": "lighean-apa",
+     "categorie": "apa_nisip",
+     "tip": "din_casa",
+     "producator": null,
+     "magazin": null,
+     "vanzator": null,
+     "sursa": "din casă",
+     "pret": null,
+     "pret_lei": null,
+     "moneda": null,
+     "data_verificare": null,
+     "stoc": null,
+     "varsta": null,
+     "varsta_min_luni": 12,
+     "nota_siguranta": null,
+     "doar_acasa": true,
+     "folosita": "Folosit la: joi fizic, joi social.",
+     "detaliu_pret": null,
+     "link_verificat": null,
+     "note": [],
+     "descriere": "Un lighean de plastic pus pe jos, pe un prosop, cu apă călduță cât o palmă: aici spală merele și păpușa.",
+     "activitati": [
+      "s16-2-3-z4-fizic",
+      "s16-2-3-z4-social"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s16-m3-acasa-1",
+       "tip": "diy",
+       "titlu": "Ligheanul cu apă",
+       "pasi": "1) luați un lighean sau o cutie mare de plastic; 2) puneți dedesubt un prosop vechi; 3) turnați apă călduță, 2–3 cm; 4) după joc îl goliți imediat.",
+       "materiale_unelte": "un lighean de plastic, un prosop vechi.",
+       "cost_estimat": "0 lei.",
+       "durata": "5 minute.",
+       "siguranta": "în lighean nu rămâne niciodată apă fără un adult lângă el.",
+       "link_model": null,
+       "linii": [
+        "Un lighean de plastic pus pe jos, pe un prosop, cu apă călduță cât o palmă: aici spală merele și păpușa.",
+        "Cum: 1) luați un lighean sau o cutie mare de plastic; 2) puneți dedesubt un prosop vechi; 3) turnați apă călduță, 2–3 cm; 4) după joc îl goliți imediat.",
+        "Materiale și unelte: un lighean de plastic, un prosop vechi.",
+        "Cost: 0 lei.",
+        "Durată: 5 minute.",
+        "Siguranță: în lighean nu rămâne niciodată apă fără un adult lângă el."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Sticla cu apă care sclipește",
+     "extra": "făcut acasă",
+     "bullets": [
+      {
+       "text": "O sticlă de plastic de 0,5 l, cu apă, sclipici și o picătură de colorant alimentar, cu capacul lipit. O întoarce și urmărește cum cade sclipiciul.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Senzorial și sunete. Preț: 0 lei, fără cumpărături.",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: miercuri mental.",
+       "sub": []
+      },
+      {
+       "text": "Acasă: Sticla cu apă care sclipește.",
+       "sub": [
+        "Cum: 1) luați o sticlă de plastic tare, de 0,5 l, curată și fără etichetă; 2) umpleți-o cu apă cam trei sferturi și adăugați o linguriță de sclipici și o picătură de colorant alimentar; 3) ungeți filetul cu adeziv puternic și înșurubați capacul; 4) după ce se usucă adezivul, înfășurați capacul cu bandă izolatoare.",
+        "Materiale și unelte: sticlă de plastic de 0,5 l, apă, sclipici, colorant alimentar, adeziv puternic, bandă izolatoare.",
+        "Cost: 0 lei cu lucruri din casă; sub 10 lei dacă trebuie cumpărat sclipiciul.",
+        "Durată: 10 minute, plus o noapte, să se usuce adezivul.",
+        "Siguranță: capacul e lipit și înfășurat cu bandă; îl verificați înainte de fiecare joc, iar dacă sticla se crapă, o aruncați."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       3,
+       "mental"
+      ]
+     ],
+     "uses_text": "Folosit la: miercuri mental.",
+     "link": null,
+     "price": null,
+     "home_only": true,
+     "id": "b12-s16-m4",
+     "banda": "1-2",
+     "saptamana": 16,
+     "ordine": 4,
+     "nume": "Sticla cu apă care sclipește",
+     "produs_cheie": "sticla-senzoriala-diy",
+     "categorie": "senzorial",
+     "tip": "diy",
+     "producator": null,
+     "magazin": null,
+     "vanzator": null,
+     "sursa": "făcut acasă",
+     "pret": null,
+     "pret_lei": null,
+     "moneda": null,
+     "data_verificare": null,
+     "stoc": null,
+     "varsta": null,
+     "varsta_min_luni": 12,
+     "nota_siguranta": null,
+     "doar_acasa": true,
+     "folosita": "Folosit la: miercuri mental.",
+     "detaliu_pret": null,
+     "link_verificat": null,
+     "note": [],
+     "descriere": "O sticlă de plastic de 0,5 l, cu apă, sclipici și o picătură de colorant alimentar, cu capacul lipit. O întoarce și urmărește cum cade sclipiciul.",
+     "activitati": [
+      "s16-2-3-z3-mental"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s16-m4-acasa-1",
+       "tip": "diy",
+       "titlu": "Sticla cu apă care sclipește",
+       "pasi": "1) luați o sticlă de plastic tare, de 0,5 l, curată și fără etichetă; 2) umpleți-o cu apă cam trei sferturi și adăugați o linguriță de sclipici și o picătură de colorant alimentar; 3) ungeți filetul cu adeziv puternic și înșurubați capacul; 4) după ce se usucă adezivul, înfășurați capacul cu bandă izolatoare.",
+       "materiale_unelte": "sticlă de plastic de 0,5 l, apă, sclipici, colorant alimentar, adeziv puternic, bandă izolatoare.",
+       "cost_estimat": "0 lei cu lucruri din casă; sub 10 lei dacă trebuie cumpărat sclipiciul.",
+       "durata": "10 minute, plus o noapte, să se usuce adezivul.",
+       "siguranta": "capacul e lipit și înfășurat cu bandă; îl verificați înainte de fiecare joc, iar dacă sticla se crapă, o aruncați.",
+       "link_model": null,
+       "linii": [
+        "O sticlă de plastic de 0,5 l, cu apă, sclipici și o picătură de colorant alimentar, cu capacul lipit. O întoarce și urmărește cum cade sclipiciul.",
+        "Cum: 1) luați o sticlă de plastic tare, de 0,5 l, curată și fără etichetă; 2) umpleți-o cu apă cam trei sferturi și adăugați o linguriță de sclipici și o picătură de colorant alimentar; 3) ungeți filetul cu adeziv puternic și înșurubați capacul; 4) după ce se usucă adezivul, înfășurați capacul cu bandă izolatoare.",
+        "Materiale și unelte: sticlă de plastic de 0,5 l, apă, sclipici, colorant alimentar, adeziv puternic, bandă izolatoare.",
+        "Cost: 0 lei cu lucruri din casă; sub 10 lei dacă trebuie cumpărat sclipiciul.",
+        "Durată: 10 minute, plus o noapte, să se usuce adezivul.",
+        "Siguranță: capacul e lipit și înfășurat cu bandă; îl verificați înainte de fiecare joc, iar dacă sticla se crapă, o aruncați."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Carte cartonată „Fructe și legume” (colecția „Bebe învață”)",
+     "extra": "cumpărat",
+     "bullets": [
+      {
+       "text": "Aceeași carte din săptămâna trecută: duminică găsește în ea mărul pe care l-a spălat joi.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Cărți. Preț văzut pe eMAG pe 7 decembrie 2026: 17,49 lei, fără transport. Stoc: „Ultimele 2 produse”. Vârsta: 1–3 ani (pagina: „1 an, 2 ani, 3 ani”).",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: duminică mental.",
+       "sub": []
+      },
+      {
+       "text": "Variantă de casă: Cartea fructelor din pliante.",
+       "sub": [
+        "Cum: 1) decupați din pliantele supermarketului 6–8 fructe și legume mari, pe care le aveți și în casă; 2) lipiți câte unul pe un carton cât o carte poștală; 3) acoperiți-le pe ambele fețe cu folie și rotunjiți colțurile; 4) prindeți-le cu două inele mari sau cu o sfoară scurtă, legată strâns.",
+        "Materiale și unelte: pliante, carton, lipici, folie autoadezivă, perforator, 2 inele mari sau sfoară.",
+        "Cost: 0 lei, cu lucruri din casă.",
+        "Durată: 30 de minute.",
+        "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       7,
+       "mental"
+      ]
+     ],
+     "uses_text": "Folosit la: duminică mental.",
+     "link": "https://www.emag.ro/fructe-si-legume-bebe-invata-9786066008327/pd/EMDJW0BBM/",
+     "price": "17,49 lei",
+     "home_only": false,
+     "id": "b12-s16-m5",
+     "banda": "1-2",
+     "saptamana": 16,
+     "ordine": 5,
+     "nume": "Carte cartonată „Fructe și legume” (colecția „Bebe învață”)",
+     "produs_cheie": "carte-fructe-legume-bebe",
+     "categorie": "carti",
+     "tip": "cumparat",
+     "producator": "Editura Litera",
+     "magazin": "eMAG",
+     "vanzator": "Editura Litera",
+     "sursa": "eMAG",
+     "pret": "17,49 lei",
+     "pret_lei": 17.49,
+     "moneda": "lei",
+     "data_verificare": "2026-12-07",
+     "stoc": "„Ultimele 2 produse”",
+     "varsta": "1–3 ani (pagina: „1 an, 2 ani, 3 ani”)",
+     "varsta_min_luni": 12,
+     "nota_siguranta": "carte cartonată, cu coperta căptușită cu burete, pentru 1–3 ani; verificați colțurile dacă le mestecă.",
+     "doar_acasa": false,
+     "folosita": "Folosit la: duminică mental.",
+     "detaliu_pret": "Preț văzut: 17,49 lei. Stoc: „Ultimele 2 produse”. Vârsta: 1–3 ani (pagina: „1 an, 2 ani, 3 ani”).",
+     "link_verificat": {
+      "http": 200,
+      "pret_pagina": 17.49,
+      "stoc_pagina": "Ultimele 2 produse",
+      "varsta_pagina": "1 an, 3 ani, 2 ani"
+     },
+     "note": [],
+     "descriere": "Aceeași carte din săptămâna trecută: duminică găsește în ea mărul pe care l-a spălat joi.",
+     "activitati": [
+      "s16-2-3-z7-mental"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s16-m5-acasa-1",
+       "tip": "print",
+       "titlu": "Cartea fructelor din pliante",
+       "pasi": "1) decupați din pliantele supermarketului 6–8 fructe și legume mari, pe care le aveți și în casă; 2) lipiți câte unul pe un carton cât o carte poștală; 3) acoperiți-le pe ambele fețe cu folie și rotunjiți colțurile; 4) prindeți-le cu două inele mari sau cu o sfoară scurtă, legată strâns.",
+       "materiale_unelte": "pliante, carton, lipici, folie autoadezivă, perforator, 2 inele mari sau sfoară.",
+       "cost_estimat": "0 lei, cu lucruri din casă.",
+       "durata": "30 de minute.",
+       "siguranta": "inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite.",
+       "link_model": null,
+       "linii": [
+        "Aceeași carte din săptămâna trecută: duminică găsește în ea mărul pe care l-a spălat joi.",
+        "Cum: 1) decupați din pliantele supermarketului 6–8 fructe și legume mari, pe care le aveți și în casă; 2) lipiți câte unul pe un carton cât o carte poștală; 3) acoperiți-le pe ambele fețe cu folie și rotunjiți colțurile; 4) prindeți-le cu două inele mari sau cu o sfoară scurtă, legată strâns.",
+        "Materiale și unelte: pliante, carton, lipici, folie autoadezivă, perforator, 2 inele mari sau sfoară.",
+        "Cost: 0 lei, cu lucruri din casă.",
+        "Durată: 30 de minute.",
+        "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Cartea lui Cezar: apa",
+     "extra": "tipărit acasă",
+     "bullets": [
+      {
+       "text": "Aceeași carte a lui, cu paginile apei: el bea din pahar, toarnă, spală merele și udă bradul.",
+       "sub": []
+      },
+      {
+       "text": "Categorie: Cărți. Preț: 0 lei, fără cumpărături.",
+       "sub": []
+      },
+      {
+       "text": "Folosit la: duminică mental.",
+       "sub": []
+      },
+      {
+       "text": "Acasă: Cartea lui Cezar: apa.",
+       "sub": [
+        "Cum: 1) fotografiați-l în timpul săptămânii când bea, toarnă, spală merele și udă bradul; 2) tipăriți pozele cât o carte poștală sau desenați-le simplu; 3) acoperiți-le cu folie și rotunjiți colțurile; 4) adăugați-le în carte, cu aceleași inele.",
+        "Materiale și unelte: cartea lui, pozele sau desenele, folie autoadezivă, perforator.",
+        "Cost: 0 lei dacă aveți imprimantă sau desenați.",
+        "Durată: 30 de minute.",
+        "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+       ]
+      }
+     ],
+     "uses": [
+      [
+       7,
+       "mental"
+      ]
+     ],
+     "uses_text": "Folosit la: duminică mental.",
+     "link": null,
+     "price": null,
+     "home_only": true,
+     "id": "b12-s16-m6",
+     "banda": "1-2",
+     "saptamana": 16,
+     "ordine": 6,
+     "nume": "Cartea lui Cezar: apa",
+     "produs_cheie": "cartea-lui-cezar-print",
+     "categorie": "carti",
+     "tip": "print",
+     "producator": null,
+     "magazin": null,
+     "vanzator": null,
+     "sursa": "tipărit acasă",
+     "pret": null,
+     "pret_lei": null,
+     "moneda": null,
+     "data_verificare": null,
+     "stoc": null,
+     "varsta": null,
+     "varsta_min_luni": 12,
+     "nota_siguranta": null,
+     "doar_acasa": true,
+     "folosita": "Folosit la: duminică mental.",
+     "detaliu_pret": null,
+     "link_verificat": null,
+     "note": [],
+     "descriere": "Aceeași carte a lui, cu paginile apei: el bea din pahar, toarnă, spală merele și udă bradul.",
+     "activitati": [
+      "s16-2-3-z7-mental"
+     ],
+     "acasa": [
+      {
+       "id": "b12-s16-m6-acasa-1",
+       "tip": "print",
+       "titlu": "Cartea lui Cezar: apa",
+       "pasi": "1) fotografiați-l în timpul săptămânii când bea, toarnă, spală merele și udă bradul; 2) tipăriți pozele cât o carte poștală sau desenați-le simplu; 3) acoperiți-le cu folie și rotunjiți colțurile; 4) adăugați-le în carte, cu aceleași inele.",
+       "materiale_unelte": "cartea lui, pozele sau desenele, folie autoadezivă, perforator.",
+       "cost_estimat": "0 lei dacă aveți imprimantă sau desenați.",
+       "durata": "30 de minute.",
+       "siguranta": "inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite.",
+       "link_model": null,
+       "linii": [
+        "Aceeași carte a lui, cu paginile apei: el bea din pahar, toarnă, spală merele și udă bradul.",
+        "Cum: 1) fotografiați-l în timpul săptămânii când bea, toarnă, spală merele și udă bradul; 2) tipăriți pozele cât o carte poștală sau desenați-le simplu; 3) acoperiți-le cu folie și rotunjiți colțurile; 4) adăugați-le în carte, cu aceleași inele.",
+        "Materiale și unelte: cartea lui, pozele sau desenele, folie autoadezivă, perforator.",
+        "Cost: 0 lei dacă aveți imprimantă sau desenați.",
+        "Durată: 30 de minute.",
+        "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+       ]
+      }
+     ]
+    }
+   ],
+   "free": "ligheanul, castroanele, tava, buretele, prosoapele, o păpușă de plastic, merele, bradul sau o plantă și un castron cu apă pus afară peste noapte.",
+   "materials_heading": "Materialele săptămânii 16"
+  }
+ ],
+ "data_verificare": "2026-12-07",
+ "saptamani": [
+  {
+   "saptamana": 15,
+   "tema": "Mâncare împreună",
+   "gratuit": "farfuria, lingura și paharele lui, castroane, șervețele, un lighean, prosopul, ursulețul, fructele de acasă și o coajă de pâine pentru păsări."
+  },
+  {
+   "saptamana": 16,
+   "tema": "Apă și sete",
+   "gratuit": "ligheanul, castroanele, tava, buretele, prosoapele, o păpușă de plastic, merele, bradul sau o plantă și un castron cu apă pus afară peste noapte."
+  }
+ ],
+ "materiale": [
+  {
+   "id": "b12-s15-m1",
+   "banda": "1-2",
+   "saptamana": 15,
+   "ordine": 1,
+   "nume": "Pahar deschis din silicon, 180 ml",
+   "producator": "Oaki",
+   "magazin": "eMAG",
+   "sursa": "eMAG",
+   "link": "https://www.emag.ro/pahar-din-silicon-pentru-copii-oaki-180ml-galben-pal-oakpy11/pd/D8W414MBM/",
+   "pret": "27,45 lei",
+   "moneda": "lei",
+   "data_verificare": "2026-12-07",
+   "stoc": "„În stoc”",
+   "varsta": "6 luni +",
+   "nota_siguranta": "pahar fără capac și fără pai: îl umpleți doar cu puțină apă; e din silicon și nu se sparge.",
+   "doar_acasa": false,
+   "folosita": "Folosit la: joi fizic, joi mental, joi resurse, joi social, duminică resurse.",
+   "detaliu_pret": "Preț văzut: 27,45 lei. Stoc: „În stoc”. Vârsta: 6 luni +.",
+   "note": [],
+   "activitati": [
+    "s15-2-3-z4-fizic",
+    "s15-2-3-z4-mental",
+    "s15-2-3-z4-resurse",
+    "s15-2-3-z4-social",
+    "s15-2-3-z7-resurse"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s15-m1-acasa-1",
+     "tip": "diy",
+     "titlu": "Paharul mic din bucătărie",
+     "pasi": "1) alegeți din bucătărie cel mai mic pahar care nu se sparge, de plastic sau de inox, de 150–200 ml; 2) verificați să nu aibă margini ciobite; 3) îl puneți pe tava lui.",
+     "materiale_unelte": "un pahar mic de plastic sau de inox.",
+     "cost_estimat": "0 lei, cu un pahar din casă.",
+     "durata": "2 minute.",
+     "siguranta": "fără sticlă sau porțelan; marginea paharului e întreagă.",
+     "link_model": null,
+     "linii": [
+      "Un pahar mic, fără capac, din silicon moale: nu se sparge și se ține bine în mâinile lui. Cu el învață să bea, să care și să pună paharul la loc, în ambele săptămâni.",
+      "Cum: 1) alegeți din bucătărie cel mai mic pahar care nu se sparge, de plastic sau de inox, de 150–200 ml; 2) verificați să nu aibă margini ciobite; 3) îl puneți pe tava lui.",
+      "Materiale și unelte: un pahar mic de plastic sau de inox.",
+      "Cost: 0 lei, cu un pahar din casă.",
+      "Durată: 2 minute.",
+      "Siguranță: fără sticlă sau porțelan; marginea paharului e întreagă."
+     ]
+    }
+   ],
+   "produs_cheie": "pahar-deschis-silicon",
+   "categorie": "viata_practica",
+   "varsta_min_luni": 6
+  },
+  {
+   "id": "b12-s15-m2",
+   "banda": "1-2",
+   "saptamana": 15,
+   "ordine": 2,
+   "nume": "Cană gradată de plastic, 500 ml (cana de turnat)",
+   "producator": "Enger",
+   "magazin": "eMAG",
+   "sursa": "eMAG",
+   "link": "https://www.emag.ro/cana-gradata-500-ml-plastic-hu110/pd/DW40KLMBM/",
+   "pret": "8,99 lei",
+   "moneda": "lei",
+   "data_verificare": "2026-12-07",
+   "stoc": "„În stoc”",
+   "varsta": "pagina nu dă o vârstă (articol de bucătărie)",
+   "nota_siguranta": "articol de bucătărie, fără vârstă pe pagină: îl folosește doar cu adultul lângă el; în ea se pune doar apă rece sau călduță, cât două degete.",
+   "doar_acasa": false,
+   "folosita": "Folosit la: joi fizic, joi social.",
+   "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+   "note": [],
+   "activitati": [
+    "s15-2-3-z4-fizic",
+    "s15-2-3-z4-social"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s15-m2-acasa-1",
+     "tip": "diy",
+     "titlu": "Cănuța cu cioc din bucătărie",
+     "pasi": "1) căutați în bucătărie o cană de plastic cu toartă și cu cioc, de exemplu cana de măsurat a mixerului sau o cănuță de lapte; 2) turnați în ea apă cât două degete; 3) o puneți pe tavă, lângă paharul lui.",
+     "materiale_unelte": "o cană mică de plastic, cu toartă și cu cioc.",
+     "cost_estimat": "0 lei, cu o cană din casă.",
+     "durata": "2 minute.",
+     "siguranta": "fără sticlă; toarta se prinde ușor cu toată mâna.",
+     "link_model": null,
+     "linii": [
+      "O cană ușoară de plastic, cu toartă și cu cioc, din care turnați voi săptămâna asta; săptămâna viitoare toarnă el singur. Se umple doar cu apă cât două degete.",
+      "Cum: 1) căutați în bucătărie o cană de plastic cu toartă și cu cioc, de exemplu cana de măsurat a mixerului sau o cănuță de lapte; 2) turnați în ea apă cât două degete; 3) o puneți pe tavă, lângă paharul lui.",
+      "Materiale și unelte: o cană mică de plastic, cu toartă și cu cioc.",
+      "Cost: 0 lei, cu o cană din casă.",
+      "Durată: 2 minute.",
+      "Siguranță: fără sticlă; toarta se prinde ușor cu toată mâna."
+     ]
+    }
+   ],
+   "produs_cheie": "cana-turnat-plastic",
+   "categorie": "viata_practica",
+   "varsta_min_luni": 12
+  },
+  {
+   "id": "b12-s15-m3",
+   "banda": "1-2",
+   "saptamana": 15,
+   "ordine": 3,
+   "nume": "Suportul „Masa pusă”",
+   "producator": null,
+   "magazin": null,
+   "sursa": "tipărit acasă",
+   "link": null,
+   "pret": null,
+   "moneda": null,
+   "data_verificare": null,
+   "stoc": null,
+   "varsta": null,
+   "nota_siguranta": null,
+   "doar_acasa": true,
+   "folosita": "Folosit la: luni mental, joi mental.",
+   "detaliu_pret": null,
+   "note": [],
+   "activitati": [
+    "s15-2-3-z1-mental",
+    "s15-2-3-z4-mental"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s15-m3-acasa-1",
+     "tip": "print",
+     "titlu": "Suportul „Masa pusă”",
+     "pasi": "1) puneți pe o foaie A3 sau pe un carton farfuria, paharul și lingura lui; 2) trasați conturul fiecăruia cu un marker gros, în culori diferite; 3) acoperiți foaia pe ambele fețe cu folie autoadezivă sau cu bandă transparentă lată; 4) rotunjiți colțurile.",
+     "materiale_unelte": "foaie A3 sau carton, marker gros, folie autoadezivă ori bandă transparentă lată, foarfecă.",
+     "cost_estimat": "0 lei, cu lucruri din casă.",
+     "durata": "15 minute.",
+     "siguranta": "colțuri rotunjite; dacă folia se desprinde, refaceți suportul.",
+     "link_model": null,
+     "linii": [
+      "O foaie mare cu conturul farfuriei, al paharului și al lingurii lui, acoperită cu folie. Arată unde stă fiecare lucru pe masă.",
+      "Cum: 1) puneți pe o foaie A3 sau pe un carton farfuria, paharul și lingura lui; 2) trasați conturul fiecăruia cu un marker gros, în culori diferite; 3) acoperiți foaia pe ambele fețe cu folie autoadezivă sau cu bandă transparentă lată; 4) rotunjiți colțurile.",
+      "Materiale și unelte: foaie A3 sau carton, marker gros, folie autoadezivă ori bandă transparentă lată, foarfecă.",
+      "Cost: 0 lei, cu lucruri din casă.",
+      "Durată: 15 minute.",
+      "Siguranță: colțuri rotunjite; dacă folia se desprinde, refaceți suportul."
+     ]
+    }
+   ],
+   "produs_cheie": "suport-masa-contur-print",
+   "categorie": "viata_practica",
+   "varsta_min_luni": 12
+  },
+  {
+   "id": "b12-s15-m4",
+   "banda": "1-2",
+   "saptamana": 15,
+   "ordine": 4,
+   "nume": "Cartonașe „Ce mâncăm?”",
+   "producator": null,
+   "magazin": null,
+   "sursa": "tipărit acasă",
+   "link": null,
+   "pret": null,
+   "moneda": null,
+   "data_verificare": null,
+   "stoc": null,
+   "varsta": null,
+   "nota_siguranta": null,
+   "doar_acasa": true,
+   "folosita": "Folosit la: marți mental.",
+   "detaliu_pret": null,
+   "note": [],
+   "activitati": [
+    "s15-2-3-z2-mental"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s15-m4-acasa-1",
+     "tip": "print",
+     "titlu": "Cartonașe „Ce mâncăm?”",
+     "pasi": "1) fotografiați mâncarea din casă sau desenați-o simplu, cât o carte poștală; 2) tipăriți pozele și lipiți-le pe carton; 3) acoperiți-le pe ambele fețe cu folie autoadezivă sau cu bandă transparentă lată; 4) rotunjiți colțurile cu foarfeca.",
+     "materiale_unelte": "pozele sau desenele, carton, folie autoadezivă ori bandă transparentă, foarfecă.",
+     "cost_estimat": "0 lei dacă aveți imprimantă sau desenați.",
+     "durata": "30 de minute.",
+     "siguranta": "colțuri rotunjite; dacă folia se desprinde, refaceți cartonașul.",
+     "link_model": null,
+     "linii": [
+      "6 cartonașe cu mâncarea lui de zi cu zi: măr, banană, pâine, iaurt, morcov și brânză.",
+      "Cum: 1) fotografiați mâncarea din casă sau desenați-o simplu, cât o carte poștală; 2) tipăriți pozele și lipiți-le pe carton; 3) acoperiți-le pe ambele fețe cu folie autoadezivă sau cu bandă transparentă lată; 4) rotunjiți colțurile cu foarfeca.",
+      "Materiale și unelte: pozele sau desenele, carton, folie autoadezivă ori bandă transparentă, foarfecă.",
+      "Cost: 0 lei dacă aveți imprimantă sau desenați.",
+      "Durată: 30 de minute.",
+      "Siguranță: colțuri rotunjite; dacă folia se desprinde, refaceți cartonașul."
+     ]
+    }
+   ],
+   "produs_cheie": "cartonase-mancare-print",
+   "categorie": "sortare",
+   "varsta_min_luni": 12
+  },
+  {
+   "id": "b12-s15-m5",
+   "banda": "1-2",
+   "saptamana": 15,
+   "ordine": 5,
+   "nume": "Carte cartonată „Fructe și legume” (colecția „Bebe învață”)",
+   "producator": "Editura Litera",
+   "magazin": "eMAG",
+   "sursa": "eMAG",
+   "link": "https://www.emag.ro/fructe-si-legume-bebe-invata-9786066008327/pd/EMDJW0BBM/",
+   "pret": "17,49 lei",
+   "moneda": "lei",
+   "data_verificare": "2026-12-07",
+   "stoc": "„Ultimele 2 produse”",
+   "varsta": "1–3 ani (pagina: „1 an, 2 ani, 3 ani”)",
+   "nota_siguranta": "carte cartonată, cu coperta căptușită cu burete, pentru 1–3 ani; verificați colțurile dacă le mestecă.",
+   "doar_acasa": false,
+   "folosita": "Folosit la: sâmbătă mental, duminică mental.",
+   "detaliu_pret": "Preț văzut: 17,49 lei. Stoc: „Ultimele 2 produse”. Vârsta: 1–3 ani (pagina: „1 an, 2 ani, 3 ani”).",
+   "note": [],
+   "activitati": [
+    "s15-2-3-z6-mental",
+    "s15-2-3-z7-mental"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s15-m5-acasa-1",
+     "tip": "print",
+     "titlu": "Cartea fructelor din pliante",
+     "pasi": "1) decupați din pliantele supermarketului 6–8 fructe și legume mari, pe care le aveți și în casă; 2) lipiți câte unul pe un carton cât o carte poștală; 3) acoperiți-le pe ambele fețe cu folie și rotunjiți colțurile; 4) prindeți-le cu două inele mari sau cu o sfoară scurtă, legată strâns.",
+     "materiale_unelte": "pliante, carton, lipici, folie autoadezivă, perforator, 2 inele mari sau sfoară.",
+     "cost_estimat": "0 lei, cu lucruri din casă.",
+     "durata": "30 de minute.",
+     "siguranta": "inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite.",
+     "link_model": null,
+     "linii": [
+      "O carte cartonată, cu poze mari de fructe și legume. O răsfoiește singur și potrivește pozele cu fructele adevărate; o folosim și săptămâna viitoare.",
+      "Cum: 1) decupați din pliantele supermarketului 6–8 fructe și legume mari, pe care le aveți și în casă; 2) lipiți câte unul pe un carton cât o carte poștală; 3) acoperiți-le pe ambele fețe cu folie și rotunjiți colțurile; 4) prindeți-le cu două inele mari sau cu o sfoară scurtă, legată strâns.",
+      "Materiale și unelte: pliante, carton, lipici, folie autoadezivă, perforator, 2 inele mari sau sfoară.",
+      "Cost: 0 lei, cu lucruri din casă.",
+      "Durată: 30 de minute.",
+      "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+     ]
+    }
+   ],
+   "produs_cheie": "carte-fructe-legume-bebe",
+   "categorie": "carti",
+   "varsta_min_luni": 12
+  },
+  {
+   "id": "b12-s15-m6",
+   "banda": "1-2",
+   "saptamana": 15,
+   "ordine": 6,
+   "nume": "Cartea lui Cezar: la masă",
+   "producator": null,
+   "magazin": null,
+   "sursa": "tipărit acasă",
+   "link": null,
+   "pret": null,
+   "moneda": null,
+   "data_verificare": null,
+   "stoc": null,
+   "varsta": null,
+   "nota_siguranta": null,
+   "doar_acasa": true,
+   "folosita": "Folosit la: vineri mental, duminică social.",
+   "detaliu_pret": null,
+   "note": [],
+   "activitati": [
+    "s15-2-3-z5-mental",
+    "s15-2-3-z7-social"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s15-m6-acasa-1",
+     "tip": "print",
+     "titlu": "Cartea lui Cezar: la masă",
+     "pasi": "1) fotografiați-l în timpul săptămânii la masă, bând din pahar, mâncând cu lingura și la lighean; 2) tipăriți pozele cât o carte poștală sau desenați-le simplu; 3) acoperiți-le cu folie și rotunjiți colțurile; 4) adăugați-le în carte, cu aceleași inele.",
+     "materiale_unelte": "cartea lui, pozele sau desenele, folie autoadezivă, perforator.",
+     "cost_estimat": "0 lei dacă aveți imprimantă sau desenați.",
+     "durata": "30 de minute.",
+     "siguranta": "inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite.",
+     "link_model": null,
+     "linii": [
+      "Aceeași carte din săptămânile 13–14, cu pagini noi: el la masă, cu paharul, cu lingura și la lighean.",
+      "Cum: 1) fotografiați-l în timpul săptămânii la masă, bând din pahar, mâncând cu lingura și la lighean; 2) tipăriți pozele cât o carte poștală sau desenați-le simplu; 3) acoperiți-le cu folie și rotunjiți colțurile; 4) adăugați-le în carte, cu aceleași inele.",
+      "Materiale și unelte: cartea lui, pozele sau desenele, folie autoadezivă, perforator.",
+      "Cost: 0 lei dacă aveți imprimantă sau desenați.",
+      "Durată: 30 de minute.",
+      "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+     ]
+    }
+   ],
+   "produs_cheie": "cartea-lui-cezar-print",
+   "categorie": "carti",
+   "varsta_min_luni": 12
+  },
+  {
+   "id": "b12-s16-m1",
+   "banda": "1-2",
+   "saptamana": 16,
+   "ordine": 1,
+   "nume": "Pahar deschis din silicon, 180 ml",
+   "producator": "Oaki",
+   "magazin": "eMAG",
+   "sursa": "eMAG",
+   "link": "https://www.emag.ro/pahar-din-silicon-pentru-copii-oaki-180ml-galben-pal-oakpy11/pd/D8W414MBM/",
+   "pret": "27,45 lei",
+   "moneda": "lei",
+   "data_verificare": "2026-12-07",
+   "stoc": "„În stoc”",
+   "varsta": "6 luni +",
+   "nota_siguranta": "pahar fără capac și fără pai: îl umpleți doar cu puțină apă; e din silicon și nu se sparge.",
+   "doar_acasa": false,
+   "folosita": "Folosit la: luni fizic, luni mental, luni resurse, luni social, marți fizic, marți mental, marți social, miercuri fizic, vineri fizic, vineri mental, vineri resurse, vineri social, sâmbătă social, duminică fizic, duminică resurse.",
+   "detaliu_pret": "Preț văzut: 27,45 lei. Stoc: „În stoc”. Vârsta: 6 luni +.",
+   "note": [],
+   "activitati": [
+    "s16-2-3-z1-fizic",
+    "s16-2-3-z1-mental",
+    "s16-2-3-z1-resurse",
+    "s16-2-3-z1-social",
+    "s16-2-3-z2-fizic",
+    "s16-2-3-z2-mental",
+    "s16-2-3-z2-social",
+    "s16-2-3-z3-fizic",
+    "s16-2-3-z5-fizic",
+    "s16-2-3-z5-mental",
+    "s16-2-3-z5-resurse",
+    "s16-2-3-z5-social",
+    "s16-2-3-z6-social",
+    "s16-2-3-z7-fizic",
+    "s16-2-3-z7-resurse"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s16-m1-acasa-1",
+     "tip": "diy",
+     "titlu": "Paharul mic din bucătărie",
+     "pasi": "1) alegeți din bucătărie cel mai mic pahar care nu se sparge, de plastic sau de inox, de 150–200 ml; 2) verificați să nu aibă margini ciobite; 3) îl puneți pe tava lui.",
+     "materiale_unelte": "un pahar mic de plastic sau de inox.",
+     "cost_estimat": "0 lei, cu un pahar din casă.",
+     "durata": "2 minute.",
+     "siguranta": "fără sticlă sau porțelan; marginea paharului e întreagă.",
+     "link_model": null,
+     "linii": [
+      "Același pahar deschis din săptămâna trecută: săptămâna asta bea singur din el, îl recunoaște printre celelalte și îl pune pe tava lui.",
+      "Cum: 1) alegeți din bucătărie cel mai mic pahar care nu se sparge, de plastic sau de inox, de 150–200 ml; 2) verificați să nu aibă margini ciobite; 3) îl puneți pe tava lui.",
+      "Materiale și unelte: un pahar mic de plastic sau de inox.",
+      "Cost: 0 lei, cu un pahar din casă.",
+      "Durată: 2 minute.",
+      "Siguranță: fără sticlă sau porțelan; marginea paharului e întreagă."
+     ]
+    }
+   ],
+   "produs_cheie": "pahar-deschis-silicon",
+   "categorie": "viata_practica",
+   "varsta_min_luni": 6
+  },
+  {
+   "id": "b12-s16-m2",
+   "banda": "1-2",
+   "saptamana": 16,
+   "ordine": 2,
+   "nume": "Cană gradată de plastic, 500 ml (cana de turnat)",
+   "producator": "Enger",
+   "magazin": "eMAG",
+   "sursa": "eMAG",
+   "link": "https://www.emag.ro/cana-gradata-500-ml-plastic-hu110/pd/DW40KLMBM/",
+   "pret": "8,99 lei",
+   "moneda": "lei",
+   "data_verificare": "2026-12-07",
+   "stoc": "„În stoc”",
+   "varsta": "pagina nu dă o vârstă (articol de bucătărie)",
+   "nota_siguranta": "articol de bucătărie, fără vârstă pe pagină: îl folosește doar cu adultul lângă el; în ea se pune doar apă rece sau călduță, cât două degete.",
+   "doar_acasa": false,
+   "folosita": "Folosit la: marți fizic, marți social, vineri resurse, duminică resurse.",
+   "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+   "note": [],
+   "activitati": [
+    "s16-2-3-z2-fizic",
+    "s16-2-3-z2-social",
+    "s16-2-3-z5-resurse",
+    "s16-2-3-z7-resurse"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s16-m2-acasa-1",
+     "tip": "diy",
+     "titlu": "Cănuța cu cioc din bucătărie",
+     "pasi": "1) căutați în bucătărie o cană de plastic cu toartă și cu cioc, de exemplu cana de măsurat a mixerului sau o cănuță de lapte; 2) turnați în ea apă cât două degete; 3) o puneți pe tavă, lângă paharul lui.",
+     "materiale_unelte": "o cană mică de plastic, cu toartă și cu cioc.",
+     "cost_estimat": "0 lei, cu o cană din casă.",
+     "durata": "2 minute.",
+     "siguranta": "fără sticlă; toarta se prinde ușor cu toată mâna.",
+     "link_model": null,
+     "linii": [
+      "Aceeași cană din săptămâna trecută: acum toarnă el, pe tavă, în paharul lui și în paharul vostru.",
+      "Cum: 1) căutați în bucătărie o cană de plastic cu toartă și cu cioc, de exemplu cana de măsurat a mixerului sau o cănuță de lapte; 2) turnați în ea apă cât două degete; 3) o puneți pe tavă, lângă paharul lui.",
+      "Materiale și unelte: o cană mică de plastic, cu toartă și cu cioc.",
+      "Cost: 0 lei, cu o cană din casă.",
+      "Durată: 2 minute.",
+      "Siguranță: fără sticlă; toarta se prinde ușor cu toată mâna."
+     ]
+    }
+   ],
+   "produs_cheie": "cana-turnat-plastic",
+   "categorie": "viata_practica",
+   "varsta_min_luni": 12
+  },
+  {
+   "id": "b12-s16-m3",
+   "banda": "1-2",
+   "saptamana": 16,
+   "ordine": 3,
+   "nume": "Ligheanul cu apă",
+   "producator": null,
+   "magazin": null,
+   "sursa": "din casă",
+   "link": null,
+   "pret": null,
+   "moneda": null,
+   "data_verificare": null,
+   "stoc": null,
+   "varsta": null,
+   "nota_siguranta": null,
+   "doar_acasa": true,
+   "folosita": "Folosit la: joi fizic, joi social.",
+   "detaliu_pret": null,
+   "note": [],
+   "activitati": [
+    "s16-2-3-z4-fizic",
+    "s16-2-3-z4-social"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s16-m3-acasa-1",
+     "tip": "diy",
+     "titlu": "Ligheanul cu apă",
+     "pasi": "1) luați un lighean sau o cutie mare de plastic; 2) puneți dedesubt un prosop vechi; 3) turnați apă călduță, 2–3 cm; 4) după joc îl goliți imediat.",
+     "materiale_unelte": "un lighean de plastic, un prosop vechi.",
+     "cost_estimat": "0 lei.",
+     "durata": "5 minute.",
+     "siguranta": "în lighean nu rămâne niciodată apă fără un adult lângă el.",
+     "link_model": null,
+     "linii": [
+      "Un lighean de plastic pus pe jos, pe un prosop, cu apă călduță cât o palmă: aici spală merele și păpușa.",
+      "Cum: 1) luați un lighean sau o cutie mare de plastic; 2) puneți dedesubt un prosop vechi; 3) turnați apă călduță, 2–3 cm; 4) după joc îl goliți imediat.",
+      "Materiale și unelte: un lighean de plastic, un prosop vechi.",
+      "Cost: 0 lei.",
+      "Durată: 5 minute.",
+      "Siguranță: în lighean nu rămâne niciodată apă fără un adult lângă el."
+     ]
+    }
+   ],
+   "produs_cheie": "lighean-apa",
+   "categorie": "apa_nisip",
+   "varsta_min_luni": 12
+  },
+  {
+   "id": "b12-s16-m4",
+   "banda": "1-2",
+   "saptamana": 16,
+   "ordine": 4,
+   "nume": "Sticla cu apă care sclipește",
+   "producator": null,
+   "magazin": null,
+   "sursa": "făcut acasă",
+   "link": null,
+   "pret": null,
+   "moneda": null,
+   "data_verificare": null,
+   "stoc": null,
+   "varsta": null,
+   "nota_siguranta": null,
+   "doar_acasa": true,
+   "folosita": "Folosit la: miercuri mental.",
+   "detaliu_pret": null,
+   "note": [],
+   "activitati": [
+    "s16-2-3-z3-mental"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s16-m4-acasa-1",
+     "tip": "diy",
+     "titlu": "Sticla cu apă care sclipește",
+     "pasi": "1) luați o sticlă de plastic tare, de 0,5 l, curată și fără etichetă; 2) umpleți-o cu apă cam trei sferturi și adăugați o linguriță de sclipici și o picătură de colorant alimentar; 3) ungeți filetul cu adeziv puternic și înșurubați capacul; 4) după ce se usucă adezivul, înfășurați capacul cu bandă izolatoare.",
+     "materiale_unelte": "sticlă de plastic de 0,5 l, apă, sclipici, colorant alimentar, adeziv puternic, bandă izolatoare.",
+     "cost_estimat": "0 lei cu lucruri din casă; sub 10 lei dacă trebuie cumpărat sclipiciul.",
+     "durata": "10 minute, plus o noapte, să se usuce adezivul.",
+     "siguranta": "capacul e lipit și înfășurat cu bandă; îl verificați înainte de fiecare joc, iar dacă sticla se crapă, o aruncați.",
+     "link_model": null,
+     "linii": [
+      "O sticlă de plastic de 0,5 l, cu apă, sclipici și o picătură de colorant alimentar, cu capacul lipit. O întoarce și urmărește cum cade sclipiciul.",
+      "Cum: 1) luați o sticlă de plastic tare, de 0,5 l, curată și fără etichetă; 2) umpleți-o cu apă cam trei sferturi și adăugați o linguriță de sclipici și o picătură de colorant alimentar; 3) ungeți filetul cu adeziv puternic și înșurubați capacul; 4) după ce se usucă adezivul, înfășurați capacul cu bandă izolatoare.",
+      "Materiale și unelte: sticlă de plastic de 0,5 l, apă, sclipici, colorant alimentar, adeziv puternic, bandă izolatoare.",
+      "Cost: 0 lei cu lucruri din casă; sub 10 lei dacă trebuie cumpărat sclipiciul.",
+      "Durată: 10 minute, plus o noapte, să se usuce adezivul.",
+      "Siguranță: capacul e lipit și înfășurat cu bandă; îl verificați înainte de fiecare joc, iar dacă sticla se crapă, o aruncați."
+     ]
+    }
+   ],
+   "produs_cheie": "sticla-senzoriala-diy",
+   "categorie": "senzorial",
+   "varsta_min_luni": 12
+  },
+  {
+   "id": "b12-s16-m5",
+   "banda": "1-2",
+   "saptamana": 16,
+   "ordine": 5,
+   "nume": "Carte cartonată „Fructe și legume” (colecția „Bebe învață”)",
+   "producator": "Editura Litera",
+   "magazin": "eMAG",
+   "sursa": "eMAG",
+   "link": "https://www.emag.ro/fructe-si-legume-bebe-invata-9786066008327/pd/EMDJW0BBM/",
+   "pret": "17,49 lei",
+   "moneda": "lei",
+   "data_verificare": "2026-12-07",
+   "stoc": "„Ultimele 2 produse”",
+   "varsta": "1–3 ani (pagina: „1 an, 2 ani, 3 ani”)",
+   "nota_siguranta": "carte cartonată, cu coperta căptușită cu burete, pentru 1–3 ani; verificați colțurile dacă le mestecă.",
+   "doar_acasa": false,
+   "folosita": "Folosit la: duminică mental.",
+   "detaliu_pret": "Preț văzut: 17,49 lei. Stoc: „Ultimele 2 produse”. Vârsta: 1–3 ani (pagina: „1 an, 2 ani, 3 ani”).",
+   "note": [],
+   "activitati": [
+    "s16-2-3-z7-mental"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s16-m5-acasa-1",
+     "tip": "print",
+     "titlu": "Cartea fructelor din pliante",
+     "pasi": "1) decupați din pliantele supermarketului 6–8 fructe și legume mari, pe care le aveți și în casă; 2) lipiți câte unul pe un carton cât o carte poștală; 3) acoperiți-le pe ambele fețe cu folie și rotunjiți colțurile; 4) prindeți-le cu două inele mari sau cu o sfoară scurtă, legată strâns.",
+     "materiale_unelte": "pliante, carton, lipici, folie autoadezivă, perforator, 2 inele mari sau sfoară.",
+     "cost_estimat": "0 lei, cu lucruri din casă.",
+     "durata": "30 de minute.",
+     "siguranta": "inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite.",
+     "link_model": null,
+     "linii": [
+      "Aceeași carte din săptămâna trecută: duminică găsește în ea mărul pe care l-a spălat joi.",
+      "Cum: 1) decupați din pliantele supermarketului 6–8 fructe și legume mari, pe care le aveți și în casă; 2) lipiți câte unul pe un carton cât o carte poștală; 3) acoperiți-le pe ambele fețe cu folie și rotunjiți colțurile; 4) prindeți-le cu două inele mari sau cu o sfoară scurtă, legată strâns.",
+      "Materiale și unelte: pliante, carton, lipici, folie autoadezivă, perforator, 2 inele mari sau sfoară.",
+      "Cost: 0 lei, cu lucruri din casă.",
+      "Durată: 30 de minute.",
+      "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+     ]
+    }
+   ],
+   "produs_cheie": "carte-fructe-legume-bebe",
+   "categorie": "carti",
+   "varsta_min_luni": 12
+  },
+  {
+   "id": "b12-s16-m6",
+   "banda": "1-2",
+   "saptamana": 16,
+   "ordine": 6,
+   "nume": "Cartea lui Cezar: apa",
+   "producator": null,
+   "magazin": null,
+   "sursa": "tipărit acasă",
+   "link": null,
+   "pret": null,
+   "moneda": null,
+   "data_verificare": null,
+   "stoc": null,
+   "varsta": null,
+   "nota_siguranta": null,
+   "doar_acasa": true,
+   "folosita": "Folosit la: duminică mental.",
+   "detaliu_pret": null,
+   "note": [],
+   "activitati": [
+    "s16-2-3-z7-mental"
+   ],
+   "acasa": [
+    {
+     "id": "b12-s16-m6-acasa-1",
+     "tip": "print",
+     "titlu": "Cartea lui Cezar: apa",
+     "pasi": "1) fotografiați-l în timpul săptămânii când bea, toarnă, spală merele și udă bradul; 2) tipăriți pozele cât o carte poștală sau desenați-le simplu; 3) acoperiți-le cu folie și rotunjiți colțurile; 4) adăugați-le în carte, cu aceleași inele.",
+     "materiale_unelte": "cartea lui, pozele sau desenele, folie autoadezivă, perforator.",
+     "cost_estimat": "0 lei dacă aveți imprimantă sau desenați.",
+     "durata": "30 de minute.",
+     "siguranta": "inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite.",
+     "link_model": null,
+     "linii": [
+      "Aceeași carte a lui, cu paginile apei: el bea din pahar, toarnă, spală merele și udă bradul.",
+      "Cum: 1) fotografiați-l în timpul săptămânii când bea, toarnă, spală merele și udă bradul; 2) tipăriți pozele cât o carte poștală sau desenați-le simplu; 3) acoperiți-le cu folie și rotunjiți colțurile; 4) adăugați-le în carte, cu aceleași inele.",
+      "Materiale și unelte: cartea lui, pozele sau desenele, folie autoadezivă, perforator.",
+      "Cost: 0 lei dacă aveți imprimantă sau desenați.",
+      "Durată: 30 de minute.",
+      "Siguranță: inelele mai mari de 3,2 cm sau o sfoară scurtă, legată strâns; colțuri rotunjite."
+     ]
+    }
+   ],
+   "produs_cheie": "cartea-lui-cezar-print",
+   "categorie": "carti",
+   "varsta_min_luni": 12
+  }
+ ],
+ "materiale_activitati": [
+  {
+   "material_id": "b12-s15-m1",
+   "activity_id": "s15-2-3-z4-fizic"
+  },
+  {
+   "material_id": "b12-s15-m1",
+   "activity_id": "s15-2-3-z4-mental"
+  },
+  {
+   "material_id": "b12-s15-m1",
+   "activity_id": "s15-2-3-z4-resurse"
+  },
+  {
+   "material_id": "b12-s15-m1",
+   "activity_id": "s15-2-3-z4-social"
+  },
+  {
+   "material_id": "b12-s15-m1",
+   "activity_id": "s15-2-3-z7-resurse"
+  },
+  {
+   "material_id": "b12-s15-m2",
+   "activity_id": "s15-2-3-z4-fizic"
+  },
+  {
+   "material_id": "b12-s15-m2",
+   "activity_id": "s15-2-3-z4-social"
+  },
+  {
+   "material_id": "b12-s15-m3",
+   "activity_id": "s15-2-3-z1-mental"
+  },
+  {
+   "material_id": "b12-s15-m3",
+   "activity_id": "s15-2-3-z4-mental"
+  },
+  {
+   "material_id": "b12-s15-m4",
+   "activity_id": "s15-2-3-z2-mental"
+  },
+  {
+   "material_id": "b12-s15-m5",
+   "activity_id": "s15-2-3-z6-mental"
+  },
+  {
+   "material_id": "b12-s15-m5",
+   "activity_id": "s15-2-3-z7-mental"
+  },
+  {
+   "material_id": "b12-s15-m6",
+   "activity_id": "s15-2-3-z5-mental"
+  },
+  {
+   "material_id": "b12-s15-m6",
+   "activity_id": "s15-2-3-z7-social"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z1-fizic"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z1-mental"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z1-resurse"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z1-social"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z2-fizic"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z2-mental"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z2-social"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z3-fizic"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z5-fizic"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z5-mental"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z5-resurse"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z5-social"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z6-social"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z7-fizic"
+  },
+  {
+   "material_id": "b12-s16-m1",
+   "activity_id": "s16-2-3-z7-resurse"
+  },
+  {
+   "material_id": "b12-s16-m2",
+   "activity_id": "s16-2-3-z2-fizic"
+  },
+  {
+   "material_id": "b12-s16-m2",
+   "activity_id": "s16-2-3-z2-social"
+  },
+  {
+   "material_id": "b12-s16-m2",
+   "activity_id": "s16-2-3-z5-resurse"
+  },
+  {
+   "material_id": "b12-s16-m2",
+   "activity_id": "s16-2-3-z7-resurse"
+  },
+  {
+   "material_id": "b12-s16-m3",
+   "activity_id": "s16-2-3-z4-fizic"
+  },
+  {
+   "material_id": "b12-s16-m3",
+   "activity_id": "s16-2-3-z4-social"
+  },
+  {
+   "material_id": "b12-s16-m4",
+   "activity_id": "s16-2-3-z3-mental"
+  },
+  {
+   "material_id": "b12-s16-m5",
+   "activity_id": "s16-2-3-z7-mental"
+  },
+  {
+   "material_id": "b12-s16-m6",
+   "activity_id": "s16-2-3-z7-mental"
+  }
+ ],
+ "cost_total": {
+  "de_cumparat": [
+   {
+    "produs_cheie": "pahar-deschis-silicon",
+    "nume": "Pahar deschis din silicon, 180 ml",
+    "pret": "27,45 lei",
+    "link": "https://www.emag.ro/pahar-din-silicon-pentru-copii-oaki-180ml-galben-pal-oakpy11/pd/D8W414MBM/"
+   },
+   {
+    "produs_cheie": "cana-turnat-plastic",
+    "nume": "Cană gradată de plastic, 500 ml (cana de turnat)",
+    "pret": "8,99 lei",
+    "link": "https://www.emag.ro/cana-gradata-500-ml-plastic-hu110/pd/DW40KLMBM/"
+   },
+   {
+    "produs_cheie": "carte-fructe-legume-bebe",
+    "nume": "Carte cartonată „Fructe și legume” (colecția „Bebe învață”)",
+    "pret": "17,49 lei",
+    "link": "https://www.emag.ro/fructe-si-legume-bebe-invata-9786066008327/pd/EMDJW0BBM/"
+   }
+  ],
+  "total": "53,93 lei",
+  "nota": "o singură dată pentru ambele săptămâni; fără transport. Restul materialelor sunt din casă, făcute sau tipărite acasă, 0 lei."
+ }
+}
