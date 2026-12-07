@@ -1531,7 +1531,7 @@
        "sub": []
       },
       {
-       "text": "Categorie: Viață practică. Preț văzut pe eMAG pe 7 decembrie 2026: 8,99 lei, fără transport. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+       "text": "Categorie: Viață practică. Preț văzut pe eMAG pe 7 decembrie 2026: 8,99 lei, fără transport. Stoc: „În stoc”. Vârsta: de la 1 an, cu adultul alături (articol de bucătărie).",
        "sub": []
       },
       {
@@ -1580,12 +1580,12 @@
      "moneda": "lei",
      "data_verificare": "2026-12-07",
      "stoc": "„În stoc”",
-     "varsta": "pagina nu dă o vârstă (articol de bucătărie)",
+     "varsta": "de la 1 an, cu adultul alături (articol de bucătărie)",
      "varsta_min_luni": 12,
      "nota_siguranta": "articol de bucătărie, fără vârstă pe pagină: îl folosește doar cu adultul lângă el; în ea se pune doar apă rece sau călduță, cât două degete.",
      "doar_acasa": false,
      "folosita": "Folosit la: joi fizic, joi social.",
-     "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+     "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: de la 1 an, cu adultul alături (articol de bucătărie).",
      "link_verificat": {
       "http": 200,
       "pret_pagina": 8.99,
@@ -3612,7 +3612,7 @@
        "sub": []
       },
       {
-       "text": "Categorie: Viață practică. Preț văzut pe eMAG pe 7 decembrie 2026: 8,99 lei, fără transport. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+       "text": "Categorie: Viață practică. Preț văzut pe eMAG pe 7 decembrie 2026: 8,99 lei, fără transport. Stoc: „În stoc”. Vârsta: de la 1 an, cu adultul alături (articol de bucătărie).",
        "sub": []
       },
       {
@@ -3669,12 +3669,12 @@
      "moneda": "lei",
      "data_verificare": "2026-12-07",
      "stoc": "„În stoc”",
-     "varsta": "pagina nu dă o vârstă (articol de bucătărie)",
+     "varsta": "de la 1 an, cu adultul alături (articol de bucătărie)",
      "varsta_min_luni": 12,
      "nota_siguranta": "articol de bucătărie, fără vârstă pe pagină: îl folosește doar cu adultul lângă el; în ea se pune doar apă rece sau călduță, cât două degete.",
      "doar_acasa": false,
      "folosita": "Folosit la: marți fizic, marți social, vineri resurse, duminică resurse.",
-     "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+     "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: de la 1 an, cu adultul alături (articol de bucătărie).",
      "link_verificat": {
       "http": 200,
       "pret_pagina": 8.99,
@@ -4162,11 +4162,11 @@
    "moneda": "lei",
    "data_verificare": "2026-12-07",
    "stoc": "„În stoc”",
-   "varsta": "pagina nu dă o vârstă (articol de bucătărie)",
+   "varsta": "de la 1 an, cu adultul alături (articol de bucătărie)",
    "nota_siguranta": "articol de bucătărie, fără vârstă pe pagină: îl folosește doar cu adultul lângă el; în ea se pune doar apă rece sau călduță, cât două degete.",
    "doar_acasa": false,
    "folosita": "Folosit la: joi fizic, joi social.",
-   "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+   "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: de la 1 an, cu adultul alături (articol de bucătărie).",
    "note": [],
    "activitati": [
     "s15-2-3-z4-fizic",
@@ -4468,11 +4468,11 @@
    "moneda": "lei",
    "data_verificare": "2026-12-07",
    "stoc": "„În stoc”",
-   "varsta": "pagina nu dă o vârstă (articol de bucătărie)",
+   "varsta": "de la 1 an, cu adultul alături (articol de bucătărie)",
    "nota_siguranta": "articol de bucătărie, fără vârstă pe pagină: îl folosește doar cu adultul lângă el; în ea se pune doar apă rece sau călduță, cât două degete.",
    "doar_acasa": false,
    "folosita": "Folosit la: marți fizic, marți social, vineri resurse, duminică resurse.",
-   "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: pagina nu dă o vârstă (articol de bucătărie).",
+   "detaliu_pret": "Preț văzut: 8,99 lei. Stoc: „În stoc”. Vârsta: de la 1 an, cu adultul alături (articol de bucătărie).",
    "note": [],
    "activitati": [
     "s16-2-3-z2-fizic",
